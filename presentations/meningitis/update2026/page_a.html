@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Playfair;src:url(file:///home/user/bios-repo/bios-engine/fonts/playfair-display-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Playfair;src:url(file:///home/user/bios-repo/bios-engine/fonts/playfair-display-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Playfair;src:url(file:///home/user/bios-repo/bios-engine/fonts/playfair-display-latin-400-italic.woff2);font-weight:400;font-style:italic}
+:root{
+  --wine:#4a2c34; --deep:#2e1a20; --oat:#c9b4a5; --cream:#f7f1ee; --rose:#8c5a6a; --soft:#e6dad2;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:13.333in 7.5in;margin:0}
+html,body{width:13.333in;height:7.5in}
+body{
+  font-family:Inter,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;
+  background:
+    radial-gradient(120% 100% at 8% 0%, #5e4049 0%, rgba(94,64,73,0) 55%),
+    radial-gradient(90% 90% at 100% 100%, #3a2129 0%, rgba(58,33,41,0) 60%),
+    linear-gradient(135deg,#43272f 0%, #4a2c34 46%, #38212a 100%);
+  position:relative;overflow:hidden;color:#fff;
+}
+/* faint rules */
+.grid{position:absolute;inset:0;
+  background-image:linear-gradient(to right, rgba(247,241,238,.045) 1px, transparent 1px);
+  background-size:1.111in 100%;}
+.ghost{position:absolute;left:-.42in;bottom:-.52in;font-family:Playfair;font-weight:900;font-size:3.05in;
+  letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.6px rgba(201,180,165,.14);white-space:nowrap;}
+.glow{position:absolute;width:7in;height:7in;right:-2.1in;top:-2.3in;border-radius:50%;
+  background:radial-gradient(circle, rgba(201,180,165,.16) 0%, rgba(201,180,165,0) 62%);}
+/* left rail */
+.rail{position:absolute;left:.46in;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,rgba(201,180,165,0),rgba(201,180,165,.5) 22%,rgba(201,180,165,.5) 78%,rgba(201,180,165,0));}
+.rail-txt{position:absolute;left:.1in;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;
+  font-size:9.5pt;letter-spacing:.42em;text-transform:uppercase;color:rgba(201,180,165,.75);font-weight:500;}
+/* content */
+.wrap{position:absolute;inset:.34in .72in .5in 1.05in;display:flex;flex-direction:column;align-items:center;gap:0;}
+.left{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.eyebrow{display:flex;align-items:center;gap:.14in;margin-bottom:.14in}
+.eyebrow .sq{width:.115in;height:.115in;background:var(--oat);transform:rotate(45deg)}
+.eyebrow span{font-size:10pt;letter-spacing:.3em;text-transform:uppercase;color:var(--oat);font-weight:600}
+.eyebrow .ln{width:1.1in;height:1px;background:linear-gradient(to right,rgba(201,180,165,.55),rgba(201,180,165,0))}
+.eyebrow .ln2{width:1.1in;height:1px;background:linear-gradient(to left,rgba(201,180,165,.55),rgba(201,180,165,0))}
+h1{font-family:Playfair;font-weight:900;line-height:.86;letter-spacing:-.015em}
+h1{display:flex;align-items:baseline;gap:.2in;line-height:1}
+h1 .u{font-size:1.14in;color:#fff}
+h1 .y{font-size:1.14in;color:var(--oat)}
+.rule{width:1.7in;height:3px;background:var(--oat);margin:.16in 0 .14in}
+.sub{font-size:14.5pt;font-weight:600;color:#fff;letter-spacing:.005em}
+.src{margin-top:.07in;font-size:11.5pt;color:rgba(247,241,238,.72);font-weight:400;letter-spacing:.01em}
+.src b{color:var(--oat);font-weight:600}
+/* right card */
+.right{flex:1;display:flex;align-items:flex-start;justify-content:center;position:relative;margin-top:.2in}
+.stack{position:relative;width:4.15in}
+.stack .back{position:absolute;inset:.13in -.13in -.13in .13in;border-radius:.17in;background:rgba(201,180,165,.22)}
+.stack .edge{position:absolute;inset:-.11in .11in .11in -.11in;border:1px solid rgba(201,180,165,.5);border-radius:.17in}
+.card{position:relative;background:#fff;border-radius:.15in;padding:.2in .2in .22in;
+  box-shadow:0 .28in .7in rgba(20,8,12,.5), 0 .04in .12in rgba(20,8,12,.3);}
+.card .whologo{height:.3in;display:block;margin:0 0 .14in .02in}
+.card .shot{width:100%;display:block;border-radius:.08in}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.14in;
+  border-top:1px solid #ece3de;padding-top:.1in}
+.card .meta .t{font-size:9pt;font-weight:700;color:var(--wine);letter-spacing:.02em}
+.card .meta .d{font-size:8pt;color:#9c8a84;letter-spacing:.06em;text-transform:uppercase}
+/* footer */
+.foot{position:absolute;left:1.05in;right:.72in;bottom:.3in;display:flex;align-items:center;gap:.2in}
+.foot .line{flex:1;height:1px;background:rgba(201,180,165,.3)}
+.foot .txt{font-size:9.5pt;color:rgba(247,241,238,.62);letter-spacing:.14em;text-transform:uppercase}
+.corner{position:absolute;width:.42in;height:.42in;border:1px solid rgba(201,180,165,.45)}
+.c1{right:.3in;top:.3in;border-left:0;border-bottom:0}
+.c2{right:.3in;bottom:.3in;border-left:0;border-top:0}
+</style></head><body>
+<div class="grid"></div><div class="glow"></div>
+<div class="ghost">MENINGITIS</div>
+<div class="rail"></div><div class="rail-txt">World Health Organization</div>
+<div class="corner c1"></div><div class="corner c2"></div>
+
+<div class="wrap">
+  <div class="left">
+    <div class="eyebrow"><i class="ln2"></i><i class="sq"></i><span>Meningitis</span><i class="sq"></i><i class="ln"></i></div>
+    <h1><span class="u">Update</span><span class="y">2026</span></h1>
+    <div class="rule"></div>
+    <div class="sub">The current reference page on meningitis</div>
+    <div class="src">Source: <b>World Health Organization</b> · who.int</div>
+  </div>
+  <div class="right">
+    <div class="stack">
+      <div class="back"></div><div class="edge"></div>
+      <div class="card">
+        <img class="whologo" src="file:///tmp/claude-0/-home-user-bios-repo/bbbdedfa-3c9f-5150-ab3b-e66c0ade12b5/scratchpad/update2026/who_logo.png">
+        <img class="shot" src="file:///tmp/claude-0/-home-user-bios-repo/bbbdedfa-3c9f-5150-ab3b-e66c0ade12b5/scratchpad/update2026/who_photo.jpg">
+        <div class="meta"><span class="t">Meningitis — WHO fact page</span><span class="d">screenshot</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="foot"><span class="txt">World Health Organization · who.int</span><i class="line"></i><span class="txt">Meningitis · Update 2026</span></div>
+</body></html>
