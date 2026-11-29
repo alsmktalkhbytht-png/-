@@ -1,0 +1,2059 @@
+{
+ "meta": {
+  "subject_en": "Biology",
+  "subject_ar": "علم الأحياء",
+  "short_ar": "احياء",
+  "unit_en": "Lecture 1",
+  "unit_ar": "المحاضرة 1",
+  "unit_label": "LEC",
+  "unit_no": "1",
+  "title_en": "Introduction",
+  "title_ar": "المقدّمة",
+  "kind": "Theory — نظري",
+  "stage": "The first stage — الأولى"
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "en": "Lecture information",
+   "ar": "معلومات المحاضرة"
+  },
+  {
+   "t": "card",
+   "en": "**As written on the source:**",
+   "ar": "**كما هو مكتوب في الأصل:**",
+   "list_en": [
+    "Biology",
+    "Lecture One",
+    "Introduction"
+   ],
+   "list_ar": [
+    "علم الأحياء",
+    "المحاضرة الأولى",
+    "المقدّمة"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "Bilad Al-Rafidain University College — Dept. of Medical Lab technologies — first stage.",
+   "ar": "كلّية بلاد الرافدين الجامعة — قسم تقنيات المختبرات الطبّية — المرحلة الأولى."
+  },
+  {
+   "t": "note",
+   "en": "The source does not name the lecturer, so the cover carries the subject and the stage only.",
+   "ar": "الأصل لا يذكر اسم التدريسي، لذلك يحمل الغلاف اسم المادة والمرحلة فقط.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Biology — The Life Science",
+   "ar": "علم الأحياء — علم الحياة"
+  },
+  {
+   "t": "card",
+   "en": "The word biology means, \"the science of life\", from the Greek bios, life, and logos, word or knowledge. Therefore, Biology is the science that study life and living organisms.",
+   "ar": "كلمة `biology` تعني «علم الحياة»، وهي من اليونانية `bios` أي الحياة، و`logos` أي الكلمة أو المعرفة. لذلك فعلم الأحياء هو العلم الذي يدرس الحياة والكائنات الحيّة."
+  },
+  {
+   "t": "card",
+   "en": "The science Biology has been branched into many disciplines, such as Botany, Zoology, Microbiology, Bacteriology, Mycology, Virology, Parasitology, Taxonomy, Anatomy, Histology, Embryology, Genetics, Cytology, Molecular Biology, Physiology, Immunology, Ecology, Biotechnology, Biochemistry, Biophysics, Biomathematics, Bioengineering, Cosmobiology, etc.",
+   "ar": "تفرّع علم الأحياء إلى تخصّصات كثيرة، منها علم النبات، وعلم الحيوان، وعلم الأحياء المجهرية، وعلم البكتيريا، وعلم الفطريات، وعلم الفيروسات، وعلم الطفيليات، وعلم التصنيف، وعلم التشريح، وعلم الأنسجة، وعلم الأجنّة، وعلم الوراثة، وعلم الخلية، والبيولوجيا الجزيئية، وعلم وظائف الأعضاء، وعلم المناعة، وعلم البيئة، والتقانة الحيوية، والكيمياء الحيوية، والفيزياء الحيوية، والرياضيات الحيوية، والهندسة الحيوية، وعلم الأحياء الكوني، وغيرها."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Branch",
+    "الفرع",
+    "What it studies — ما يدرسه"
+   ],
+   "rows": [
+    [
+     "Botany",
+     "علم النبات",
+     "النباتات"
+    ],
+    [
+     "Zoology",
+     "علم الحيوان",
+     "الحيوانات"
+    ],
+    [
+     "Microbiology",
+     "علم الأحياء المجهرية",
+     "الكائنات الدقيقة التي لا تُرى بالعين المجرّدة"
+    ],
+    [
+     "Bacteriology",
+     "علم البكتيريا",
+     "البكتيريا"
+    ],
+    [
+     "Mycology",
+     "علم الفطريات",
+     "الفطريات"
+    ],
+    [
+     "Virology",
+     "علم الفيروسات",
+     "الفيروسات"
+    ],
+    [
+     "Parasitology",
+     "علم الطفيليات",
+     "الطفيليات"
+    ],
+    [
+     "Taxonomy",
+     "علم التصنيف",
+     "تصنيف الكائنات الحيّة وتسميتها"
+    ],
+    [
+     "Anatomy",
+     "علم التشريح",
+     "تركيب الجسم وأعضاؤه"
+    ],
+    [
+     "Histology",
+     "علم الأنسجة",
+     "الأنسجة تحت المجهر"
+    ],
+    [
+     "Embryology",
+     "علم الأجنّة",
+     "نشوء الجنين وتطوّره"
+    ],
+    [
+     "Genetics",
+     "علم الوراثة",
+     "الوراثة والصفات الموروثة"
+    ],
+    [
+     "Cytology",
+     "علم الخلية",
+     "الخلية وتركيبها"
+    ],
+    [
+     "Molecular Biology",
+     "البيولوجيا الجزيئية",
+     "جزيئات الحياة مثل `DNA` و`RNA` والبروتين"
+    ],
+    [
+     "Physiology",
+     "علم وظائف الأعضاء (الفسلجة)",
+     "وظائف الأعضاء وآليّات عملها"
+    ],
+    [
+     "Immunology",
+     "علم المناعة",
+     "جهاز المناعة ودفاعات الجسم"
+    ],
+    [
+     "Ecology",
+     "علم البيئة",
+     "علاقة الكائنات ببيئتها"
+    ],
+    [
+     "Biotechnology",
+     "التقانة الحيوية",
+     "تسخير الكائنات الحيّة في التطبيقات العملية"
+    ],
+    [
+     "Biochemistry",
+     "الكيمياء الحيوية",
+     "التفاعلات الكيميائية داخل الكائن الحي"
+    ],
+    [
+     "Biophysics",
+     "الفيزياء الحيوية",
+     "تطبيق الفيزياء على الظواهر الحيوية"
+    ]
+   ],
+   "ar_cols": [
+    1,
+    2
+   ],
+   "key_cols": [
+    0
+   ],
+   "widths": [
+    "38mm",
+    "40mm",
+    ""
+   ],
+   "_ff": 1
+  },
+  {
+   "t": "table",
+   "head": [
+    "Branch",
+    "الفرع",
+    "What it studies — ما يدرسه"
+   ],
+   "rows": [
+    [
+     "Biomathematics",
+     "الرياضيات الحيوية",
+     "النمذجة الرياضية للظواهر الحيوية"
+    ],
+    [
+     "Bioengineering",
+     "الهندسة الحيوية",
+     "تطبيق الهندسة في الطب والأحياء"
+    ],
+    [
+     "Cosmobiology",
+     "علم الأحياء الكوني",
+     "إمكان وجود الحياة خارج الأرض"
+    ]
+   ],
+   "ar_cols": [
+    1,
+    2
+   ],
+   "key_cols": [
+    0
+   ],
+   "widths": [
+    "38mm",
+    "40mm",
+    ""
+   ],
+   "_ff": 1
+  },
+  {
+   "t": "note",
+   "en": "The list above is the lecture's own list of branches; the third column is added by BIOS so that a first-stage student knows what each name means.",
+   "ar": "القائمة أعلاه هي قائمة المحاضرة نفسها للفروع، والعمود الثالث أضافته بايوس حتى يعرف طالب المرحلة الأولى معنى كل اسم.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Characteristics of life",
+   "ar": "خصائص الحياة"
+  },
+  {
+   "t": "card",
+   "en": "Life is demonstrated by a living system which is the organism with the building unit the cell. Living organisms are Unicellular composed of single separate cell, Colony of aggregation of cells or Multicellular composed of integrated many different cells.",
+   "ar": "تتجلّى الحياة في نظام حيّ هو الكائن الحي، ووحدة بنائه الخلية. والكائنات الحيّة إمّا **وحيدة الخلية** تتكوّن من خلية مفردة منفصلة، أو **مستعمرة** من تجمّع خلايا، أو **متعدّدة الخلايا** تتكوّن من خلايا كثيرة مختلفة متكاملة."
+  },
+  {
+   "t": "card",
+   "en": "The living organisms are composed of matter and energy.",
+   "ar": "تتكوّن الكائنات الحيّة من مادّة وطاقة."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "All non-living and living matter composed of sub-atoms (electrons, protons, etc.), atoms, ions or molecules of the same elements. That is, all elements found in living matter are found in non-living matter. The main difference that distinguishes living matter from non-living matter is the organization of molecules in such a specific manner that imparts them extraordinary features and activities. In table-1 find a comparison between non-living and living matter. You find that non-living matter may share one or another of the living matter characters but not all of them collectively. On the contrary, the living matter shows these characters all together.",
+    "Living things we know are composed of matter structured in an orderly way where simple molecules are ordered together into much larger complicated organic macromolecules: sub-atoms (electrons, protons), atoms, molecules, cells, tissues, and organs.",
+    "Living things are sensitive i.e. they are able to respond to stimuli using endogenous energy.",
+    "Living things are capable of growth, development and reproduction.",
+    "Living things are able to keep their own identity through variation, adaptation and survival i.e. evolution.",
+    "Generally, living organisms are cellular, i.e. their body composed of cells. The cell is the basic building unit of living organism. Cellular organisms are found in different level of complexity and behavior. They are grouped as Bacteria, Fungi, Protista, Plants, Animals including Human."
+   ],
+   "list_ar": [
+    "كلّ المادّة الحيّة وغير الحيّة تتكوّن من دون-ذرّات (إلكترونات، بروتونات، إلخ) وذرّات وأيونات أو جزيئات من العناصر نفسها. أي أنّ كلّ العناصر الموجودة في المادّة الحيّة موجودة في المادّة غير الحيّة. والفرق الرئيس الذي يميّز المادّة الحيّة عن غير الحيّة هو **تنظيم الجزيئات** بطريقة نوعية تمنحها صفات وأنشطة غير عادية. وفي الجدول 1 مقارنة بين المادّة غير الحيّة والحيّة؛ تجد أنّ المادّة غير الحيّة قد تشترك في صفة أو أخرى من صفات المادّة الحيّة لكن ليس فيها كلّها مجتمعة، بينما تُظهر المادّة الحيّة هذه الصفات كلّها معًا.",
+    "الكائنات الحيّة التي نعرفها تتكوّن من مادّة مبنيّة بترتيب منظّم، إذ تنتظم الجزيئات البسيطة معًا في جزيئات عضوية كبيرة معقّدة: دون-ذرّات (إلكترونات، بروتونات) ← ذرّات ← جزيئات ← خلايا ← أنسجة ← أعضاء.",
+    "الكائنات الحيّة **حسّاسة**، أي قادرة على الاستجابة للمنبّهات مستعملةً طاقة داخلية المنشأ.",
+    "الكائنات الحيّة قادرة على **النموّ والتطوّر والتكاثر**.",
+    "الكائنات الحيّة قادرة على الاحتفاظ بهويّتها الخاصّة عبر **التباين والتكيّف والبقاء**، أي التطوّر.",
+    "عمومًا الكائنات الحيّة **خلوية**، أي أنّ جسمها يتكوّن من خلايا، والخلية هي وحدة البناء الأساسية للكائن الحي. والكائنات الخلوية توجد بمستويات مختلفة من التعقيد والسلوك، وتُجمَّع في: البكتيريا، والفطريات، والطلائعيات، والنباتات، والحيوانات ومنها الإنسان."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Living Forms:** There exist other entities that show or exhibit some of the important characteristics of living organisms. These include Viruses, Viroids, Plasmids and Prions. They are characterized by the following characteristics:",
+   "ar": "**الصور الحيّة:** توجد كيانات أخرى تُظهر بعض الخصائص المهمّة للكائنات الحيّة، وتشمل الفيروسات، وأشباه الفيروسات، والبلازميدات، والبريونات. وتتميّز بالخصائص الآتية:"
+  },
+  {
+   "t": "card",
+   "en": "Examples are Viruses, Viroids, Plasmids and Prions.",
+   "ar": "وأمثلتها: الفيروسات، وأشباه الفيروسات، والبلازميدات، والبريونات.",
+   "list_en": [
+    "non-cellular, i.e. their body dose not composed of cells, but simpler structure.",
+    "They have no metabolism and do not grow.",
+    "They can reproduce inside living cells of other living organisms.",
+    "They are capable of genetic variation and survival."
+   ],
+   "list_ar": [
+    "**غير خلوية**، أي أنّ جسمها لا يتكوّن من خلايا بل من تركيب أبسط.",
+    "**ليس لها أيض** ولا تنمو.",
+    "تستطيع **التكاثر داخل الخلايا الحيّة** لكائنات حيّة أخرى.",
+    "قادرة على **التباين الوراثي والبقاء**."
+   ]
+  },
+  {
+   "t": "note",
+   "en": [
+    "The source writes “their body dose not composed of cells”; the intended wording is “does not consist of cells”.",
+    "⁺ For the exam answer as the lecture says. Scientifically, a **prion** is an infectious protein with no nucleic acid at all, so the last character (genetic variation) applies to viruses, viroids and plasmids rather than to prions; and a **plasmid** is a small circular DNA molecule that lives inside a cell, not a free entity like a virus."
+   ],
+   "ar": [
+    "الأصل مكتوب فيه «`their body dose not composed of cells`»، والمقصود «`does not consist of cells`».",
+    "⁺ في الامتحان أجب كما تقول المحاضرة. أمّا علميًّا فالبريون بروتين مُعدٍ لا يحتوي أيّ حمض نووي، فصفة التباين الوراثي تنطبق على الفيروسات وأشباه الفيروسات والبلازميدات لا على البريونات؛ والبلازميد جزيء `DNA` حلقي صغير يعيش داخل الخلية لا كيانًا حرًّا مثل الفيروس."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Table 1. Comparison between living and non-living matter",
+   "ar": "الجدول 1: مقارنة بين المادّة الحيّة وغير الحيّة"
+  },
+  {
+   "t": "table",
+   "head": [
+    "#",
+    "Living matter — المادّة الحيّة",
+    "Non-living matter — المادّة غير الحيّة"
+   ],
+   "rows": [
+    [
+     "1",
+     [
+      "Organic",
+      "عضوية"
+     ],
+     [
+      "non-organic or organic",
+      "غير عضوية أو عضوية"
+     ]
+    ],
+    [
+     "2",
+     [
+      "Highly complicated",
+      "عالية التعقيد"
+     ],
+     [
+      "Simple or less complicated",
+      "بسيطة أو أقلّ تعقيدًا"
+     ]
+    ],
+    [
+     "3",
+     [
+      "High specific organization",
+      "تنظيم نوعي عالٍ"
+     ],
+     [
+      "Specific organizations",
+      "تنظيمات نوعية"
+     ]
+    ],
+    [
+     "4",
+     [
+      "Sensitive with endogenous needed energy.",
+      "حسّاسة بطاقة داخلية المنشأ."
+     ],
+     [
+      "Non-sensitive or occasionally sensitive with exogenous needed energy.",
+      "غير حسّاسة، أو حسّاسة أحيانًا بطاقة خارجية المنشأ."
+     ]
+    ],
+    [
+     "5",
+     [
+      "Has metabolism, grow and reproduce",
+      "لها أيض، وتنمو وتتكاثر"
+     ],
+     [
+      "May inter in chemical reactions, occasionally grow but not reproduce",
+      "قد تدخل في تفاعلات كيميائية، وتنمو أحيانًا لكنها لا تتكاثر"
+     ]
+    ],
+    [
+     "6",
+     [
+      "Capable of genetic variation, adaptation (i.e. evolution) and survival",
+      "قادرة على التباين الوراثي والتكيّف (أي التطوّر) والبقاء"
+     ],
+     [
+      "Variation induced by external forces",
+      "تباينها تحدثه قوى خارجية"
+     ]
+    ]
+   ],
+   "style": "summary",
+   "key_cols": [
+    0
+   ],
+   "widths": [
+    "10mm",
+    "",
+    ""
+   ],
+   "label_en": "Table 1",
+   "label_ar": "الجدول 1"
+  },
+  {
+   "t": "note",
+   "en": "The source writes “May inter in chemical reactions”; the intended word is **enter**.",
+   "ar": "الأصل مكتوب فيه «`May inter in chemical reactions`»، والمقصود **`enter`** أي «تدخل».",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Origin of Life — The Scientific Theories",
+   "ar": "أصل الحياة — النظريات العلمية"
+  },
+  {
+   "t": "h2",
+   "en": "1. Spontaneous Generation",
+   "ar": "1. التولّد التلقائي"
+  },
+  {
+   "t": "card",
+   "en": "For hundreds of years, it was believed that life is suddenly forming from non-living materials. Such believe was dependent on superficial observations such as appearance of insects or insect larvae in fermented vinegar or moistened stored fruits, etc. This theory was experimentally defeated by Luis Pasteur in the Nineteenth century.",
+   "ar": "لمئات السنين ساد الاعتقاد بأنّ الحياة تتكوّن فجأةً من موادّ غير حيّة، واستند هذا الاعتقاد إلى ملاحظات سطحية مثل ظهور الحشرات أو يرقاتها في الخلّ المتخمّر أو الفواكه المخزونة المبلّلة وغيرها. وقد دُحضت هذه النظرية تجريبيًّا على يد **لويس باستور** في القرن التاسع عشر."
+  },
+  {
+   "t": "note",
+   "en": [
+    "The source writes “Such believe”; the intended word is **belief**.",
+    "The source spells the name **Luis Pasteur**; the standard spelling is **Louis Pasteur** (1822–1895)."
+   ],
+   "ar": [
+    "الأصل مكتوب فيه «`Such believe`»، والمقصود **`belief`** أي الاعتقاد.",
+    "الأصل يكتب الاسم **`Luis Pasteur`**، والهجاء المعتمد **`Louis Pasteur`** (`1822–1895`)."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "2. Cell Theory",
+   "ar": "2. نظرية الخلية"
+  },
+  {
+   "t": "card",
+   "en": "A new theory was evolved which states that life is originating from pre-existing life. This led to the Cell Theory that states that cell evolves from cell.",
+   "ar": "نشأت نظرية جديدة تنصّ على أنّ الحياة تنشأ من حياة سابقة الوجود، وقادت هذه الفكرة إلى **نظرية الخلية** التي تنصّ على أنّ الخلية تنشأ من خلية."
+  },
+  {
+   "t": "section",
+   "en": "How the First Cell Was Originated",
+   "ar": "كيف نشأت أوّل خلية"
+  },
+  {
+   "t": "card",
+   "en": "According to the cosmological data, the solar system was formed about 5 billion years ago and the sun will continue shining for another 5 billion years before its death. Biological evidence suggest that the first living organisms were formed 3.5 billion years ago.",
+   "ar": "وفقًا للبيانات الكونية تكوّنت المجموعة الشمسية قبل نحو **5 مليارات سنة**، وستستمرّ الشمس في السطوع 5 مليارات سنة أخرى قبل موتها. وتشير الأدلّة البيولوجية إلى أنّ أوّل الكائنات الحيّة تكوّنت قبل **3.5 مليار سنة**."
+  },
+  {
+   "t": "card",
+   "en": "The now existing living organisms are composed of separate single cells or a group of cells or of very large number of cells. The cell itself is a very complicated structure performing many activities which could be compared to an industrial city or even a state. It is separated from surrounding environment by boundaries, exchange energy, materials and products with the outer environment, generates energy, protects its self, grow and reproduce.",
+   "ar": "والكائنات الحيّة الموجودة الآن تتكوّن من خلايا مفردة منفصلة، أو مجموعة خلايا، أو عدد كبير جدًّا من الخلايا. والخلية نفسها تركيب معقّد جدًّا يؤدّي أنشطة كثيرة، يمكن تشبيهه بمدينة صناعية بل بدولة: يفصلها عن البيئة المحيطة حدود، وتتبادل الطاقة والموادّ والنواتج مع البيئة الخارجية، وتولّد الطاقة، وتحمي نفسها، وتنمو وتتكاثر."
+  },
+  {
+   "t": "card",
+   "en": "However, the most essential chemical components of living cell are: Nucleic Acids Deoxyribonucleic acid (DNA) and Ribonucleic acid (RNA), Enzymes (Protein), polysaccharides, lipids and Adenosinetriphosphate (ATP).",
+   "ar": "غير أنّ أهمّ المكوّنات الكيميائية للخلية الحيّة هي: الأحماض النووية — الحمض النووي الرايبوزي منقوص الأوكسجين (`DNA`) والحمض النووي الرايبوزي (`RNA`) — والإنزيمات (بروتين)، والسكّريات المتعدّدة، والدهون، وأدينوسين ثلاثي الفوسفات (`ATP`)."
+  },
+  {
+   "t": "card",
+   "en": "The most essential chemical components — a, b, c, d, e:",
+   "ar": "أهمّ المكوّنات الكيميائية — `a`، `b`، `c`، `d`، `e`:",
+   "list_en": [
+    "**DNA** works in storage of information needed for copying itself and protein formation (mediated by RNA). But it cannot catalyze chemical reactions.",
+    "**Enzymes** which are proteins catalyze almost all biochemical reactions that lead to the formation of cell components including the nucleic acids DNA and RNA themselves. But it cannot store the information needed for nucleic acid or protein synthesis.",
+    "**Polysaccharides** are polymers of simple sugar molecules that store energy.",
+    "**Lipids** are polymers of glycerol and fatty acids that form a part of cellular structures and preserve energy.",
+    "**ATP** molecules which store and liberate chemical energy required in chemical reactions."
+   ],
+   "list_ar": [
+    "**`DNA`** يعمل على خزن المعلومات اللازمة لنسخ نفسه وتكوين البروتين (بوساطة `RNA`)، لكنّه لا يستطيع حفز التفاعلات الكيميائية.",
+    "**الإنزيمات** وهي بروتينات تحفز معظم التفاعلات الكيموحيوية التي تؤدّي إلى تكوين مكوّنات الخلية بما فيها الحمضان النوويان `DNA` و`RNA` نفساهما، لكنّها لا تستطيع خزن المعلومات اللازمة لبناء الأحماض النووية أو البروتين.",
+    "**السكّريات المتعدّدة** بوليمرات من جزيئات سكّر بسيطة تخزن الطاقة.",
+    "**الدهون** بوليمرات من الغليسرول والأحماض الدهنية تكوّن جزءًا من التراكيب الخلوية وتحفظ الطاقة.",
+    "**جزيئات `ATP`** التي تخزن الطاقة الكيميائية اللازمة للتفاعلات وتحرّرها."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "Both nucleic acids (DNA + RNA) and protein are very complicated macromolecules while ATP is much smaller and simple molecule.",
+   "ar": "والحمضان النوويان (`DNA + RNA`) والبروتين جزيئات كبيرة معقّدة جدًّا، بينما `ATP` جزيء أصغر وأبسط بكثير."
+  },
+  {
+   "t": "note",
+   "en": "The source writes **Adenosinetriphosphate** as one word; it is normally written **adenosine triphosphate (ATP)**.",
+   "ar": "الأصل يكتب **`Adenosinetriphosphate`** كلمةً واحدة، والمعتاد كتابتها **`adenosine triphosphate`** أي أدينوسين ثلاثي الفوسفات (`ATP`).",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "⁺ The age commonly cited for the solar system is about **4.6 billion** years; the lecture rounds it to about 5 billion. Answer as the lecture says.",
+   "ar": "⁺ العمر الشائع للمجموعة الشمسية نحو **4.6 مليار** سنة، والمحاضرة تقرّبه إلى 5 مليارات. أجب كما تقول المحاضرة.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Which came first: DNA or protein?",
+   "ar": "أيّهما تكوّن أوّلًا: الـ `DNA` أم البروتين؟"
+  },
+  {
+   "t": "card",
+   "en": "The big question is that which is formed first the DNA or the protein. The answer may be similar to the classical question of egg and chicken. However, the problem continued until 1980s where it was discovered that some kind of RNA called Ribozymes which can store genetic information and catalyzing reaction for copying itself. Thus, nucleic acid came first.",
+   "ar": "السؤال الكبير هو: أيّهما تكوّن أوّلًا، `DNA` أم البروتين؟ والجواب قد يشبه السؤال الكلاسيكي عن البيضة والدجاجة. وبقيت المشكلة قائمة حتى **ثمانينيات القرن الماضي** حين اكتُشف نوع من `RNA` يُسمّى **الرايبوزيمات** يستطيع خزن المعلومات الوراثية وحفز تفاعل نسخ نفسه. وبذلك فالحمض النووي جاء أوّلًا."
+  },
+  {
+   "t": "card",
+   "en": "However, RNA is chemically less stable than DNA, and with time DNA replaced RNA for storage of genetic information while RNA molecules mediating protein synthesis. Conversion of RNA into DNA is thought to be mediated by the enzyme Reverse transcriptase of extinct retroviruses.",
+   "ar": "غير أنّ `RNA` أقلّ ثباتًا كيميائيًّا من `DNA`، ومع الزمن حلّ `DNA` محلّ `RNA` في خزن المعلومات الوراثية، بينما صارت جزيئات `RNA` تتوسّط بناء البروتين. ويُعتقد أنّ تحوّل `RNA` إلى `DNA` تمّ بوساطة إنزيم **النسخ العكسي** `Reverse transcriptase` من فيروسات قهقرية منقرضة."
+  },
+  {
+   "t": "card",
+   "en": "In all living cells, DNA (very long strand) design the protein, then an enzyme transcribes part of DNA in the form of RNA and this is used to link amino acids that constitute the desired protein. Some of the proteins are used in building cell components while others are served as enzymes that form all cell components and activities.",
+   "ar": "وفي جميع الخلايا الحيّة يصمّم `DNA` (الشريط الطويل جدًّا) البروتينَ، ثمّ ينسخ إنزيمٌ جزءًا من `DNA` على هيئة `RNA`، ويُستعمل هذا في ربط الأحماض الأمينية التي يتكوّن منها البروتين المطلوب. وبعض البروتينات يُستعمل في بناء مكوّنات الخلية، وبعضها الآخر يعمل إنزيمات تُكوِّن كلّ مكوّنات الخلية وأنشطتها."
+  },
+  {
+   "t": "section",
+   "en": "Gradual evolution of macromolecules — the Miller–Urey experiment",
+   "ar": "التطوّر التدريجي للجزيئات الكبيرة — تجربة ميلر–يوري"
+  },
+  {
+   "t": "card",
+   "en": "Scientists believe that the highly complex macromolecules like nucleic acids and proteins were gradually evolved from simple organic and inorganic molecules under suitable environmental conditions over very long time of millions of years. This hypothesis was supported by experiments like that of Miller-Urey in 1953.",
+   "ar": "يعتقد العلماء أنّ الجزيئات الكبيرة الشديدة التعقيد مثل الأحماض النووية والبروتينات تطوّرت تدريجيًّا من جزيئات عضوية وغير عضوية بسيطة في ظروف بيئية مناسبة خلال زمن طويل جدًّا بملايين السنين. وقد دعمت هذه الفرضيةَ تجاربُ مثل تجربة **ميلر–يوري** سنة `1953`."
+  },
+  {
+   "t": "card",
+   "en": "They put in a closed system water (H2O), hydrogen gas (H2), ammonia (NH3) and methane (CH4) and subjected to electric discharge (like lightening) a situation mimics the early earth atmosphere. Within a few days they found many kinds of organic molecules are formed including amino acids and nucleobases. Thus, they prove that more complex organic molecules could be formed from simple organic and inorganic molecules.",
+   "ar": "وضعا في نظام مغلق ماءً (`H2O`) وغاز الهيدروجين (`H2`) والأمونيا (`NH3`) والميثان (`CH4`)، وأخضعا الخليط لتفريغ كهربائي (مثل البرق) في وضع يحاكي الغلاف الجوّي للأرض البدائية. وخلال أيام قليلة وجدا أنّ أنواعًا كثيرة من الجزيئات العضوية قد تكوّنت، منها **الأحماض الأمينية** و**القواعد النووية**. وبذلك أثبتا أنّ جزيئات عضوية أعقد يمكن أن تتكوّن من جزيئات عضوية وغير عضوية بسيطة."
+  },
+  {
+   "t": "card",
+   "en": "Living things (even ancient organisms like bacteria) are enormously complex. However, all this complexity did not form suddenly. Instead, life almost certainly originated in a series of small steps, each building upon the complexity that evolved previously. This is done through Natural Selection and Evolution.",
+   "ar": "الكائنات الحيّة (حتى القديمة منها كالبكتيريا) بالغة التعقيد، غير أنّ هذا التعقيد كلّه لم يتكوّن فجأة، بل نشأت الحياة شبه المؤكّد عبر **سلسلة خطوات صغيرة** تبني كلٌّ منها على التعقيد الذي تطوّر قبلها، ويتمّ ذلك عبر **الانتخاب الطبيعي والتطوّر**."
+  },
+  {
+   "t": "note",
+   "en": "The source writes “(like lightening)”; the intended word is **lightning** (the electric discharge in the sky), not lightening.",
+   "ar": "الأصل مكتوب فيه «`(like lightening)`»، والمقصود **`lightning`** أي البرق، لا `lightening` التي تعني التفتيح.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "From the primitive cell to LUCA",
+   "ar": "من الخلية البدائية إلى السلف المشترك `LUCA`"
+  },
+  {
+   "t": "card",
+   "en": "Some systems that contain nucleic acids (DNA + RNAs) and proteins that are capable to copy themselves are enclosed by a lipid membrane. Such systems got more chance to survive and evolves. Thus, the primitive cell was developed that evolved to a more developed cell.",
+   "ar": "بعض الأنظمة التي تحتوي أحماضًا نووية (`DNA + RNAs`) وبروتينات قادرة على نسخ نفسها أحاط بها **غشاء دهني**، فنالت هذه الأنظمة فرصة أكبر للبقاء والتطوّر. وهكذا نشأت **الخلية البدائية** التي تطوّرت إلى خلية أكثر تطوّرًا."
+  },
+  {
+   "t": "card",
+   "en": "That cell was represented the Last Universal Common Ancestor (LUCA) from which Bacteria and Archaea developed that with extended time gave rise to the development of other groups of living organisms that include Fungi, Protests, Plants, Animals including Human.",
+   "ar": "ومثّلت تلك الخلية **السلف المشترك الأخير الشامل** (`LUCA`) الذي تطوّرت منه **البكتيريا والعتائق** (`Archaea`)، ومع امتداد الزمن أفضى ذلك إلى نشوء مجاميع الكائنات الحيّة الأخرى التي تشمل الفطريات، والطلائعيات، والنباتات، والحيوانات ومنها الإنسان."
+  },
+  {
+   "t": "note",
+   "en": "The source writes **Protests**; the intended word is **Protists / Protista** (the group the lecture itself names “Protista” in the characteristics of life).",
+   "ar": "الأصل يكتب **`Protests`**، والمقصود **`Protists / Protista`** أي الطلائعيات، وهي المجموعة نفسها التي سمّتها المحاضرة `Protista` في خصائص الحياة.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Focus points for the exam",
+   "ar": "نقاط التركيز للامتحان"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "The meaning of the word biology (bios + logos) and the definition of Biology."
+   ],
+   "list_ar": [
+    "معنى كلمة `biology` (`bios + logos`) وتعريف علم الأحياء."
+   ],
+   "_ff": 2
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Unicellular / Colony / Multicellular.",
+    "The seven characteristics of life, and the four characteristics of the Living Forms.",
+    "Table 1 — the six rows of comparison.",
+    "Spontaneous Generation and who defeated it; the Cell Theory.",
+    "The numbers: 5 billion years (solar system), 3.5 billion years (first organisms), 1953 (Miller–Urey), 1980s (Ribozymes).",
+    "The five essential chemical components and the job of each.",
+    "Ribozymes → nucleic acid came first; Reverse transcriptase; LUCA → Bacteria and Archaea."
+   ],
+   "list_ar": [
+    "وحيد الخلية / مستعمرة / متعدّد الخلايا.",
+    "خصائص الحياة السبع، وخصائص الصور الحيّة الأربع.",
+    "الجدول 1 — صفوف المقارنة الستّة.",
+    "التولّد التلقائي ومن دحضه، ونظرية الخلية.",
+    "الأرقام: 5 مليارات سنة (المجموعة الشمسية)، 3.5 مليار سنة (أوّل الكائنات)، `1953` (ميلر–يوري)، الثمانينيات (الرايبوزيمات).",
+    "المكوّنات الكيميائية الخمسة ووظيفة كلّ منها.",
+    "الرايبوزيمات ← الحمض النووي جاء أوّلًا؛ إنزيم النسخ العكسي؛ `LUCA` ← البكتيريا والعتائق."
+   ],
+   "start": 2,
+   "_ff": 2
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "en": "The word biology comes from the Greek words:",
+    "ar": "كلمة `biology` مشتقّة من الكلمتين اليونانيّتين:",
+    "options": [
+     [
+      "bios (life) and logos (word or knowledge)",
+      "`bios` (الحياة) و`logos` (الكلمة أو المعرفة)"
+     ],
+     [
+      "bios (body) and logos (study)",
+      "`bios` (الجسم) و`logos` (الدراسة)"
+     ],
+     [
+      "bio (cell) and logy (science)",
+      "`bio` (الخلية) و`logy` (العلم)"
+     ],
+     [
+      "biosis (growth) and logia (law)",
+      "`biosis` (النموّ) و`logia` (القانون)"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Biology is the science that studies:",
+    "ar": "علم الأحياء هو العلم الذي يدرس:",
+    "options": [
+     [
+      "Chemical elements only",
+      "العناصر الكيميائية فقط"
+     ],
+     [
+      "Non-living matter only",
+      "المادّة غير الحيّة فقط"
+     ],
+     [
+      "Life and living organisms",
+      "الحياة والكائنات الحيّة"
+     ],
+     [
+      "The solar system",
+      "المجموعة الشمسية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The branch of biology that studies fungi is:",
+    "ar": "فرع علم الأحياء الذي يدرس الفطريات هو:",
+    "options": [
+     [
+      "Parasitology",
+      "`Parasitology`"
+     ],
+     [
+      "Virology",
+      "`Virology`"
+     ],
+     [
+      "Bacteriology",
+      "`Bacteriology`"
+     ],
+     [
+      "Mycology",
+      "`Mycology`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The branch that studies the classification of living organisms is:",
+    "ar": "الفرع الذي يدرس تصنيف الكائنات الحيّة هو:",
+    "options": [
+     [
+      "Anatomy",
+      "`Anatomy`"
+     ],
+     [
+      "Taxonomy",
+      "`Taxonomy`"
+     ],
+     [
+      "Histology",
+      "`Histology`"
+     ],
+     [
+      "Embryology",
+      "`Embryology`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The branch that studies tissues is:",
+    "ar": "الفرع الذي يدرس الأنسجة هو:",
+    "options": [
+     [
+      "Physiology",
+      "`Physiology`"
+     ],
+     [
+      "Cytology",
+      "`Cytology`"
+     ],
+     [
+      "Histology",
+      "`Histology`"
+     ],
+     [
+      "Ecology",
+      "`Ecology`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Cytology is the study of:",
+    "ar": "علم الخلية `Cytology` يدرس:",
+    "options": [
+     [
+      "The cell",
+      "الخلية"
+     ],
+     [
+      "The embryo",
+      "الجنين"
+     ],
+     [
+      "The environment",
+      "البيئة"
+     ],
+     [
+      "Immunity",
+      "المناعة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Which branch is concerned with the possibility of life outside the earth?",
+    "ar": "أيّ فرع يُعنى بإمكان وجود الحياة خارج الأرض؟",
+    "options": [
+     [
+      "Biophysics",
+      "`Biophysics`"
+     ],
+     [
+      "Biomathematics",
+      "`Biomathematics`"
+     ],
+     [
+      "Bioengineering",
+      "`Bioengineering`"
+     ],
+     [
+      "Cosmobiology",
+      "`Cosmobiology`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The building unit of the living system is:",
+    "ar": "وحدة بناء النظام الحيّ هي:",
+    "options": [
+     [
+      "The tissue",
+      "النسيج"
+     ],
+     [
+      "The cell",
+      "الخلية"
+     ],
+     [
+      "The organ",
+      "العضو"
+     ],
+     [
+      "The molecule",
+      "الجزيء"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "An organism composed of a single separate cell is called:",
+    "ar": "الكائن المتكوّن من خلية مفردة منفصلة يُسمّى:",
+    "options": [
+     [
+      "Unicellular",
+      "وحيد الخلية"
+     ],
+     [
+      "Colony",
+      "مستعمرة"
+     ],
+     [
+      "Multicellular",
+      "متعدّد الخلايا"
+     ],
+     [
+      "Non-cellular",
+      "غير خلوي"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "An aggregation of cells is called:",
+    "ar": "تجمّع الخلايا يُسمّى:",
+    "options": [
+     [
+      "Tissue",
+      "نسيج"
+     ],
+     [
+      "Unicellular",
+      "وحيد الخلية"
+     ],
+     [
+      "Colony",
+      "مستعمرة"
+     ],
+     [
+      "Organ",
+      "عضو"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Multicellular organisms are composed of:",
+    "ar": "تتكوّن الكائنات متعدّدة الخلايا من:",
+    "options": [
+     [
+      "Non-cellular structures",
+      "تراكيب غير خلوية"
+     ],
+     [
+      "One separate cell",
+      "خلية مفردة منفصلة"
+     ],
+     [
+      "Cells without organization",
+      "خلايا بلا تنظيم"
+     ],
+     [
+      "Integrated many different cells",
+      "خلايا كثيرة مختلفة متكاملة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Living organisms are composed of:",
+    "ar": "تتكوّن الكائنات الحيّة من:",
+    "options": [
+     [
+      "Energy only",
+      "طاقة فقط"
+     ],
+     [
+      "Matter and energy",
+      "مادّة وطاقة"
+     ],
+     [
+      "Matter only",
+      "مادّة فقط"
+     ],
+     [
+      "Cells only",
+      "خلايا فقط"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Which statement about the elements of living and non-living matter is correct?",
+    "ar": "أيّ عبارة صحيحة عن عناصر المادّة الحيّة وغير الحيّة؟",
+    "options": [
+     [
+      "Living matter has elements that do not exist elsewhere",
+      "المادّة الحيّة فيها عناصر لا توجد في غيرها"
+     ],
+     [
+      "All elements found in living matter are found in non-living matter",
+      "كلّ العناصر الموجودة في المادّة الحيّة موجودة في المادّة غير الحيّة"
+     ],
+     [
+      "Non-living matter has no elements",
+      "المادّة غير الحيّة بلا عناصر"
+     ],
+     [
+      "They share no element at all",
+      "لا تشتركان في أيّ عنصر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The main difference that distinguishes living from non-living matter is:",
+    "ar": "الفرق الرئيس الذي يميّز المادّة الحيّة عن غير الحيّة هو:",
+    "options": [
+     [
+      "The colour of the matter",
+      "لون المادّة"
+     ],
+     [
+      "The kind of elements present",
+      "نوع العناصر الموجودة"
+     ],
+     [
+      "The weight of the matter",
+      "وزن المادّة"
+     ],
+     [
+      "The organization of molecules in a specific manner",
+      "تنظيم الجزيئات بطريقة نوعية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Regarding the characters of living matter, non-living matter:",
+    "ar": "بخصوص صفات المادّة الحيّة، فإنّ المادّة غير الحيّة:",
+    "options": [
+     [
+      "May share one or another of them but not all collectively",
+      "قد تشترك في صفة أو أخرى منها لكن ليس كلّها مجتمعة"
+     ],
+     [
+      "Shows all of them together",
+      "تُظهرها كلّها معًا"
+     ],
+     [
+      "Shares none of them",
+      "لا تشترك في أيّ منها"
+     ],
+     [
+      "Shares only the genetic ones",
+      "تشترك في الوراثية منها فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The correct order of structural organization mentioned in the lecture is:",
+    "ar": "الترتيب البنائي الصحيح المذكور في المحاضرة هو:",
+    "options": [
+     [
+      "Molecules → sub-atoms → atoms → tissues → cells",
+      "جزيئات ← دون-ذرّات ← ذرّات ← أنسجة ← خلايا"
+     ],
+     [
+      "Atoms → cells → molecules → organs → tissues",
+      "ذرّات ← خلايا ← جزيئات ← أعضاء ← أنسجة"
+     ],
+     [
+      "Sub-atoms → atoms → molecules → cells → tissues → organs",
+      "دون-ذرّات ← ذرّات ← جزيئات ← خلايا ← أنسجة ← أعضاء"
+     ],
+     [
+      "Cells → tissues → molecules → atoms → organs",
+      "خلايا ← أنسجة ← جزيئات ← ذرّات ← أعضاء"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "“Living things are sensitive” means that they:",
+    "ar": "«الكائنات الحيّة حسّاسة» تعني أنّها:",
+    "options": [
+     [
+      "Respond only to light",
+      "تستجيب للضوء فقط"
+     ],
+     [
+      "Respond to stimuli using exogenous energy",
+      "تستجيب للمنبّهات مستعملةً طاقة خارجية المنشأ"
+     ],
+     [
+      "Do not respond to stimuli",
+      "لا تستجيب للمنبّهات"
+     ],
+     [
+      "Respond to stimuli using endogenous energy",
+      "تستجيب للمنبّهات مستعملةً طاقة داخلية المنشأ"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Keeping their own identity through variation, adaptation and survival means:",
+    "ar": "الاحتفاظ بالهويّة الخاصّة عبر التباين والتكيّف والبقاء يعني:",
+    "options": [
+     [
+      "Reproduction",
+      "التكاثر"
+     ],
+     [
+      "Metabolism",
+      "الأيض"
+     ],
+     [
+      "Evolution",
+      "التطوّر"
+     ],
+     [
+      "Irritability",
+      "التهيّج"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Cellular organisms are grouped as:",
+    "ar": "تُجمَّع الكائنات الخلوية في:",
+    "options": [
+     [
+      "Bacteria, Viruses, Plants and Animals",
+      "البكتيريا، والفيروسات، والنباتات، والحيوانات"
+     ],
+     [
+      "Bacteria, Fungi, Protista, Plants, Animals including Human",
+      "البكتيريا، والفطريات، والطلائعيات، والنباتات، والحيوانات ومنها الإنسان"
+     ],
+     [
+      "Viroids, Plasmids, Prions and Fungi",
+      "أشباه الفيروسات، والبلازميدات، والبريونات، والفطريات"
+     ],
+     [
+      "Plants and Animals only",
+      "النباتات والحيوانات فقط"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The “Living Forms” mentioned in the lecture are:",
+    "ar": "«الصور الحيّة» المذكورة في المحاضرة هي:",
+    "options": [
+     [
+      "Viruses, Viroids, Plasmids and Prions",
+      "الفيروسات، وأشباه الفيروسات، والبلازميدات، والبريونات"
+     ],
+     [
+      "Bacteria, Fungi and Protista",
+      "البكتيريا، والفطريات، والطلائعيات"
+     ],
+     [
+      "Cells, tissues and organs",
+      "الخلايا، والأنسجة، والأعضاء"
+     ],
+     [
+      "Enzymes, lipids and ATP",
+      "الإنزيمات، والدهون، و`ATP`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "All of the following are characters of the Living Forms EXCEPT:",
+    "ar": "كلّ ما يلي من خصائص الصور الحيّة عدا:",
+    "options": [
+     [
+      "They are capable of genetic variation and survival",
+      "قادرة على التباين الوراثي والبقاء"
+     ],
+     [
+      "They are non-cellular",
+      "غير خلوية"
+     ],
+     [
+      "They reproduce inside living cells of other organisms",
+      "تتكاثر داخل الخلايا الحيّة لكائنات أخرى"
+     ],
+     [
+      "They have an active metabolism and grow",
+      "لها أيض نشط وتنمو"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Viruses, viroids, plasmids and prions reproduce:",
+    "ar": "تتكاثر الفيروسات وأشباه الفيروسات والبلازميدات والبريونات:",
+    "options": [
+     [
+      "In any liquid medium",
+      "في أيّ وسط سائل"
+     ],
+     [
+      "Inside living cells of other living organisms",
+      "داخل الخلايا الحيّة لكائنات حيّة أخرى"
+     ],
+     [
+      "By binary fission outside cells",
+      "بالانشطار الثنائي خارج الخلايا"
+     ],
+     [
+      "They never reproduce",
+      "لا تتكاثر أبدًا"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Table 1, living matter is described as:",
+    "ar": "في الجدول 1 تُوصَف المادّة الحيّة بأنّها:",
+    "options": [
+     [
+      "Organic but simple",
+      "عضوية لكن بسيطة"
+     ],
+     [
+      "Non-organic and simple",
+      "غير عضوية وبسيطة"
+     ],
+     [
+      "Organic and highly complicated",
+      "عضوية وعالية التعقيد"
+     ],
+     [
+      "Non-organic but complicated",
+      "غير عضوية لكن معقّدة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Table 1, non-living matter is described as:",
+    "ar": "في الجدول 1 تُوصَف المادّة غير الحيّة بأنّها:",
+    "options": [
+     [
+      "non-organic or organic",
+      "غير عضوية أو عضوية"
+     ],
+     [
+      "Organic only",
+      "عضوية فقط"
+     ],
+     [
+      "non-organic only",
+      "غير عضوية فقط"
+     ],
+     [
+      "Always highly complicated",
+      "عالية التعقيد دائمًا"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "According to Table 1, the sensitivity of non-living matter is:",
+    "ar": "حسب الجدول 1، حسّاسية المادّة غير الحيّة:",
+    "options": [
+     [
+      "Absent, or occasional with exogenous needed energy",
+      "معدومة، أو عَرَضية بطاقة خارجية المنشأ"
+     ],
+     [
+      "Always present with endogenous energy",
+      "موجودة دائمًا بطاقة داخلية المنشأ"
+     ],
+     [
+      "Equal to that of living matter",
+      "مساوية لحسّاسية المادّة الحيّة"
+     ],
+     [
+      "Present only in organic matter",
+      "موجودة في العضوية فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "According to Table 1, non-living matter:",
+    "ar": "حسب الجدول 1، المادّة غير الحيّة:",
+    "options": [
+     [
+      "Has a complete metabolism",
+      "لها أيض كامل"
+     ],
+     [
+      "Grows and reproduces",
+      "تنمو وتتكاثر"
+     ],
+     [
+      "May occasionally grow but does not reproduce",
+      "قد تنمو أحيانًا لكنها لا تتكاثر"
+     ],
+     [
+      "Reproduces but does not grow",
+      "تتكاثر لكنها لا تنمو"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "According to Table 1, variation in non-living matter is:",
+    "ar": "حسب الجدول 1، التباين في المادّة غير الحيّة:",
+    "options": [
+     [
+      "Impossible",
+      "مستحيل"
+     ],
+     [
+      "Genetic and adaptive",
+      "وراثي وتكيّفي"
+     ],
+     [
+      "A result of evolution",
+      "ناتج عن التطوّر"
+     ],
+     [
+      "Induced by external forces",
+      "تحدثه قوى خارجية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The theory that life suddenly forms from non-living materials is:",
+    "ar": "النظرية التي تقول إنّ الحياة تتكوّن فجأة من موادّ غير حيّة هي:",
+    "options": [
+     [
+      "Cell Theory",
+      "نظرية الخلية"
+     ],
+     [
+      "Spontaneous Generation",
+      "التولّد التلقائي"
+     ],
+     [
+      "Natural Selection",
+      "الانتخاب الطبيعي"
+     ],
+     [
+      "The RNA world",
+      "عالم `RNA`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Spontaneous generation was based on superficial observations such as:",
+    "ar": "استند التولّد التلقائي إلى ملاحظات سطحية مثل:",
+    "options": [
+     [
+      "Appearance of insects or larvae in fermented vinegar or moistened stored fruits",
+      "ظهور الحشرات أو اليرقات في الخلّ المتخمّر أو الفواكه المخزونة المبلّلة"
+     ],
+     [
+      "Growth of bacteria on agar plates",
+      "نموّ البكتيريا على أطباق الآكار"
+     ],
+     [
+      "Division of cells under the microscope",
+      "انقسام الخلايا تحت المجهر"
+     ],
+     [
+      "Formation of amino acids by electric discharge",
+      "تكوّن الأحماض الأمينية بالتفريغ الكهربائي"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Spontaneous generation was experimentally defeated by:",
+    "ar": "دُحض التولّد التلقائي تجريبيًّا على يد:",
+    "options": [
+     [
+      "Robert Hooke in the Seventeenth century",
+      "روبرت هوك في القرن السابع عشر"
+     ],
+     [
+      "Miller and Urey in 1953",
+      "ميلر ويوري سنة `1953`"
+     ],
+     [
+      "Luis Pasteur in the Nineteenth century",
+      "لويس باستور في القرن التاسع عشر"
+     ],
+     [
+      "Charles Darwin in 1859",
+      "تشارلز داروين سنة `1859`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The Cell Theory states that:",
+    "ar": "تنصّ نظرية الخلية على أنّ:",
+    "options": [
+     [
+      "Cells arise from non-living matter",
+      "الخلايا تنشأ من مادّة غير حيّة"
+     ],
+     [
+      "Cell evolves from cell",
+      "الخلية تنشأ من خلية"
+     ],
+     [
+      "Cells arise from viruses",
+      "الخلايا تنشأ من الفيروسات"
+     ],
+     [
+      "Cells cannot divide",
+      "الخلايا لا تنقسم"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "According to the cosmological data, the solar system was formed about:",
+    "ar": "وفقًا للبيانات الكونية تكوّنت المجموعة الشمسية قبل نحو:",
+    "options": [
+     [
+      "10 billion years ago",
+      "10 مليارات سنة"
+     ],
+     [
+      "3.5 billion years ago",
+      "3.5 مليار سنة"
+     ],
+     [
+      "1 billion years ago",
+      "مليار سنة"
+     ],
+     [
+      "5 billion years ago",
+      "5 مليارات سنة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Biological evidence suggests that the first living organisms were formed:",
+    "ar": "تشير الأدلّة البيولوجية إلى أنّ أوّل الكائنات الحيّة تكوّنت قبل:",
+    "options": [
+     [
+      "3.5 billion years ago",
+      "3.5 مليار سنة"
+     ],
+     [
+      "5 billion years ago",
+      "5 مليارات سنة"
+     ],
+     [
+      "500 million years ago",
+      "500 مليون سنة"
+     ],
+     [
+      "3.5 million years ago",
+      "3.5 مليون سنة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The cell is compared in the lecture to:",
+    "ar": "تُشبَّه الخلية في المحاضرة بـ:",
+    "options": [
+     [
+      "A single factory machine",
+      "ماكنة مصنع واحدة"
+     ],
+     [
+      "An industrial city or even a state",
+      "مدينة صناعية بل دولة"
+     ],
+     [
+      "A closed empty box",
+      "صندوق مغلق فارغ"
+     ],
+     [
+      "A drop of water",
+      "قطرة ماء"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Which is NOT one of the most essential chemical components of the living cell as listed?",
+    "ar": "أيّها ليس من أهمّ المكوّنات الكيميائية للخلية الحيّة كما ذُكرت؟",
+    "options": [
+     [
+      "Lipids and ATP",
+      "الدهون و`ATP`"
+     ],
+     [
+      "Nucleic acids (DNA and RNA)",
+      "الأحماض النووية (`DNA` و`RNA`)"
+     ],
+     [
+      "Enzymes (protein) and polysaccharides",
+      "الإنزيمات (بروتين) والسكّريات المتعدّدة"
+     ],
+     [
+      "Cellulose fibres",
+      "ألياف السليلوز"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The function of DNA is:",
+    "ar": "وظيفة `DNA` هي:",
+    "options": [
+     [
+      "Storage of energy",
+      "خزن الطاقة"
+     ],
+     [
+      "Catalysis of chemical reactions",
+      "حفز التفاعلات الكيميائية"
+     ],
+     [
+      "Storage of information needed for copying itself and protein formation",
+      "خزن المعلومات اللازمة لنسخ نفسه وتكوين البروتين"
+     ],
+     [
+      "Building the cell membrane",
+      "بناء غشاء الخلية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "DNA cannot:",
+    "ar": "`DNA` لا يستطيع:",
+    "options": [
+     [
+      "Catalyze chemical reactions",
+      "حفز التفاعلات الكيميائية"
+     ],
+     [
+      "Store genetic information",
+      "خزن المعلومات الوراثية"
+     ],
+     [
+      "Be copied",
+      "أن يُنسَخ"
+     ],
+     [
+      "Direct protein formation",
+      "توجيه تكوين البروتين"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Enzymes catalyze almost all biochemical reactions, but they cannot:",
+    "ar": "تحفز الإنزيمات معظم التفاعلات الكيموحيوية، لكنها لا تستطيع:",
+    "options": [
+     [
+      "Form cell components",
+      "تكوين مكوّنات الخلية"
+     ],
+     [
+      "Store the information needed for nucleic acid or protein synthesis",
+      "خزن المعلومات اللازمة لبناء الأحماض النووية أو البروتين"
+     ],
+     [
+      "Work inside the cell",
+      "العمل داخل الخلية"
+     ],
+     [
+      "Act on nucleic acids",
+      "التأثير في الأحماض النووية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Polysaccharides are:",
+    "ar": "السكّريات المتعدّدة هي:",
+    "options": [
+     [
+      "Polymers of glycerol and fatty acids",
+      "بوليمرات من الغليسرول والأحماض الدهنية"
+     ],
+     [
+      "Polymers of amino acids",
+      "بوليمرات من الأحماض الأمينية"
+     ],
+     [
+      "Polymers of simple sugar molecules that store energy",
+      "بوليمرات من جزيئات سكّر بسيطة تخزن الطاقة"
+     ],
+     [
+      "Nucleotide chains",
+      "سلاسل من النيوكليوتيدات"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Lipids are polymers of:",
+    "ar": "الدهون بوليمرات من:",
+    "options": [
+     [
+      "Nucleotides",
+      "النيوكليوتيدات"
+     ],
+     [
+      "Simple sugars",
+      "السكّريات البسيطة"
+     ],
+     [
+      "Amino acids",
+      "الأحماض الأمينية"
+     ],
+     [
+      "Glycerol and fatty acids",
+      "الغليسرول والأحماض الدهنية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The molecule that stores and liberates the chemical energy required in chemical reactions is:",
+    "ar": "الجزيء الذي يخزن الطاقة الكيميائية اللازمة للتفاعلات ويحرّرها هو:",
+    "options": [
+     [
+      "DNA",
+      "`DNA`"
+     ],
+     [
+      "ATP",
+      "`ATP`"
+     ],
+     [
+      "RNA",
+      "`RNA`"
+     ],
+     [
+      "Glycerol",
+      "الغليسرول"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Compared with nucleic acids and protein, the ATP molecule is:",
+    "ar": "مقارنةً بالأحماض النووية والبروتين، فإنّ جزيء `ATP`:",
+    "options": [
+     [
+      "Not a molecule at all",
+      "ليس جزيئًا أصلًا"
+     ],
+     [
+      "Much larger and more complicated",
+      "أكبر وأعقد بكثير"
+     ],
+     [
+      "Of the same size",
+      "بالحجم نفسه"
+     ],
+     [
+      "Much smaller and simpler",
+      "أصغر وأبسط بكثير"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The kind of RNA that can store genetic information and catalyze its own copying is:",
+    "ar": "نوع `RNA` الذي يستطيع خزن المعلومات الوراثية وحفز نسخ نفسه هو:",
+    "options": [
+     [
+      "Ribozymes",
+      "الرايبوزيمات"
+     ],
+     [
+      "Messenger RNA",
+      "`RNA` الرسول"
+     ],
+     [
+      "Transfer RNA",
+      "`RNA` الناقل"
+     ],
+     [
+      "Ribosomal RNA",
+      "`RNA` الرايبوسومي"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Ribozymes were discovered in:",
+    "ar": "اكتُشفت الرايبوزيمات في:",
+    "options": [
+     [
+      "The Nineteenth century",
+      "القرن التاسع عشر"
+     ],
+     [
+      "1953",
+      "`1953`"
+     ],
+     [
+      "The 1980s",
+      "ثمانينيات القرن الماضي"
+     ],
+     [
+      "The 1960s",
+      "ستّينيات القرن الماضي"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The discovery of ribozymes answered the big question by showing that:",
+    "ar": "أجاب اكتشاف الرايبوزيمات عن السؤال الكبير بأن بيّن أنّ:",
+    "options": [
+     [
+      "Neither of them existed early",
+      "لا هذا ولا ذاك وُجد مبكّرًا"
+     ],
+     [
+      "Protein came first",
+      "البروتين جاء أوّلًا"
+     ],
+     [
+      "Both appeared at the same moment",
+      "كليهما ظهر في اللحظة نفسها"
+     ],
+     [
+      "Nucleic acid came first",
+      "الحمض النووي جاء أوّلًا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Why did DNA replace RNA for the storage of genetic information?",
+    "ar": "لماذا حلّ `DNA` محلّ `RNA` في خزن المعلومات الوراثية؟",
+    "options": [
+     [
+      "Because RNA is chemically less stable than DNA",
+      "لأنّ `RNA` أقلّ ثباتًا كيميائيًّا من `DNA`"
+     ],
+     [
+      "Because RNA cannot be copied",
+      "لأنّ `RNA` لا يمكن نسخه"
+     ],
+     [
+      "Because DNA catalyzes reactions",
+      "لأنّ `DNA` يحفز التفاعلات"
+     ],
+     [
+      "Because RNA is larger than DNA",
+      "لأنّ `RNA` أكبر من `DNA`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The conversion of RNA into DNA is thought to be mediated by:",
+    "ar": "يُعتقد أنّ تحوّل `RNA` إلى `DNA` يتمّ بوساطة:",
+    "options": [
+     [
+      "Ribozymes of modern cells",
+      "رايبوزيمات الخلايا الحديثة"
+     ],
+     [
+      "DNA polymerase of bacteria",
+      "بوليميراز `DNA` البكتيري"
+     ],
+     [
+      "Reverse transcriptase of extinct retroviruses",
+      "إنزيم النسخ العكسي من فيروسات قهقرية منقرضة"
+     ],
+     [
+      "Reverse transcriptase of plants",
+      "إنزيم النسخ العكسي النباتي"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In all living cells, the role of RNA in protein synthesis is to:",
+    "ar": "في جميع الخلايا الحيّة، دور `RNA` في بناء البروتين هو:",
+    "options": [
+     [
+      "Store the genetic information permanently",
+      "خزن المعلومات الوراثية بصورة دائمة"
+     ],
+     [
+      "Carry the transcribed part of DNA used to link amino acids",
+      "حمل الجزء المنسوخ من `DNA` المستعمل في ربط الأحماض الأمينية"
+     ],
+     [
+      "Catalyze all cell reactions",
+      "حفز كلّ تفاعلات الخلية"
+     ],
+     [
+      "Form the cell membrane",
+      "تكوين غشاء الخلية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The Miller–Urey experiment was performed in:",
+    "ar": "أُجريت تجربة ميلر–يوري سنة:",
+    "options": [
+     [
+      "1980",
+      "`1980`"
+     ],
+     [
+      "1935",
+      "`1935`"
+     ],
+     [
+      "1953",
+      "`1953`"
+     ],
+     [
+      "1859",
+      "`1859`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The gases placed in the closed system of the Miller–Urey experiment were:",
+    "ar": "الغازات التي وُضعت في النظام المغلق لتجربة ميلر–يوري هي:",
+    "options": [
+     [
+      "Oxygen, nitrogen and carbon dioxide",
+      "الأوكسجين والنيتروجين وثاني أوكسيد الكربون"
+     ],
+     [
+      "Water, hydrogen, ammonia and methane",
+      "الماء والهيدروجين والأمونيا والميثان"
+     ],
+     [
+      "Methane and oxygen only",
+      "الميثان والأوكسجين فقط"
+     ],
+     [
+      "Ammonia and chlorine",
+      "الأمونيا والكلور"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In the Miller–Urey experiment the mixture was subjected to:",
+    "ar": "في تجربة ميلر–يوري أُخضع الخليط إلى:",
+    "options": [
+     [
+      "Freezing then thawing",
+      "التجميد ثمّ الإذابة"
+     ],
+     [
+      "Boiling for three days",
+      "الغليان ثلاثة أيّام"
+     ],
+     [
+      "Ultraviolet light only",
+      "الأشعّة فوق البنفسجية فقط"
+     ],
+     [
+      "Electric discharge like lightning",
+      "تفريغ كهربائي مثل البرق"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The molecules formed within a few days in the Miller–Urey experiment included:",
+    "ar": "من الجزيئات التي تكوّنت خلال أيّام قليلة في تجربة ميلر–يوري:",
+    "options": [
+     [
+      "Amino acids and nucleobases",
+      "الأحماض الأمينية والقواعد النووية"
+     ],
+     [
+      "Complete DNA strands",
+      "شرائط `DNA` كاملة"
+     ],
+     [
+      "Living bacterial cells",
+      "خلايا بكتيرية حيّة"
+     ],
+     [
+      "Ribozymes",
+      "الرايبوزيمات"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The closed system of Miller and Urey was designed to mimic:",
+    "ar": "صُمّم النظام المغلق لميلر ويوري ليحاكي:",
+    "options": [
+     [
+      "The early earth atmosphere",
+      "الغلاف الجوّي للأرض البدائية"
+     ],
+     [
+      "The inside of a living cell",
+      "داخل الخلية الحيّة"
+     ],
+     [
+      "The surface of the sun",
+      "سطح الشمس"
+     ],
+     [
+      "Deep sea water today",
+      "ماء البحر العميق اليوم"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "According to the lecture, life almost certainly originated:",
+    "ar": "حسب المحاضرة، نشأت الحياة شبه المؤكّد:",
+    "options": [
+     [
+      "Without any natural selection",
+      "بلا أيّ انتخاب طبيعي"
+     ],
+     [
+      "Suddenly in one complete step",
+      "فجأةً في خطوة واحدة كاملة"
+     ],
+     [
+      "From outer space only",
+      "من الفضاء الخارجي فقط"
+     ],
+     [
+      "In a series of small steps, each building on previous complexity",
+      "عبر سلسلة خطوات صغيرة تبني كلٌّ منها على تعقيد سابق"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "What enclosed the self-copying systems of nucleic acids and proteins?",
+    "ar": "ما الذي أحاط بالأنظمة الذاتية النسخ من الأحماض النووية والبروتينات؟",
+    "options": [
+     [
+      "A protein capsid",
+      "محفظة بروتينية"
+     ],
+     [
+      "A lipid membrane",
+      "غشاء دهني"
+     ],
+     [
+      "A cellulose wall",
+      "جدار سليلوزي"
+     ],
+     [
+      "A layer of ATP",
+      "طبقة من `ATP`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "LUCA stands for:",
+    "ar": "`LUCA` اختصار لـ:",
+    "options": [
+     [
+      "Living Universal Cellular Agent",
+      "العامل الخلوي الشامل الحيّ"
+     ],
+     [
+      "Late Unicellular Cell Ancestor",
+      "سلف الخلية وحيدة الخلية المتأخّر"
+     ],
+     [
+      "Last Universal Common Ancestor",
+      "السلف المشترك الأخير الشامل"
+     ],
+     [
+      "Last Unique Cellular Atom",
+      "آخر ذرّة خلوية فريدة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "From LUCA there developed:",
+    "ar": "تطوّر من `LUCA`:",
+    "options": [
+     [
+      "Bacteria and Archaea",
+      "البكتيريا والعتائق"
+     ],
+     [
+      "Plants and animals directly",
+      "النباتات والحيوانات مباشرةً"
+     ],
+     [
+      "Viruses and prions",
+      "الفيروسات والبريونات"
+     ],
+     [
+      "Fungi only",
+      "الفطريات فقط"
+     ]
+    ],
+    "answer": "a"
+   }
+  ],
+  "tf": [
+   {
+    "en": "Biology is the science that studies life and living organisms.",
+    "ar": "علم الأحياء هو العلم الذي يدرس الحياة والكائنات الحيّة.",
+    "answer": "T"
+   },
+   {
+    "en": "The Greek word logos means life.",
+    "ar": "الكلمة اليونانية `logos` تعني الحياة.",
+    "answer": "F"
+   },
+   {
+    "en": "All elements found in living matter are also found in non-living matter.",
+    "ar": "كلّ العناصر الموجودة في المادّة الحيّة موجودة أيضًا في المادّة غير الحيّة.",
+    "answer": "T"
+   },
+   {
+    "en": "Living matter shows the characters of life all together.",
+    "ar": "تُظهر المادّة الحيّة صفات الحياة كلّها معًا.",
+    "answer": "T"
+   },
+   {
+    "en": "Living things respond to stimuli using exogenous energy.",
+    "ar": "تستجيب الكائنات الحيّة للمنبّهات مستعملةً طاقة خارجية المنشأ.",
+    "answer": "F"
+   },
+   {
+    "en": "Viruses, viroids, plasmids and prions have an active metabolism and grow.",
+    "ar": "الفيروسات وأشباه الفيروسات والبلازميدات والبريونات لها أيض نشط وتنمو.",
+    "answer": "F"
+   },
+   {
+    "en": "Spontaneous generation was defeated experimentally by Pasteur in the nineteenth century.",
+    "ar": "دُحض التولّد التلقائي تجريبيًّا على يد باستور في القرن التاسع عشر.",
+    "answer": "T"
+   },
+   {
+    "en": "The Cell Theory states that a cell evolves from non-living matter.",
+    "ar": "تنصّ نظرية الخلية على أنّ الخلية تنشأ من مادّة غير حيّة.",
+    "answer": "F"
+   },
+   {
+    "en": "DNA can catalyze chemical reactions.",
+    "ar": "يستطيع `DNA` حفز التفاعلات الكيميائية.",
+    "answer": "F"
+   },
+   {
+    "en": "Ribozymes can store genetic information and catalyze their own copying.",
+    "ar": "تستطيع الرايبوزيمات خزن المعلومات الوراثية وحفز نسخ نفسها.",
+    "answer": "T"
+   },
+   {
+    "en": "RNA is chemically more stable than DNA.",
+    "ar": "`RNA` أكثر ثباتًا كيميائيًّا من `DNA`.",
+    "answer": "F"
+   },
+   {
+    "en": "The Miller–Urey experiment produced complete living cells within a few days.",
+    "ar": "أنتجت تجربة ميلر–يوري خلايا حيّة كاملة خلال أيّام قليلة.",
+    "answer": "F"
+   },
+   {
+    "en": "ATP is a much smaller and simpler molecule than nucleic acids and proteins.",
+    "ar": "`ATP` جزيء أصغر وأبسط بكثير من الأحماض النووية والبروتينات.",
+    "answer": "T"
+   },
+   {
+    "en": "Bacteria and Archaea developed from LUCA.",
+    "ar": "تطوّرت البكتيريا والعتائق من `LUCA`.",
+    "answer": "T"
+   }
+  ],
+  "traps": [],
+  "important": [
+   {
+    "en": "Define Biology and give the origin of the word.",
+    "ar": "عرّف علم الأحياء واذكر أصل الكلمة.",
+    "answer_en": "Biology is the science that studies life and living organisms. The word comes from the Greek bios (life) and logos (word or knowledge), so biology means “the science of life”.",
+    "answer_ar": "علم الأحياء هو العلم الذي يدرس الحياة والكائنات الحيّة. والكلمة من اليونانية `bios` (الحياة) و`logos` (الكلمة أو المعرفة)، فمعنى `biology` «علم الحياة»."
+   },
+   {
+    "en": "List the characteristics of life mentioned in the lecture.",
+    "ar": "عدّد خصائص الحياة المذكورة في المحاضرة.",
+    "answer_en": "Living matter is built of the same elements as non-living matter but organized in a specific manner; it is structured in an orderly way (sub-atoms → atoms → molecules → cells → tissues → organs); it is sensitive and responds to stimuli using endogenous energy; it is capable of growth, development and reproduction; it keeps its identity through variation, adaptation and survival (evolution); and it is generally cellular, grouped as Bacteria, Fungi, Protista, Plants and Animals including Human.",
+    "answer_ar": "المادّة الحيّة مبنيّة من العناصر نفسها التي في المادّة غير الحيّة لكن بتنظيم نوعي؛ ومبنيّة بترتيب منظّم (دون-ذرّات ← ذرّات ← جزيئات ← خلايا ← أنسجة ← أعضاء)؛ وحسّاسة تستجيب للمنبّهات بطاقة داخلية المنشأ؛ وقادرة على النموّ والتطوّر والتكاثر؛ وتحتفظ بهويّتها عبر التباين والتكيّف والبقاء (التطوّر)؛ وهي عمومًا خلوية وتُجمَّع في البكتيريا والفطريات والطلائعيات والنباتات والحيوانات ومنها الإنسان."
+   },
+   {
+    "en": "Compare living and non-living matter in four points.",
+    "ar": "قارن بين المادّة الحيّة وغير الحيّة في أربع نقاط.",
+    "answer_en": "Living matter is organic, highly complicated, of high specific organization, sensitive with endogenous needed energy, has metabolism, grows and reproduces, and is capable of genetic variation, adaptation and survival. Non-living matter is non-organic or organic, simple or less complicated, has specific organizations, is non-sensitive or occasionally sensitive with exogenous needed energy, may enter chemical reactions and occasionally grow but does not reproduce, and its variation is induced by external forces.",
+    "answer_ar": "المادّة الحيّة عضوية، عالية التعقيد، ذات تنظيم نوعي عالٍ، حسّاسة بطاقة داخلية المنشأ، لها أيض وتنمو وتتكاثر، وقادرة على التباين الوراثي والتكيّف والبقاء. والمادّة غير الحيّة غير عضوية أو عضوية، بسيطة أو أقلّ تعقيدًا، ذات تنظيمات نوعية، غير حسّاسة أو حسّاسة أحيانًا بطاقة خارجية المنشأ، قد تدخل في تفاعلات كيميائية وتنمو أحيانًا لكنها لا تتكاثر، وتباينها تحدثه قوى خارجية."
+   },
+   {
+    "en": "What are the Living Forms and what characterizes them?",
+    "ar": "ما الصور الحيّة وما الذي يميّزها؟",
+    "answer_en": "Viruses, viroids, plasmids and prions. They are non-cellular, have no metabolism and do not grow, can reproduce inside living cells of other living organisms, and are capable of genetic variation and survival.",
+    "answer_ar": "هي الفيروسات وأشباه الفيروسات والبلازميدات والبريونات. وهي غير خلوية، ليس لها أيض ولا تنمو، وتستطيع التكاثر داخل الخلايا الحيّة لكائنات حيّة أخرى، وقادرة على التباين الوراثي والبقاء."
+   },
+   {
+    "en": "Name the most essential chemical components of the living cell and the job of each.",
+    "ar": "اذكر أهمّ المكوّنات الكيميائية للخلية الحيّة ووظيفة كلّ منها.",
+    "answer_en": "DNA stores the information needed for copying itself and for protein formation but cannot catalyze reactions; enzymes (proteins) catalyze almost all biochemical reactions but cannot store information; polysaccharides are polymers of simple sugars that store energy; lipids are polymers of glycerol and fatty acids that form part of cellular structures and preserve energy; ATP stores and liberates the chemical energy required in reactions.",
+    "answer_ar": "`DNA` يخزن المعلومات اللازمة لنسخ نفسه ولتكوين البروتين لكنّه لا يحفز التفاعلات؛ والإنزيمات (بروتينات) تحفز معظم التفاعلات الكيموحيوية لكنّها لا تخزن المعلومات؛ والسكّريات المتعدّدة بوليمرات من سكّريات بسيطة تخزن الطاقة؛ والدهون بوليمرات من الغليسرول والأحماض الدهنية تكوّن جزءًا من التراكيب الخلوية وتحفظ الطاقة؛ و`ATP` يخزن الطاقة الكيميائية اللازمة للتفاعلات ويحرّرها."
+   },
+   {
+    "en": "Which came first, DNA or protein? Explain the answer.",
+    "ar": "أيّهما جاء أوّلًا، `DNA` أم البروتين؟ اشرح الجواب.",
+    "answer_en": "The problem continued until the 1980s, when ribozymes — a kind of RNA that can store genetic information and catalyze its own copying — were discovered. Thus nucleic acid came first. Because RNA is chemically less stable, DNA later replaced it for storing genetic information while RNA mediates protein synthesis; the conversion of RNA into DNA is thought to be mediated by reverse transcriptase of extinct retroviruses.",
+    "answer_ar": "بقيت المشكلة حتى ثمانينيات القرن الماضي حين اكتُشفت الرايبوزيمات، وهي نوع من `RNA` يستطيع خزن المعلومات الوراثية وحفز نسخ نفسه، فكان الحمض النووي أوّلًا. ولأنّ `RNA` أقلّ ثباتًا كيميائيًّا حلّ `DNA` محلّه لاحقًا في خزن المعلومات الوراثية بينما يتوسّط `RNA` بناء البروتين؛ ويُعتقد أنّ تحوّل `RNA` إلى `DNA` تمّ بوساطة إنزيم النسخ العكسي من فيروسات قهقرية منقرضة."
+   },
+   {
+    "en": "Describe the Miller–Urey experiment and its conclusion.",
+    "ar": "صِف تجربة ميلر–يوري ونتيجتها.",
+    "answer_en": "In 1953 they put water (H2O), hydrogen (H2), ammonia (NH3) and methane (CH4) in a closed system and subjected it to electric discharge, mimicking the early earth atmosphere. Within a few days many kinds of organic molecules formed, including amino acids and nucleobases, proving that more complex organic molecules can be formed from simple organic and inorganic molecules.",
+    "answer_ar": "سنة `1953` وضعا في نظام مغلق ماءً (`H2O`) وهيدروجينًا (`H2`) وأمونيا (`NH3`) وميثانًا (`CH4`)، وأخضعاه لتفريغ كهربائي يحاكي الغلاف الجوّي للأرض البدائية. وخلال أيّام قليلة تكوّنت أنواع كثيرة من الجزيئات العضوية منها الأحماض الأمينية والقواعد النووية، ممّا أثبت أنّ جزيئات عضوية أعقد يمكن أن تتكوّن من جزيئات عضوية وغير عضوية بسيطة."
+   }
+  ]
+ }
+}
