@@ -10,7 +10,8 @@ def dark(inner, ghost="IMMUNITY", rail="The Human Immune System", fl="", fr=""):
     pages.append(f'<section class="page dark"><div class="grid"></div><div class="glow"></div>{g}{r}'
                  f'<div class="corner c1"></div><div class="corner c2"></div>{inner}{f}</section>')
 
-def light(eyebrow, title, body, n, lead=""):
+def light(eyebrow, title, body, n=None, lead=""):
+    n = len(pages) + 1
     ld = f'<div class="lead">{lead}</div>' if lead else ""
     pages.append(f'''<section class="page light">
  <div class="hdr"><div class="eyebrow"><i class="sq"></i><span>{eyebrow}</span><i class="ln"></i></div><h2>{title}</h2>{ld}</div>
@@ -64,7 +65,8 @@ def divider(no, title, items, ghost):
 
 # ───────────────── 2 · divider I
 divider("01", "Understanding<br>immunity", ["What immunity means and the words we use",
-        "Why it matters at the bedside", "The three lines of defence"], "DEFENCE")
+        "The functions of the immune system", "The three lines of defence",
+        "Inflammation and phagocytosis"], "DEFENCE")
 
 # ───────────────── 3 · definition
 light("Introduction", "What is <em>immunity</em>?", f'''
@@ -87,6 +89,26 @@ light("Introduction", "What is <em>immunity</em>?", f'''
              "Immunity guides isolation, wound care and patient teaching."])}
  </div></div>''', 3)
 
+# ───────────────── 4 · functions
+light("Introduction", "Functions of the immune system", """
+<div style="display:flex;gap:.34in;height:3.5in">
+""" + "".join(f"""<div class="card {c}" style="flex:1;padding:.24in .24in;display:flex;flex-direction:column">
+   <div style="font-family:Playfair;font-weight:700;font-size:19pt;color:{k}">{t}</div>
+   <div style="font-size:12pt;line-height:1.5;margin-top:.12in;flex:1">{b}</div></div>"""
+ for t, b, c, k in [
+  ("Defence", "Recognises and destroys bacteria, viruses, fungi and parasites, and neutralises their toxins before they damage the tissue.", "", "var(--teal)"),
+  ("Homeostasis", "Removes dead, damaged and worn-out cells so that the tissue can repair itself and keep working normally.", "green", "var(--green)"),
+  ("Surveillance", "Watches the body's own cells and destroys abnormal ones, which is the first barrier against cancer.", "amber", "var(--amber)")]) + """
+</div>
+<div style="display:flex;gap:.34in;margin-top:.26in">
+ <div class="card w" style="flex:1;padding:.2in .24in">
+  <div class="kicker" style="margin-bottom:.08in">It must also know what NOT to attack</div>
+  <div style="font-size:12pt;line-height:1.45">The ability of the immune system to recognise the body's own tissue and not react against it is called <b>self-tolerance</b>. When tolerance is lost, an autoimmune disease develops.</div></div>
+ <div class="card w" style="flex:1;padding:.2in .24in">
+  <div class="kicker" style="margin-bottom:.08in">Two properties of the adaptive system</div>
+  <div style="font-size:12pt;line-height:1.45"><b>Specificity</b> — each response is directed against one particular antigen. <b>Memory</b> — the second meeting with the same antigen is met faster and more strongly.</div></div>
+</div>""", 4)
+
 # ───────────────── 4 · lines of defence
 light("Introduction", "The three lines of defence", f'''
 <div style="display:flex;gap:.42in;height:100%">
@@ -96,7 +118,16 @@ light("Introduction", "The three lines of defence", f'''
          ("Third line", "B and T lymphocytes and antibodies — specific, with memory")], gap=".18in", pad=".18in .2in", tsize="14.5pt")}
   <div style="margin-top:.2in;font-size:11.5pt;font-style:italic;color:var(--muted)">The first two lines are innate; the third is adaptive.</div>
  </div>
- <div style="flex:1">{fig("fig1.png")}</div></div>''', 4)
+ <div style="flex:1">{fig("fig1.png")}</div></div>''', 5)
+
+# ───────────────── inflammation & phagocytosis
+light("Non-specific defence", "Inflammation and <em>phagocytosis</em>", f'''
+<div style="height:3.95in">{fig("fig9.png")}</div>
+<div style="display:flex;gap:.3in;margin-top:.22in">
+ <div class="card" style="flex:1;padding:.16in .24in"><span style="font-size:12.5pt;font-weight:700;color:var(--teal)">Inflammation</span>
+  <span style="font-size:12.5pt"> is the local reaction of the tissue to injury or infection — it limits the damage and brings the defence cells to the site.</span></div>
+ <div class="card green" style="flex:1;padding:.16in .24in"><span style="font-size:12.5pt;font-weight:700;color:var(--green)">Phagocytosis</span>
+  <span style="font-size:12.5pt"> is the engulfing and digestion of the microbe by neutrophils and macrophages — pus is the remains of this battle.</span></div></div>''')
 
 # ───────────────── 5 · divider II
 divider("02", "Types, structure<br>and response", ["Innate and adaptive immunity", "Active and passive immunity",
@@ -141,6 +172,29 @@ light("Structure", "Cells of the immune system", f'''
 <div class="card" style="margin-top:.26in;padding:.18in .26in">
  <div style="font-size:13pt;font-weight:600;color:var(--deep)">All of them are white blood cells (leukocytes), and all of them begin in the bone marrow.</div></div>''', 9)
 
+# ───────────────── lymphocytes in detail
+light("Structure", "The lymphocytes in <em>detail</em>", """
+<div style="display:flex;gap:.28in;height:2.6in">
+""" + "".join(f"""<div class="card {c}" style="flex:1;padding:.22in .22in">
+  <div style="font-family:Playfair;font-weight:700;font-size:17pt;color:{k}">{t}</div>
+  <div style="font-size:11.5pt;color:var(--muted);margin-top:.03in">{s2}</div>
+  <div style="font-size:11.5pt;line-height:1.45;margin-top:.12in">{b2}</div></div>"""
+ for t, s2, b2, c, k in [
+  ("B lymphocyte", "mature in the bone marrow", "Recognises the antigen, becomes a <b>plasma cell</b> and secretes antibodies. Some become <b>memory B cells</b>.", "", "var(--teal)"),
+  ("Helper T cell", "CD4", "The organiser: activates B cells and macrophages and releases cytokines. This is the cell destroyed by HIV.", "green", "var(--green)"),
+  ("Cytotoxic T cell", "CD8", "Kills the cell that is already infected with a virus, and tumour cells, by direct contact.", "amber", "var(--amber)")]) + """
+</div>
+<div style="display:flex;gap:.28in;height:2.1in;margin-top:.26in">
+""" + "".join(f"""<div class="card {c}" style="flex:1;padding:.22in .22in">
+  <div style="font-family:Playfair;font-weight:700;font-size:17pt;color:{k}">{t}</div>
+  <div style="font-size:11.5pt;color:var(--muted);margin-top:.03in">{s2}</div>
+  <div style="font-size:11.5pt;line-height:1.45;margin-top:.12in">{b2}</div></div>"""
+ for t, s2, b2, c, k in [
+  ("Regulatory T cell", "Treg", "Calms the response down when the infection is over and keeps self-tolerance.", "", "var(--teal)"),
+  ("Memory cells", "B and T", "Live for years and give the fast secondary response — the basis of vaccination.", "rose", "var(--rose)"),
+  ("Natural killer cell", "part of innate immunity", "Kills infected and abnormal cells without needing to recognise a specific antigen first.", "amber", "var(--amber)")]) + """
+</div>""")
+
 # ───────────────── 10 · antibodies
 light("Response", "Antibodies <em>(immunoglobulins)</em>", f'''
 <div style="display:flex;gap:.4in;height:100%">
@@ -152,6 +206,27 @@ light("Response", "Antibodies <em>(immunoglobulins)</em>", f'''
          ("IgE", "allergy and parasitic infection"),
          ("IgD", "on the surface of B cells · helps to activate them")], gap=".12in", pad=".12in .2in", tsize="13.5pt")}
  </div></div>''', 10)
+
+# ───────────────── how antibodies work
+light("Response", "How an antibody <em>works</em>", """
+<div style="display:flex;gap:.3in;height:3.4in">
+""" + "".join(f"""<div class="card {cl}" style="flex:1;padding:.24in .22in;display:flex;flex-direction:column">
+  <div style="font-family:Playfair;font-weight:700;font-size:18pt;color:{k}">{t}</div>
+  <div style="font-size:11.5pt;line-height:1.5;margin-top:.12in;flex:1">{b3}</div></div>"""
+ for t, b3, cl, k in [
+  ("Neutralisation", "The antibody covers the surface of the virus or the toxin so that it can no longer attach to the body cell.", "", "var(--teal)"),
+  ("Opsonisation", "The antibody coats the microbe and makes it easy for the phagocyte to recognise and swallow it.", "green", "var(--green)"),
+  ("Agglutination", "Antibodies clump many microbes together so that they are cleared in one go — the basis of blood grouping tests.", "amber", "var(--amber)"),
+  ("Complement activation", "The antibody–antigen complex activates the complement proteins, which punch holes in the microbe and lyse it.", "rose", "var(--rose)")]) + """
+</div>
+<div class="card w" style="margin-top:.26in;padding:.2in .26in">
+ <div style="font-size:12.5pt;line-height:1.5"><b>Where they are found:</b> IgG in blood and tissue fluid and across the placenta · IgM in blood at the start of infection · IgA in secretions (milk, saliva, tears, mucus) · IgE on mast cells · IgD on the B-cell surface.</div></div>""")
+
+# ───────────────── humoral vs cell-mediated
+light("Response", "Humoral and <em>cell-mediated</em> immunity", f'''
+<div style="height:4.0in">{fig("fig10.png")}</div>
+<div class="card" style="margin-top:.24in;padding:.18in .26in">
+ <div style="font-size:12.5pt;font-weight:600;color:var(--deep)">Both are branches of the adaptive response and both are started by the helper T cell — which is why losing CD4 cells in HIV damages the whole adaptive system.</div></div>''')
 
 # ───────────────── 11 · memory
 light("Response", "Immune response and <em>memory</em>", f'''
@@ -167,8 +242,9 @@ light("Response", "Immune response and <em>memory</em>", f'''
  </div></div>''', 11)
 
 # ───────────────── 12 · divider III
-divider("03", "Clinical<br>relevance", ["When the immune system fails", "Immunodeficiency, allergy and autoimmunity",
-        "The role of the nurse"], "NURSING")
+divider("03", "Clinical<br>relevance", ["When the immune system fails",
+        "The four types of hypersensitivity", "Factors that affect immunity",
+        "Immunization and the types of vaccine", "The role of the nurse"], "NURSING")
 
 # ───────────────── 13 · disorders
 dis = [("Immunodeficiency", "Too weak a response", "Primary (congenital) or secondary: HIV/AIDS, chemotherapy, long-term steroids, malnutrition, diabetes, old age.", "Repeated and opportunistic infections.", ""),
@@ -186,9 +262,46 @@ light("Disorders", "When the immune system <em>fails</em>", f'''
   for t, s, b, r, c in dis)}
 </div>''', 13)
 
+# ───────────────── hypersensitivity
+light("Disorders", "The four types of <em>hypersensitivity</em>", f'''
+<div style="height:3.9in">{fig("fig11.png")}</div>
+<div class="card rose" style="margin-top:.24in;padding:.18in .26in">
+ <div style="font-size:12.5pt;font-weight:600;color:var(--deep)">Anaphylaxis is the emergency: it appears within minutes with airway swelling, wheeze and a falling blood pressure — the nurse stops the drug, calls for help, gives oxygen and prepares adrenaline.</div></div>''')
+
+# ───────────────── factors
+light("Clinical relevance", "Factors that affect <em>immunity</em>", f'''
+<div style="height:3.95in">{fig("fig13.png")}</div>
+<div class="card" style="margin-top:.22in;padding:.18in .26in">
+ <div style="font-size:12.5pt;font-weight:600;color:var(--deep)">A patient with more than one of these factors — an elderly diabetic on steroids, for example — is at high risk, and the plan of care must be built around protecting them.</div></div>''')
+
+# ───────────────── vaccines
+light("Clinical relevance", "Immunization and the types of <em>vaccine</em>", f'''
+<div style="height:4.2in">{fig("fig12.png")}</div>
+<div class="card" style="margin-top:.2in;padding:.16in .26in">
+ <div style="font-size:12.5pt;font-weight:600;color:var(--deep)">A vaccine gives artificial active immunity; an immunoglobulin injection gives artificial passive immunity.</div></div>''')
+
 # ───────────────── 14 · nurse
 light("Nursing", "The role of the <em>nurse</em>", f'''
 <div style="height:100%">{fig("fig8.png")}</div>''', 14)
+
+# ───────────────── references
+light("Closing", "References", """
+<div style="display:flex;gap:.34in;height:100%">
+ <div style="flex:1;display:flex;flex-direction:column;gap:.11in;justify-content:center">
+""" + "".join(f"""<div class="card w" style="padding:.13in .2in;display:flex;gap:.14in;align-items:flex-start">
+   <i class="num">{i}</i><div style="font-size:11.5pt;line-height:1.4">{r}</div></div>"""
+ for i, r in enumerate([
+  "Abbas AK, Lichtman AH, Pillai S. <i>Cellular and Molecular Immunology</i>. 10th ed. Philadelphia: Elsevier; 2022.",
+  "Male D, Peebles RS, Male V. <i>Immunology</i>. 9th ed. Edinburgh: Elsevier; 2020.",
+  "Tortora GJ, Derrickson B. <i>Principles of Anatomy and Physiology</i>. 16th ed. Hoboken: Wiley; 2021.",
+  "Hinkle JL, Cheever KH. <i>Brunner &amp; Suddarth's Textbook of Medical-Surgical Nursing</i>. 15th ed. Philadelphia: Wolters Kluwer; 2022.",
+  "World Health Organization. <i>Immunization, vaccines and biologicals</i>. Geneva: WHO; 2024.",
+  "Centers for Disease Control and Prevention. <i>Epidemiology and Prevention of Vaccine-Preventable Diseases</i> (The Pink Book). 14th ed. Washington DC: CDC; 2021."], 1)) + """
+ </div>
+ <div class="card" style="width:3.6in;padding:.24in .24in;display:flex;flex-direction:column;justify-content:center">
+  <div class="kicker" style="margin-bottom:.12in">About this presentation</div>
+  <div style="font-size:12pt;line-height:1.55">Prepared for the College of Nursing, Bilad Al Rafidain University, under the supervision of Dr. Saja Mohammed.<br><br>All diagrams in this presentation were drawn for it and are not copied from any other source.</div></div>
+</div>""")
 
 # ───────────────── 15 · thank you
 dark('''<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
