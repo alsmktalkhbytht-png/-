@@ -1,0 +1,1341 @@
+{
+ "meta": {
+  "subject_en": "Practical Endocrinology",
+  "subject_ar": "الغدد الصماء العملي",
+  "short_ar": "غدد صماء",
+  "instructor": "م.م. نور إبراهيم جليل",
+  "unit_en": "Lab 1",
+  "unit_ar": "العملي 1",
+  "unit_label": "LAB",
+  "unit_no": "1",
+  "title_en": "ELISA (Enzyme Linked Immunosorbent Assay) — MCQ bank",
+  "title_ar": "ELISA — بنك أسئلة الاختيار من متعدّد",
+  "kind": "Laboratories — عملي",
+  "stage": "The third stage — الثالثة",
+  "file_name": "BIOS - غدد صماء عملي - بنك أسئلة العملي 1 ELISA"
+ },
+ "questions": {
+  "title_en": "Practical Endocrinology — Lab 1: ELISA",
+  "title_ar": "الغدد الصماء العملي — العملي 1: ELISA",
+  "sub": "Comprehensive",
+  "answers_inline": true,
+  "compact": true,
+  "mcq_per_page": 5,
+  "mcq_en": "Comprehensive multiple-choice bank (with answers)",
+  "mcq_ar": "بنك أسئلة شامل من متعدّد (مع الحلول)",
+  "mcq": [
+   {
+    "topic_en": "Antigens and antibodies",
+    "topic_ar": "المستضدات والأضداد"
+   },
+   {
+    "en": "Antigens are macromolecules of:",
+    "ar": "المستضدات جزيئات كبيرة ذات منشأ:",
+    "options": [
+     [
+      "Natural or synthetic origin",
+      "طبيعي أو اصطناعي"
+     ],
+     [
+      "Natural origin only",
+      "طبيعي فقط"
+     ],
+     [
+      "Synthetic origin only",
+      "اصطناعي فقط"
+     ],
+     [
+      "Mineral origin",
+      "معدني"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Chemically, antigens consist of various polymers; which of the following is NOT one of them?",
+    "ar": "كيميائيًّا تتكوّن المستضدات من بوليمرات مختلفة؛ أيّ ممّا يلي ليس منها؟",
+    "options": [
+     [
+      "Polysaccharides",
+      "السكّريات المتعدّدة"
+     ],
+     [
+      "Proteins and polypeptides",
+      "البروتينات وعديدات الببتيد"
+     ],
+     [
+      "Triglycerides",
+      "الدهون الثلاثية"
+     ],
+     [
+      "Nucleoproteins",
+      "البروتينات النووية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The two essential properties of an antigen are:",
+    "ar": "الخاصّيتان الأساسيتان للمستضد هما:",
+    "options": [
+     [
+      "Being large and being coloured",
+      "أن يكون كبيرًا وملوّنًا"
+     ],
+     [
+      "Evoking a specific immune response, and interacting specifically with the products of that response",
+      "استثارة استجابة مناعية نوعية، والتفاعل النوعي مع نواتج تلك الاستجابة"
+     ],
+     [
+      "Being soluble and being stable",
+      "أن يكون ذوّابًا وثابتًا"
+     ],
+     [
+      "Killing the cell and lysing it",
+      "قتل الخلية وتحليلها"
+     ]
+    ],
+    "answer": "b",
+    "note_en": "The immune response may be cellular or humoral, and the products it interacts with are the antibodies or the immunocompetent cells.",
+    "note_ar": "الاستجابة المناعية قد تكون خلوية أو خلطية، والنواتج التي يتفاعل معها هي الأضداد أو الخلايا ذات الكفاءة المناعية."
+   },
+   {
+    "en": "A complete antigen is also called:",
+    "ar": "المستضد الكامل يُسمّى أيضًا:",
+    "options": [
+     [
+      "Epitope",
+      "الحاتمة"
+     ],
+     [
+      "Hapten",
+      "الناشبة (`hapten`)"
+     ],
+     [
+      "Adjuvant",
+      "المساعد المناعي"
+     ],
+     [
+      "Immunogen",
+      "مولّد المناعة (`immunogen`)"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The antigenic determinants carried on the surface of a complete antigen are called:",
+    "ar": "المحدّدات المستضدية المحمولة على سطح المستضد الكامل تُسمّى:",
+    "options": [
+     [
+      "Isotopes",
+      "النظائر"
+     ],
+     [
+      "Paratopes",
+      "المواقع الرابطة (`paratopes`)"
+     ],
+     [
+      "Epitopes",
+      "الحاتمات (`epitopes`)"
+     ],
+     [
+      "Idiotypes",
+      "النمط الذاتي"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Antibodies are produced by:",
+    "ar": "تُنتَج الأضداد بوساطة:",
+    "options": [
+     [
+      "T lymphocytes directly",
+      "اللمفاويات التائية مباشرةً"
+     ],
+     [
+      "Plasma cells resulting from differentiation of B lymphocytes",
+      "الخلايا البلازمية الناتجة من تمايز اللمفاويات البائية"
+     ],
+     [
+      "Macrophages",
+      "البلاعم"
+     ],
+     [
+      "Neutrophils",
+      "العدلات"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Differentiation of B lymphocytes into plasma cells follows:",
+    "ar": "يحدث تمايز اللمفاويات البائية إلى خلايا بلازمية بعد:",
+    "options": [
+     [
+      "Dilution of the serum",
+      "تخفيف المصل"
+     ],
+     [
+      "Exposure to an enzyme",
+      "التعرّض لإنزيم"
+     ],
+     [
+      "Exposure to a substrate",
+      "التعرّض لمادّة أساس"
+     ],
+     [
+      "Stimulation with antigen",
+      "التنبيه بالمستضد"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Chemically, antibodies are a heterogeneous group of:",
+    "ar": "كيميائيًّا، الأضداد مجموعة غير متجانسة من:",
+    "options": [
+     [
+      "Animal glycoproteins",
+      "البروتينات السكّرية الحيوانية"
+     ],
+     [
+      "Plant polysaccharides",
+      "السكّريات المتعدّدة النباتية"
+     ],
+     [
+      "Nucleic acids",
+      "الأحماض النووية"
+     ],
+     [
+      "Lipids",
+      "الدهون"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The electrophoretic mobility of antibodies is:",
+    "ar": "الحركية الكهربائية للأضداد هي:",
+    "options": [
+     [
+      "Albumin zone",
+      "منطقة الألبومين"
+     ],
+     [
+      "α1 – α2",
+      "`α1 – α2`"
+     ],
+     [
+      "β – γ",
+      "`β – γ`"
+     ],
+     [
+      "Pre-albumin",
+      "ما قبل الألبومين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Antibodies are also called:",
+    "ar": "تُسمّى الأضداد أيضًا:",
+    "options": [
+     [
+      "Immunosorbents",
+      "المواد المازّة المناعية"
+     ],
+     [
+      "Immunoglobulins (Ig)",
+      "الغلوبيولينات المناعية (`Ig`)"
+     ],
+     [
+      "Immunogens",
+      "مولّدات المناعة"
+     ],
+     [
+      "Interleukins",
+      "الإنترلوكينات"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Every immunoglobulin molecule contains at least:",
+    "ar": "يحتوي كلّ جزيء غلوبيولين مناعي على الأقلّ:",
+    "options": [
+     [
+      "Two light (L) and two heavy (H) chains",
+      "سلسلتين خفيفتين (`L`) وسلسلتين ثقيلتين (`H`)"
+     ],
+     [
+      "One light and one heavy chain",
+      "سلسلة خفيفة وسلسلة ثقيلة"
+     ],
+     [
+      "Four light chains only",
+      "أربع سلاسل خفيفة فقط"
+     ],
+     [
+      "Two heavy chains only",
+      "سلسلتين ثقيلتين فقط"
+     ]
+    ],
+    "answer": "a",
+    "note_en": "The chains are connected with disulphide bridges.",
+    "note_ar": "ترتبط السلاسل بجسور ثنائية الكبريتيد."
+   },
+   {
+    "en": "The chains of the immunoglobulin molecule are connected with:",
+    "ar": "ترتبط سلاسل جزيء الغلوبيولين المناعي بوساطة:",
+    "options": [
+     [
+      "Ionic bridges",
+      "جسور أيونية"
+     ],
+     [
+      "Hydrogen bonds only",
+      "روابط هيدروجينية فقط"
+     ],
+     [
+      "Covalent carbon bonds",
+      "روابط كربونية تساهمية"
+     ],
+     [
+      "Disulphide bridges",
+      "جسور ثنائية الكبريتيد"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Principle of ELISA",
+    "topic_ar": "مبدأ الـ ELISA"
+   },
+   {
+    "en": "ELISA stands for:",
+    "ar": "`ELISA` اختصار لـ:",
+    "options": [
+     [
+      "Enzyme Labelled Immune Serum Assay",
+      "مقايسة المصل المناعي الموسوم بالإنزيم"
+     ],
+     [
+      "Enzyme Linked Immunosorbent Assay",
+      "المقايسة المناعية الممتزّة المرتبطة بالإنزيم"
+     ],
+     [
+      "Electro Linked Immunosorbent Assay",
+      "المقايسة الممتزّة المرتبطة كهربائيًّا"
+     ],
+     [
+      "Enzyme Linked Immunoglobulin Serum Analysis",
+      "تحليل مصل الغلوبيولين المناعي المرتبط بالإنزيم"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "ELISA can be used for the quantitation of:",
+    "ar": "يُستعمل `ELISA` لقياس كمّية:",
+    "options": [
+     [
+      "Enzymes only",
+      "الإنزيمات فقط"
+     ],
+     [
+      "Antigens only",
+      "المستضدات فقط"
+     ],
+     [
+      "Antibodies only",
+      "الأضداد فقط"
+     ],
+     [
+      "Either antigens or antibodies in patient specimens",
+      "المستضدات أو الأضداد في عيّنات المرضى"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The method is based on covalently linking an enzyme to:",
+    "ar": "تعتمد الطريقة على ربط إنزيم تساهميًّا بـ:",
+    "options": [
+     [
+      "A known antigen or antibody",
+      "مستضد أو ضدّ معلوم"
+     ],
+     [
+      "The patient's red cells",
+      "كريات المريض الحمر"
+     ],
+     [
+      "The plastic well itself",
+      "الحفرة البلاستيكية نفسها"
+     ],
+     [
+      "The substrate",
+      "مادّة الأساس"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Enzyme activity in ELISA is assayed by:",
+    "ar": "يُقاس فعل الإنزيم في `ELISA` بـ:",
+    "options": [
+     [
+      "Centrifuging the plate",
+      "طرد الصفيحة مركزيًّا"
+     ],
+     [
+      "Adding more antigen",
+      "إضافة مزيد من المستضد"
+     ],
+     [
+      "Adding the substrate of the enzyme",
+      "إضافة مادّة أساس الإنزيم"
+     ],
+     [
+      "Freezing the plate",
+      "تجميد الصفيحة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Compared with radioimmunoassay (RIA), ELISA is:",
+    "ar": "مقارنةً بالمقايسة المناعية الإشعاعية (`RIA`)، فإنّ `ELISA`:",
+    "options": [
+     [
+      "Nearly as sensitive, yet requires no special equipment or radioactive labels",
+      "قريب منها في الحساسية ولا يحتاج أجهزة خاصّة ولا واسمات مشعّة"
+     ],
+     [
+      "Much less sensitive and needs radioactive labels",
+      "أقلّ حساسية بكثير ويحتاج واسمات مشعّة"
+     ],
+     [
+      "Identical in every respect",
+      "مطابق لها في كلّ شيء"
+     ],
+     [
+      "More dangerous to the worker",
+      "أخطر على العامل"
+     ]
+    ],
+    "answer": "a",
+    "note_en": "This is the main practical advantage of ELISA over RIA: the same order of sensitivity without radiation.",
+    "note_ar": "هذه هي الميزة العملية الأساسية لـ`ELISA` على `RIA`: الحساسية نفسها تقريبًا بلا إشعاع."
+   },
+   {
+    "en": "The term “enzyme-linked” refers to:",
+    "ar": "مصطلح «مرتبط بالإنزيم» يشير إلى:",
+    "options": [
+     [
+      "The linking of two enzymes together",
+      "ربط إنزيمين معًا"
+     ],
+     [
+      "The binding of the enzyme to its substrate",
+      "ارتباط الإنزيم بمادّة أساسه"
+     ],
+     [
+      "The covalent binding of an enzyme to antibody to human IgG",
+      "الارتباط التساهمي للإنزيم بالضدّ الموجّه ضدّ `IgG` البشري"
+     ],
+     [
+      "The link between the well and the plate",
+      "الربط بين الحفرة والصفيحة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In the test for antibody, what is fixed to the surface of the well?",
+    "ar": "في اختبار الضدّ، ما الذي يُثبَّت على سطح الحفرة؟",
+    "options": [
+     [
+      "Known antibodies",
+      "أضداد معلومة"
+     ],
+     [
+      "Known antigens",
+      "مستضدات معلومة"
+     ],
+     [
+      "The enzyme",
+      "الإنزيم"
+     ],
+     [
+      "The substrate",
+      "مادّة الأساس"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "After the wells are incubated with dilutions of the patient's serum, the next step is:",
+    "ar": "بعد حضن الحفر مع تخافيف مصل المريض، الخطوة التالية هي:",
+    "options": [
+     [
+      "Adding more serum",
+      "إضافة مزيد من المصل"
+     ],
+     [
+      "Adding the substrate at once",
+      "إضافة مادّة الأساس فورًا"
+     ],
+     [
+      "Reading the plate at once",
+      "قراءة الصفيحة فورًا"
+     ],
+     [
+      "Washing, then reincubation with enzyme-labelled antibody to human IgG",
+      "الغسل ثمّ إعادة الحضن مع ضدّ موسوم بإنزيم موجّه ضدّ `IgG` البشري"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "An example of the enzyme used to label the antibody to human IgG is:",
+    "ar": "من أمثلة الإنزيم المستعمل لوسم الضدّ الموجّه ضدّ `IgG` البشري:",
+    "options": [
+     [
+      "Lactate dehydrogenase",
+      "نازعة هيدروجين اللاكتات"
+     ],
+     [
+      "Horseradish peroxidase",
+      "بيروكسيداز الفجل الحار"
+     ],
+     [
+      "Amylase",
+      "الأميليز"
+     ],
+     [
+      "Lipase",
+      "اللايبيز"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The colour reaction in ELISA is estimated in:",
+    "ar": "يُقدَّر تفاعل اللون في `ELISA` بوساطة:",
+    "options": [
+     [
+      "A centrifuge",
+      "جهاز الطرد المركزي"
+     ],
+     [
+      "A light microscope",
+      "المجهر الضوئي"
+     ],
+     [
+      "A spectrophotometer",
+      "مطياف الضوء"
+     ],
+     [
+      "A water bath",
+      "حمّام مائي"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The amount of antibody bound is:",
+    "ar": "كمّية الضدّ المرتبط:",
+    "options": [
+     [
+      "Proportional to the enzyme activity",
+      "تتناسب طرديًّا مع فعل الإنزيم"
+     ],
+     [
+      "Inversely proportional to the enzyme activity",
+      "تتناسب عكسيًّا مع فعل الإنزيم"
+     ],
+     [
+      "Independent of the enzyme activity",
+      "لا علاقة لها بفعل الإنزيم"
+     ],
+     [
+      "Equal to the substrate concentration",
+      "تساوي تركيز مادّة الأساس"
+     ]
+    ],
+    "answer": "a",
+    "note_en": "More bound antibody carries more enzyme, which converts more substrate and gives a deeper colour.",
+    "note_ar": "كلّما زاد الضدّ المرتبط زاد الإنزيم المحمول، فيحوّل كمّية أكبر من مادّة الأساس ويعطي لونًا أعمق."
+   },
+   {
+    "en": "The titer of antibody in the patient's serum is:",
+    "ar": "عيار الضدّ في مصل المريض هو:",
+    "options": [
+     [
+      "The number of wells used",
+      "عدد الحفر المستعملة"
+     ],
+     [
+      "The lowest dilution that gives a colour",
+      "أدنى تخفيف يعطي لونًا"
+     ],
+     [
+      "The concentration of the enzyme",
+      "تركيز الإنزيم"
+     ],
+     [
+      "The highest dilution of serum that gives a positive color reaction",
+      "أعلى تخفيف للمصل يعطي تفاعل لون موجبًا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "The two components of the name",
+    "topic_ar": "مكوّنا الاسم"
+   },
+   {
+    "en": "ELISA is so named because of two of its components, which are:",
+    "ar": "سُمّي `ELISA` بهذا الاسم بسبب مكوّنين فيه هما:",
+    "options": [
+     [
+      "The immunosorbent and the enzyme",
+      "المادّة المازّة المناعية والإنزيم"
+     ],
+     [
+      "The antigen and the antibody",
+      "المستضد والضدّ"
+     ],
+     [
+      "The plate and the reader",
+      "الصفيحة والقارئ"
+     ],
+     [
+      "The serum and the substrate",
+      "المصل ومادّة الأساس"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The immunosorbent is:",
+    "ar": "المادّة المازّة المناعية هي:",
+    "options": [
+     [
+      "The enzyme that labels the antibody",
+      "الإنزيم الذي يسم الضدّ"
+     ],
+     [
+      "An absorbing material that specifically absorbs the antigen or antibody present in serum",
+      "مادّة مازّة تمتزّ نوعيًّا المستضد أو الضدّ الموجود في المصل"
+     ],
+     [
+      "The substrate that changes colour",
+      "مادّة الأساس التي تتغيّر لونًا"
+     ],
+     [
+      "The washing buffer",
+      "محلول الغسل الدارئ"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Examples of the immunosorbent material are:",
+    "ar": "من أمثلة مادّة الامتزاز المناعي:",
+    "options": [
+     [
+      "Agar and gelatin",
+      "الآكار والجيلاتين"
+     ],
+     [
+      "Glass and quartz",
+      "الزجاج والكوارتز"
+     ],
+     [
+      "Polystyrene and polyvinyl",
+      "البوليستايرين والبولي فينيل"
+     ],
+     [
+      "Cellulose and starch",
+      "السليلوز والنشا"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In ELISA the enzyme is used to:",
+    "ar": "يُستعمل الإنزيم في `ELISA` لـ:",
+    "options": [
+     [
+      "Fix the antigen to the well",
+      "تثبيت المستضد في الحفرة"
+     ],
+     [
+      "Digest the serum proteins",
+      "هضم بروتينات المصل"
+     ],
+     [
+      "Wash the plate",
+      "غسل الصفيحة"
+     ],
+     [
+      "Label one of the components of the immunoassay (antigen or antibody)",
+      "وسم أحد مكوّني المقايسة المناعية (المستضد أو الضدّ)"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "ELISA is the method of choice in big laboratories because:",
+    "ar": "`ELISA` طريقة الاختيار في المختبرات الكبيرة لأنّ:",
+    "options": [
+     [
+      "A large number of samples can be tested together using the 96 well microtiter plate",
+      "عددًا كبيرًا من العيّنات يُفحص معًا باستعمال صفيحة الـ`96` حفرة"
+     ],
+     [
+      "It needs no antibodies",
+      "لا يحتاج أضدادًا"
+     ],
+     [
+      "It gives a result in one minute",
+      "يعطي النتيجة بدقيقة واحدة"
+     ],
+     [
+      "It needs no equipment at all",
+      "لا يحتاج أجهزة إطلاقًا"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The microtiter plate used in ELISA has:",
+    "ar": "صفيحة المعايرة الدقيقة المستعملة في `ELISA` فيها:",
+    "options": [
+     [
+      "24 wells",
+      "`24` حفرة"
+     ],
+     [
+      "48 wells",
+      "`48` حفرة"
+     ],
+     [
+      "96 wells",
+      "`96` حفرة"
+     ],
+     [
+      "12 wells",
+      "`12` حفرة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "topic_en": "Time, sensitivity and equipment",
+    "topic_ar": "الزمن والحساسية والأجهزة"
+   },
+   {
+    "en": "According to the lecture, the ELISA test takes:",
+    "ar": "حسب المحاضرة، يستغرق اختبار `ELISA`:",
+    "options": [
+     [
+      "5 minutes",
+      "`5` دقائق"
+     ],
+     [
+      "10–20 minutes",
+      "`10–20` دقيقة"
+     ],
+     [
+      "24 hours",
+      "`24` ساعة"
+     ],
+     [
+      "2–3 hours, while rapid tests take 10–20 min",
+      "`2–3` ساعات، بينما تستغرق الاختبارات السريعة `10–20` دقيقة"
+     ]
+    ],
+    "answer": "d",
+    "note_en": "⚠ The lecture lists this line under “not preferred in small laboratories”, although being economical is an advantage; what makes it unsuitable for a small laboratory is the long time and the expensive equipment.",
+    "note_ar": "⚠ المحاضرة تضع هذا السطر تحت «غير مفضّل في المختبرات الصغيرة» مع أنّ الاقتصادية ميزة؛ وما يجعله غير مناسب للمختبر الصغير هو طول الزمن وغلاء الأجهزة."
+   },
+   {
+    "en": "ELISA is described in the lecture as:",
+    "ar": "يوصَف `ELISA` في المحاضرة بأنّه:",
+    "options": [
+     [
+      "The least sensitive immunoassay",
+      "أقلّ المقايسات المناعية حساسية"
+     ],
+     [
+      "The most sensitive immunoassay",
+      "أكثر المقايسات المناعية حساسية"
+     ],
+     [
+      "Less sensitive than agglutination",
+      "أقلّ حساسية من التلازن"
+     ],
+     [
+      "Equal in sensitivity to a slide test",
+      "مساويًا في الحساسية لاختبار الشريحة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Because it is the most sensitive immunoassay, ELISA is the preferred:",
+    "ar": "لأنّه أكثر المقايسات حساسية، فإنّ `ELISA` هو المفضّل:",
+    "options": [
+     [
+      "Bedside rapid test",
+      "اختبارًا سريعًا بجانب السرير"
+     ],
+     [
+      "Confirmatory test for every disease",
+      "اختبارًا تأكيديًّا لكلّ مرض"
+     ],
+     [
+      "Screening test at blood banks and tertiary care sites",
+      "اختبارًا مسحيًّا في بنوك الدم ومراكز الرعاية الثالثية"
+     ],
+     [
+      "Test for red cell counting",
+      "اختبارًا لعدّ الكريات الحمر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The specificity of ELISA has improved with the use of:",
+    "ar": "تحسّنت نوعية `ELISA` باستعمال:",
+    "options": [
+     [
+      "More purified recombinant and synthetic antigens and monoclonal antibodies",
+      "مستضدات مؤشَّبة واصطناعية أنقى وأضداد وحيدة النسيلة"
+     ],
+     [
+      "Larger wells",
+      "حفر أكبر"
+     ],
+     [
+      "Longer incubation only",
+      "حضن أطول فقط"
+     ],
+     [
+      "Radioactive labels",
+      "واسمات مشعّة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The expensive equipment needed for ELISA is:",
+    "ar": "الأجهزة الغالية التي يحتاجها `ELISA` هي:",
+    "options": [
+     [
+      "A gamma counter",
+      "عدّاد غاما"
+     ],
+     [
+      "A centrifuge and an incubator only",
+      "جهاز طرد مركزي وحاضنة فقط"
+     ],
+     [
+      "A microscope and a water bath",
+      "مجهر وحمّام مائي"
+     ],
+     [
+      "The ELISA washer and the ELISA reader",
+      "غسّالة `ELISA` وقارئ `ELISA`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The ELISA reader works as:",
+    "ar": "يعمل قارئ `ELISA` بوصفه:",
+    "options": [
+     [
+      "A centrifuge",
+      "جهاز طرد مركزي"
+     ],
+     [
+      "A spectrophotometer",
+      "مطياف ضوء"
+     ],
+     [
+      "A colorimeter for urine only",
+      "مقياس لون للإدرار فقط"
+     ],
+     [
+      "A gamma counter",
+      "عدّاد غاما"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Applications of ELISA",
+    "topic_ar": "تطبيقات الـ ELISA"
+   },
+   {
+    "en": "ELISA can measure amounts as small as:",
+    "ar": "يستطيع `ELISA` قياس كمّيات تصل صغرًا إلى:",
+    "options": [
+     [
+      "Gram amounts",
+      "كمّيات بالغرام"
+     ],
+     [
+      "Kilogram amounts",
+      "كمّيات بالكيلوغرام"
+     ],
+     [
+      "Nanogram amounts",
+      "كمّيات بالنانوغرام"
+     ],
+     [
+      "Milligram amounts only",
+      "كمّيات بالملغرام فقط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which of the following is NOT listed among the applications of ELISA in the lecture?",
+    "ar": "أيّ ممّا يلي ليس من تطبيقات `ELISA` المذكورة في المحاضرة؟",
+    "options": [
+     [
+      "Quantity measure for hormones",
+      "قياس كمّية الهرمونات"
+     ],
+     [
+      "Counting of blood cells",
+      "عدّ خلايا الدم"
+     ],
+     [
+      "Pregnancy test (HCG antigen)",
+      "اختبار الحمل (مستضد `HCG`)"
+     ],
+     [
+      "Diagnosis of different infectious diseases",
+      "تشخيص أمراض إنتانية مختلفة"
+     ]
+    ],
+    "answer": "b",
+    "note_en": "The seven applications are: nanogram amounts, enzyme immunoassays for antimicrobial antibodies, antigen detection, hormones, drugs, the pregnancy test and the diagnosis of infectious diseases.",
+    "note_ar": "التطبيقات السبعة: قياس كمّيات بالنانوغرام، والمقايسات الإنزيمية للأضداد ضدّ الأحياء المجهرية، وكشف المستضدات، والهرمونات، والأدوية، واختبار الحمل، وتشخيص الأمراض الإنتانية."
+   },
+   {
+    "en": "The pregnancy test by ELISA detects:",
+    "ar": "يكشف اختبار الحمل بـ`ELISA`:",
+    "options": [
+     [
+      "HCG antigen",
+      "مستضد `HCG`"
+     ],
+     [
+      "HCG antibody",
+      "ضدّ `HCG`"
+     ],
+     [
+      "Estrogen",
+      "الإستروجين"
+     ],
+     [
+      "Progesterone",
+      "البروجستيرون"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In the endocrine laboratory, the main use of ELISA is:",
+    "ar": "في مختبر الغدد الصمّاء، الاستعمال الأساسي لـ`ELISA` هو:",
+    "options": [
+     [
+      "Blood grouping",
+      "تنميط فصائل الدم"
+     ],
+     [
+      "Counting of leukocytes",
+      "عدّ الكريات البيض"
+     ],
+     [
+      "Measuring haemoglobin",
+      "قياس الهيموغلوبين"
+     ],
+     [
+      "Quantity measure for hormones",
+      "قياس كمّية الهرمونات"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Types of ELISA",
+    "topic_ar": "أنواع الـ ELISA"
+   },
+   {
+    "en": "In direct ELISA, the enzyme is labelled on:",
+    "ar": "في `ELISA` المباشر يكون الإنزيم موسومًا على:",
+    "options": [
+     [
+      "The capture antibody",
+      "الضدّ الآسر"
+     ],
+     [
+      "The secondary antibody",
+      "الضدّ الثانوي"
+     ],
+     [
+      "The antigen",
+      "المستضد"
+     ],
+     [
+      "The primary antibody",
+      "الضدّ الأوّلي"
+     ]
+    ],
+    "answer": "d",
+    "note_en": "Direct ELISA is used for the detection of antigen.",
+    "note_ar": "يُستعمل `ELISA` المباشر لكشف المستضد."
+   },
+   {
+    "en": "Direct ELISA is used for the detection of:",
+    "ar": "يُستعمل `ELISA` المباشر لكشف:",
+    "options": [
+     [
+      "Cells producing cytokine",
+      "الخلايا المنتجة للسيتوكين"
+     ],
+     [
+      "Antibody only",
+      "الضدّ فقط"
+     ],
+     [
+      "Antigen",
+      "المستضد"
+     ],
+     [
+      "Enzymes",
+      "الإنزيمات"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Indirect ELISA is used for the detection of:",
+    "ar": "يُستعمل `ELISA` غير المباشر لكشف:",
+    "options": [
+     [
+      "Antigen only",
+      "المستضد فقط"
+     ],
+     [
+      "Antibody or antigen",
+      "الضدّ أو المستضد"
+     ],
+     [
+      "Cells only",
+      "الخلايا فقط"
+     ],
+     [
+      "Enzymes only",
+      "الإنزيمات فقط"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In indirect ELISA the enzyme is labelled on:",
+    "ar": "في `ELISA` غير المباشر يكون الإنزيم موسومًا على:",
+    "options": [
+     [
+      "The secondary antibody",
+      "الضدّ الثانوي"
+     ],
+     [
+      "The primary antibody",
+      "الضدّ الأوّلي"
+     ],
+     [
+      "The antigen",
+      "المستضد"
+     ],
+     [
+      "The substrate",
+      "مادّة الأساس"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Sandwich ELISA is used for the detection of:",
+    "ar": "يُستعمل `ELISA` الشطيري لكشف:",
+    "options": [
+     [
+      "Cytokines in tissue",
+      "السيتوكينات في النسيج"
+     ],
+     [
+      "Antibody",
+      "الضدّ"
+     ],
+     [
+      "Cells producing antibody",
+      "الخلايا المنتجة للضدّ"
+     ],
+     [
+      "Antigen",
+      "المستضد"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In sandwich ELISA the enzyme is labelled on:",
+    "ar": "في `ELISA` الشطيري يكون الإنزيم موسومًا على:",
+    "options": [
+     [
+      "The secondary antibody only",
+      "الضدّ الثانوي فقط"
+     ],
+     [
+      "The primary antibody only",
+      "الضدّ الأوّلي فقط"
+     ],
+     [
+      "The primary antibody in sandwich direct, and the secondary antibody in sandwich indirect",
+      "الضدّ الأوّلي في الشطيري المباشر، والضدّ الثانوي في الشطيري غير المباشر"
+     ],
+     [
+      "The capture antibody",
+      "الضدّ الآسر"
+     ]
+    ],
+    "answer": "c",
+    "note_en": "In the sandwich method the plate is coated with the capture antibody first, then the antigen sample is added and incubated with it.",
+    "note_ar": "في الطريقة الشطيرية تُغلَّف الصفيحة أوّلًا بالضدّ الآسر، ثمّ تُضاف عيّنة المستضد وتُحضَن معه."
+   },
+   {
+    "en": "Competitive ELISA is used for the detection of:",
+    "ar": "يُستعمل `ELISA` التنافسي لكشف:",
+    "options": [
+     [
+      "Antigen only",
+      "المستضد فقط"
+     ],
+     [
+      "Antigen or antibody",
+      "المستضد أو الضدّ"
+     ],
+     [
+      "Antibody only",
+      "الضدّ فقط"
+     ],
+     [
+      "Cells producing cytokine",
+      "الخلايا المنتجة للسيتوكين"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In competitive ELISA the enzyme is labelled on:",
+    "ar": "في `ELISA` التنافسي يكون الإنزيم موسومًا على:",
+    "options": [
+     [
+      "The secondary antibody",
+      "الضدّ الثانوي"
+     ],
+     [
+      "The primary antibody",
+      "الضدّ الأوّلي"
+     ],
+     [
+      "The antigen",
+      "المستضد"
+     ],
+     [
+      "The plate",
+      "الصفيحة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "ELISPOT is used for the detection of:",
+    "ar": "يُستعمل `ELISPOT` لكشف:",
+    "options": [
+     [
+      "Free antigen in serum",
+      "المستضد الحرّ في المصل"
+     ],
+     [
+      "Cells producing antibody or cytokine",
+      "الخلايا المنتجة للضدّ أو السيتوكين"
+     ],
+     [
+      "Free antibody in serum",
+      "الضدّ الحرّ في المصل"
+     ],
+     [
+      "Hormones in urine",
+      "الهرمونات في الإدرار"
+     ]
+    ],
+    "answer": "b",
+    "note_en": "In ELISPOT the enzyme is labelled on the primary antibody.",
+    "note_ar": "في `ELISPOT` يكون الإنزيم موسومًا على الضدّ الأوّلي."
+   },
+   {
+    "en": "According to the note under the table, the primary antibody is:",
+    "ar": "حسب الملاحظة تحت الجدول، الضدّ الأوّلي هو:",
+    "options": [
+     [
+      "Directed against the antigen",
+      "الموجَّه ضدّ المستضد"
+     ],
+     [
+      "Directed against the Fc region of human Ig",
+      "الموجَّه ضدّ منطقة `Fc` للغلوبيولين البشري"
+     ],
+     [
+      "Labelled with a radioactive isotope",
+      "الموسوم بنظير مشعّ"
+     ],
+     [
+      "Fixed to the plate",
+      "المثبَّت على الصفيحة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The secondary antibody is an anti-human (or other species) Ig directed against:",
+    "ar": "الضدّ الثانوي غلوبيولين مضادّ للـ`Ig` البشري (أو لنوع آخر) موجَّه ضدّ:",
+    "options": [
+     [
+      "The enzyme",
+      "الإنزيم"
+     ],
+     [
+      "The antigen itself",
+      "المستضد نفسه"
+     ],
+     [
+      "The Fc region of the Ig",
+      "منطقة `Fc` من الغلوبيولين"
+     ],
+     [
+      "The epitope",
+      "الحاتمة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The plate in indirect and competitive ELISA (as in the figures) is coated with:",
+    "ar": "تُغلَّف الصفيحة في `ELISA` غير المباشر والتنافسي (كما في الأشكال) بـ:",
+    "options": [
+     [
+      "Substrate",
+      "مادّة الأساس"
+     ],
+     [
+      "Antibody",
+      "الضدّ"
+     ],
+     [
+      "Enzyme",
+      "الإنزيم"
+     ],
+     [
+      "Antigen",
+      "المستضد"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The plate in sandwich ELISA (as in the figure) is coated with:",
+    "ar": "تُغلَّف الصفيحة في `ELISA` الشطيري (كما في الشكل) بـ:",
+    "options": [
+     [
+      "Enzyme",
+      "الإنزيم"
+     ],
+     [
+      "Antigen",
+      "المستضد"
+     ],
+     [
+      "Antibody (the capture antibody)",
+      "الضدّ (الضدّ الآسر)"
+     ],
+     [
+      "Serum",
+      "المصل"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The four steps of competitive ELISA shown in the figure are:",
+    "ar": "خطوات `ELISA` التنافسي الأربع في الشكل هي:",
+    "options": [
+     [
+      "Add substrate → add sample → washing → read",
+      "إضافة مادّة الأساس ← إضافة العيّنة ← الغسل ← القراءة"
+     ],
+     [
+      "Add sample → add antibodies → washing → add substrate",
+      "إضافة العيّنة ← إضافة الأضداد ← الغسل ← إضافة مادّة الأساس"
+     ],
+     [
+      "Washing → add sample → add substrate → add antibodies",
+      "الغسل ← إضافة العيّنة ← إضافة مادّة الأساس ← إضافة الأضداد"
+     ],
+     [
+      "Add antibodies → add sample → add substrate → washing",
+      "إضافة الأضداد ← إضافة العيّنة ← إضافة مادّة الأساس ← الغسل"
+     ]
+    ],
+    "answer": "b",
+    "note_en": "Washing always comes before the substrate, so that only what is bound stays in the well.",
+    "note_ar": "الغسل يأتي دائمًا قبل مادّة الأساس حتى لا يبقى في الحفرة إلّا ما ارتبط فعلًا."
+   },
+   {
+    "en": "In the microplate ELISA for HIV antibody, the coloured wells indicate:",
+    "ar": "في `ELISA` بصفيحة الحفر لضدّ `HIV`، الحفر الملوّنة تدلّ على:",
+    "options": [
+     [
+      "Reactivity",
+      "وجود تفاعل (إيجابية)"
+     ],
+     [
+      "No reaction",
+      "عدم وجود تفاعل"
+     ],
+     [
+      "A contaminated well",
+      "حفرة ملوّثة"
+     ],
+     [
+      "An empty well",
+      "حفرة فارغة"
+     ]
+    ],
+    "answer": "a"
+   }
+  ],
+  "tf": [],
+  "traps": [],
+  "important": []
+ }
+}
