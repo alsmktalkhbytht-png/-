@@ -59,8 +59,23 @@
    ],
    "ar": [
     "**صبغة قاعدية** مستخلصة من **شجرة البقّم** (`__Haematoxylum campechianum__`).",
-    "**ماذا يصبغ**: التراكيب الحامضية (المحبّة للحامض).",
+    "**ماذا يصبغ**: التراكيب الحامضية (**المحبّة للقاعدة**).",
     "**اللون**: يصبغها **بنفسجيًا مزرقًّا أو أزرق داكنًا**."
+   ]
+  },
+  {
+   "t": "note",
+   "en": [
+    "The source writes that hematoxylin stains “Acidic (**acidophilic**) structures”. Acidic structures take the **basic** dye, so they are called **basophilic**, not acidophilic.",
+    "Strictly, hematoxylin itself is not the dye: it is oxidised to **hematein**, which with a **mordant** (e.g. alum) acts as the basic dye."
+   ],
+   "ar": [
+    "الأصل يكتب أنّ الهيماتوكسلين يصبغ «التراكيب الحامضية (`acidophilic`)». والتراكيب الحامضية تأخذ الصبغة **القاعدية**، لذلك تُسمّى **محبّة للقاعدة** (`basophilic`) لا محبّة للحامض.",
+    "وبدقّة: الهيماتوكسلين نفسه ليس هو الصبغة، بل يتأكسد إلى **الهيماتين** (`hematein`) الذي يعمل صبغةً قاعدية مع **مادّة رابطة** (`mordant`) مثل الشبّ."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
    ]
   },
   {
@@ -119,7 +134,7 @@
   {
    "t": "section",
    "en": "2. Eosin",
-   "ar": "2. الإيوسين"
+   "ar": "ب. الإيوسين"
   },
   {
    "t": "card",
@@ -128,8 +143,17 @@
     "**Color**: Stains them shades of **pink, red, or orange**."
    ],
    "ar": [
-    "**ماذا يصبغ**: التراكيب القاعدية (المحبّة للقاعدة).",
+    "**ماذا يصبغ**: التراكيب القاعدية (**المحبّة للحامض / للإيوسين**).",
     "**اللون**: يصبغها بدرجات من **الوردي أو الأحمر أو البرتقالي**."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The source writes that eosin stains “Basic (**basophilic**) structures”. Basic structures take the **acidic** dye eosin, so they are called **acidophilic** (eosinophilic), not basophilic.",
+   "ar": "الأصل يكتب أنّ الإيوسين يصبغ «التراكيب القاعدية (`basophilic`)». والتراكيب القاعدية تأخذ صبغة الإيوسين **الحامضية**، لذلك تُسمّى **محبّة للحامض / للإيوسين** (`acidophilic / eosinophilic`) لا محبّة للقاعدة.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
    ]
   },
   {
@@ -276,28 +300,37 @@
   {
    "t": "card",
    "en": "**B. Eosin**: The slide is then immersed in **eosin**, which stains the **cytoplasmic and extracellular components pink**.",
-   "ar": "**ب. الإيوسين**: ثم تُغمر الشريحة في **الإيوسين** الذي يصبغ **المكوّنات السايتوبلازمية وخارج الخلوية بالوردي**."
+   "ar": "**5- الإيوسين**: ثم تُغمر الشريحة في **الإيوسين** الذي يصبغ **المكوّنات السايتوبلازمية وخارج الخلوية بالوردي**."
   },
   {
    "t": "figure",
    "src": "assets/eosin-glomerulus.png",
    "en": "B. Eosin",
-   "ar": "ب. الإيوسين",
+   "ar": "5- الإيوسين",
    "h": "40mm",
    "fit": "contain"
   },
   {
    "t": "card",
    "en": "**Dehydration & Mounting**: The slide is **dehydrated** through alcohols, **cleared**, and **sealed with a coverslip** for preservation.",
-   "ar": "**نزع الماء والتحميل**: يُنزع الماء من الشريحة بالكحولات، ثم **تُروَّق**، و**تُغلق بساترة (غطاء الشريحة)** لحفظها."
+   "ar": "**6- نزع الماء والتحميل**: يُنزع الماء من الشريحة بالكحولات، ثم **تُروَّق**، و**تُغلق بساترة (غطاء الشريحة)** لحفظها."
   },
   {
    "t": "figure",
    "src": "assets/coverslip.png",
    "en": "Dehydration & Mounting",
-   "ar": "نزع الماء والتحميل",
+   "ar": "6- نزع الماء والتحميل",
    "h": "36mm",
    "fit": "contain"
+  },
+  {
+   "t": "note",
+   "en": "The source numbers the headings “A. Hematoxylin” then “2. Eosin”, and the steps 1- to 4- then “B. Eosin” and an unnumbered “Dehydration & Mounting”. The correct sequence is **A / B** for the two dyes and steps **1- to 6-** for the process (5- Eosin, 6- Dehydration & Mounting).",
+   "ar": "الأصل يرقّم العنوانين «`A. Hematoxylin`» ثم «`2. Eosin`»، ويرقّم الخطوات من 1- إلى 4- ثم «`B. Eosin`» ثم «`Dehydration & Mounting`» بلا رقم. والصحيح **أ / ب** للصبغتين، والخطوات **من 1- إلى 6-** (5- الإيوسين، 6- نزع الماء والتحميل).",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
   },
   {
    "t": "section",
@@ -339,14 +372,14 @@
      "src": "assets/nuclei-blue.png",
      "en": "Nuclei: Dark Blue/Purple",
      "ar": "الأنوية: أزرق داكن/بنفسجي",
-     "h": "36mm",
+     "h": "30mm",
      "fit": "contain"
     },
     {
      "src": "assets/eosin-glomerulus.png",
      "en": "Cytoplasm & Connective Tissue: Pink",
      "ar": "السايتوبلازم والنسيج الضامّ: وردي",
-     "h": "36mm",
+     "h": "30mm",
      "fit": "contain"
     }
    ]
@@ -358,14 +391,14 @@
      "src": "assets/muscle-pink.png",
      "en": "Muscle Fibers: Deeper Pink",
      "ar": "الألياف العضلية: وردي أغمق",
-     "h": "36mm",
+     "h": "30mm",
      "fit": "contain"
     },
     {
      "src": "assets/rbc.png",
      "en": "Red Blood Cells: Bright Orange/Red",
      "ar": "كريات الدم الحمر: برتقالي/أحمر لامع",
-     "h": "36mm",
+     "h": "30mm",
      "fit": "contain"
     }
    ]
@@ -663,6 +696,29 @@
     "answer": "c"
    },
    {
+    "en": "Acidic structures stained by hematoxylin are correctly called (BIOS note):",
+    "ar": "التراكيب الحامضية التي يصبغها الهيماتوكسلين تُسمّى بدقّة (ملاحظة بايوس):",
+    "options": [
+     [
+      "Eosinophilic",
+      "محبّة للإيوسين"
+     ],
+     [
+      "Acidophilic",
+      "محبّة للحامض"
+     ],
+     [
+      "Basophilic",
+      "محبّة للقاعدة"
+     ],
+     [
+      "Neutral",
+      "متعادلة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
     "topic_en": "Eosin",
     "topic_ar": "الإيوسين"
    },
@@ -670,10 +726,6 @@
     "en": "According to the lecture, eosin stains:",
     "ar": "حسب المحاضرة، يصبغ الإيوسين:",
     "options": [
-     [
-      "Only nuclei",
-      "الأنوية فقط"
-     ],
      [
       "Acidic structures",
       "التراكيب الحامضية"
@@ -683,23 +735,27 @@
       "التراكيب القاعدية"
      ],
      [
+      "Only nuclei",
+      "الأنوية فقط"
+     ],
+     [
       "Only cartilage",
       "الغضروف فقط"
      ]
     ],
-    "answer": "c"
+    "answer": "b"
    },
    {
     "en": "Eosin stains its targets:",
     "ar": "يصبغ الإيوسين أهدافه:",
     "options": [
      [
-      "Dark blue",
-      "أزرق داكنًا"
-     ],
-     [
       "Shades of pink, red, or orange",
       "بدرجات من الوردي أو الأحمر أو البرتقالي"
+     ],
+     [
+      "Dark blue",
+      "أزرق داكنًا"
      ],
      [
       "Bluish-purple",
@@ -710,15 +766,15 @@
       "أسود"
      ]
     ],
-    "answer": "b"
+    "answer": "a"
    },
    {
     "en": "Which is NOT a target of eosin?",
     "ar": "أيّها **ليس** من أهداف الإيوسين؟",
     "options": [
      [
-      "Cell nucleus",
-      "نواة الخلية"
+      "Keratin",
+      "الكيراتين"
      ],
      [
       "Cytoplasm",
@@ -729,11 +785,11 @@
       "الكولاجين"
      ],
      [
-      "Keratin",
-      "الكيراتين"
+      "Cell nucleus",
+      "نواة الخلية"
      ]
     ],
-    "answer": "a"
+    "answer": "d"
    },
    {
     "en": "Which is a target of eosin?",
@@ -759,6 +815,29 @@
     "answer": "d"
    },
    {
+    "en": "Basic structures stained by eosin are correctly called (BIOS note):",
+    "ar": "التراكيب القاعدية التي يصبغها الإيوسين تُسمّى بدقّة (ملاحظة بايوس):",
+    "options": [
+     [
+      "Acidophilic (eosinophilic)",
+      "محبّة للحامض (للإيوسين)"
+     ],
+     [
+      "Basophilic",
+      "محبّة للقاعدة"
+     ],
+     [
+      "Hematoxylinophilic",
+      "محبّة للهيماتوكسلين"
+     ],
+     [
+      "Neutral",
+      "متعادلة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
     "topic_en": "The staining process",
     "topic_ar": "عملية التصبيغ"
    },
@@ -767,35 +846,35 @@
     "ar": "في تحضير النسيج توضع شريحة رقيقة من النسيج («مقطع») على:",
     "options": [
      [
-      "A Petri dish",
-      "طبق بتري"
+      "Filter paper",
+      "ورق ترشيح"
      ],
      [
       "A coverslip only",
       "ساترة فقط"
      ],
      [
-      "Filter paper",
-      "ورق ترشيح"
-     ],
-     [
       "A glass slide",
       "شريحة زجاجية"
+     ],
+     [
+      "A Petri dish",
+      "طبق بتري"
      ]
     ],
-    "answer": "d"
+    "answer": "c"
    },
    {
     "en": "In step 2, the slide is immersed in hematoxylin, which stains the nuclei:",
     "ar": "في الخطوة 2 تُغمر الشريحة في الهيماتوكسلين الذي يصبغ الأنوية:",
     "options": [
      [
-      "Dark blue",
-      "بالأزرق الداكن"
-     ],
-     [
       "Pink",
       "بالوردي"
+     ],
+     [
+      "Dark blue",
+      "بالأزرق الداكن"
      ],
      [
       "Orange",
@@ -806,16 +885,12 @@
       "بالوردي الأغمق"
      ]
     ],
-    "answer": "a"
+    "answer": "b"
    },
    {
     "en": "In the rinsing step:",
     "ar": "في خطوة الشطف:",
     "options": [
-     [
-      "The slide is sealed with a coverslip",
-      "تُغلق الشريحة بساترة"
-     ],
      [
       "Eosin is added",
       "يُضاف الإيوسين"
@@ -825,23 +900,27 @@
       "تُغسل الصبغة الزائدة"
      ],
      [
+      "The slide is sealed with a coverslip",
+      "تُغلق الشريحة بساترة"
+     ],
+     [
       "The tissue is sliced",
       "يُقطَّع النسيج"
      ]
     ],
-    "answer": "c"
+    "answer": "b"
    },
    {
     "en": "In \"Bluing\", the section is placed in:",
     "ar": "في «الإزراق» يوضع المقطع في:",
     "options": [
      [
-      "A strong acid",
-      "حامض قوي"
-     ],
-     [
       "A weak alkaline solution",
       "محلول قاعدي ضعيف"
+     ],
+     [
+      "A strong acid",
+      "حامض قوي"
      ],
      [
       "Eosin",
@@ -852,61 +931,61 @@
       "كحول نقي"
      ]
     ],
-    "answer": "b"
+    "answer": "a"
    },
    {
     "en": "An example of the bluing solution mentioned in the lecture is:",
     "ar": "من أمثلة محلول الإزراق المذكورة في المحاضرة:",
     "options": [
      [
-      "Eosin",
-      "الإيوسين"
+      "Distilled alcohol",
+      "كحول مقطّر"
      ],
      [
-      "Scott's tap water",
-      "ماء سكوت"
+      "Eosin",
+      "الإيوسين"
      ],
      [
       "Hematoxylin",
       "الهيماتوكسلين"
      ],
      [
-      "Distilled alcohol",
-      "كحول مقطّر"
+      "Scott's tap water",
+      "ماء سكوت"
      ]
     ],
-    "answer": "b"
+    "answer": "d"
    },
    {
     "en": "Bluing turns the hematoxylin:",
     "ar": "يحوّل الإزراق الهيماتوكسلين إلى:",
     "options": [
      [
-      "A permanent, crisp blue color",
-      "لون أزرق دائم وواضح"
+      "Colorless",
+      "عديم اللون"
      ],
      [
       "Pink",
       "وردي"
      ],
      [
-      "Colorless",
-      "عديم اللون"
+      "A permanent, crisp blue color",
+      "لون أزرق دائم وواضح"
      ],
      [
       "Bright orange/red",
       "برتقالي/أحمر لامع"
      ]
     ],
-    "answer": "a"
+    "answer": "c"
    },
    {
     "en": "Eosin stains the cytoplasmic and extracellular components:",
     "ar": "يصبغ الإيوسين المكوّنات السايتوبلازمية وخارج الخلوية بالـ:",
     "options": [
      [
-      "Black",
-      "أسود"
+      "Pink",
+      "وردي"
      ],
      [
       "Dark blue",
@@ -917,20 +996,16 @@
       "بنفسجي مزرق"
      ],
      [
-      "Pink",
-      "وردي"
+      "Black",
+      "أسود"
      ]
     ],
-    "answer": "d"
+    "answer": "a"
    },
    {
     "en": "In the final step, the slide is dehydrated through:",
     "ar": "في الخطوة الأخيرة يُنزع الماء من الشريحة بـ:",
     "options": [
-     [
-      "Eosin",
-      "الإيوسين"
-     ],
      [
       "Ammonia water",
       "ماء الأمونيا"
@@ -940,57 +1015,61 @@
       "الكحولات"
      ],
      [
+      "Eosin",
+      "الإيوسين"
+     ],
+     [
       "Hematoxylin",
       "الهيماتوكسلين"
      ]
     ],
-    "answer": "c"
+    "answer": "b"
    },
    {
     "en": "The slide is sealed with a coverslip for:",
     "ar": "تُغلق الشريحة بساترة من أجل:",
     "options": [
      [
-      "Preservation",
-      "الحفظ"
+      "Rinsing",
+      "الشطف"
      ],
      [
       "Bluing",
       "الإزراق"
      ],
      [
-      "Rinsing",
-      "الشطف"
+      "Preservation",
+      "الحفظ"
      ],
      [
       "Staining the nuclei",
       "تصبيغ الأنوية"
      ]
     ],
-    "answer": "a"
+    "answer": "c"
    },
    {
     "en": "The correct order of the staining process is:",
     "ar": "الترتيب الصحيح لعملية التصبيغ:",
     "options": [
      [
-      "Eosin → hematoxylin → bluing → rinsing",
-      "إيوسين ← هيماتوكسلين ← إزراق ← شطف"
+      "Mounting → hematoxylin → eosin → bluing",
+      "تحميل ← هيماتوكسلين ← إيوسين ← إزراق"
      ],
      [
-      "Hematoxylin → rinsing → bluing → eosin",
-      "هيماتوكسلين ← شطف ← إزراق ← إيوسين"
+      "Eosin → hematoxylin → bluing → rinsing",
+      "إيوسين ← هيماتوكسلين ← إزراق ← شطف"
      ],
      [
       "Bluing → hematoxylin → eosin → rinsing",
       "إزراق ← هيماتوكسلين ← إيوسين ← شطف"
      ],
      [
-      "Mounting → hematoxylin → eosin → bluing",
-      "تحميل ← هيماتوكسلين ← إيوسين ← إزراق"
+      "Hematoxylin → rinsing → bluing → eosin",
+      "هيماتوكسلين ← شطف ← إزراق ← إيوسين"
      ]
     ],
-    "answer": "b"
+    "answer": "d"
    },
    {
     "topic_en": "The final result",
@@ -1001,10 +1080,6 @@
     "ar": "في شريحة مصبوغة بـ`H&E` تظهر الأنوية:",
     "options": [
      [
-      "Bright Orange/Red",
-      "برتقالية/حمراء لامعة"
-     ],
-     [
       "Pink",
       "وردية"
      ],
@@ -1013,11 +1088,15 @@
       "زرقاء داكنة/بنفسجية"
      ],
      [
+      "Bright Orange/Red",
+      "برتقالية/حمراء لامعة"
+     ],
+     [
       "Deeper Pink",
       "وردية أغمق"
      ]
     ],
-    "answer": "c"
+    "answer": "b"
    },
    {
     "en": "In an H&E-stained slide, cytoplasm & connective tissue appear:",
@@ -1047,6 +1126,10 @@
     "ar": "في شريحة `H&E` تظهر الألياف العضلية:",
     "options": [
      [
+      "Bright Orange",
+      "برتقالية لامعة"
+     ],
+     [
       "Dark Blue",
       "زرقاء داكنة"
      ],
@@ -1055,23 +1138,19 @@
       "وردية أغمق"
      ],
      [
-      "Bright Orange",
-      "برتقالية لامعة"
-     ],
-     [
       "Purple",
       "بنفسجية"
      ]
     ],
-    "answer": "b"
+    "answer": "c"
    },
    {
     "en": "In an H&E-stained slide, red blood cells appear:",
     "ar": "في شريحة `H&E` تظهر كريات الدم الحمر:",
     "options": [
      [
-      "Bluish-purple",
-      "بنفسجية مزرقّة"
+      "Bright Orange/Red",
+      "برتقالية/حمراء لامعة"
      ],
      [
       "Dark Blue/Purple",
@@ -1082,11 +1161,11 @@
       "وردية أغمق"
      ],
      [
-      "Bright Orange/Red",
-      "برتقالية/حمراء لامعة"
+      "Bluish-purple",
+      "بنفسجية مزرقّة"
      ]
     ],
-    "answer": "d"
+    "answer": "a"
    },
    {
     "topic_en": "Picture questions",
@@ -1122,12 +1201,12 @@
     "ar": "التركيب المؤشَّر في هذه الصورة من أهداف:",
     "options": [
      [
-      "Hematoxylin",
-      "الهيماتوكسلين"
-     ],
-     [
       "Eosin",
       "الإيوسين"
+     ],
+     [
+      "Hematoxylin",
+      "الهيماتوكسلين"
      ],
      [
       "Scott's tap water",
@@ -1138,7 +1217,7 @@
       "الساترة"
      ]
     ],
-    "answer": "a",
+    "answer": "b",
     "img": "assets/knee-cartilage.png",
     "img_h": "34mm"
    },
@@ -1147,23 +1226,23 @@
     "ar": "في شريحة `H&E` تظهر الخلايا في هذه الصورة:",
     "options": [
      [
-      "Bluish-purple",
-      "بنفسجية مزرقّة"
+      "Bright Orange/Red",
+      "برتقالية/حمراء لامعة"
      ],
      [
       "Dark Blue/Purple",
       "زرقاء داكنة/بنفسجية"
      ],
      [
-      "Bright Orange/Red",
-      "برتقالية/حمراء لامعة"
+      "Bluish-purple",
+      "بنفسجية مزرقّة"
      ],
      [
       "Colorless",
       "عديمة اللون"
      ]
     ],
-    "answer": "c",
+    "answer": "a",
     "img": "assets/rbc.png",
     "img_h": "34mm"
    },
@@ -1172,23 +1251,23 @@
     "ar": "في هذه الصورة تُغمر الشرائح في الهيماتوكسلين، وهو يصبغ الأنوية:",
     "options": [
      [
-      "Pink",
-      "بالوردي"
+      "Deeper pink",
+      "بالوردي الأغمق"
      ],
      [
-      "Dark blue",
-      "بالأزرق الداكن"
+      "Pink",
+      "بالوردي"
      ],
      [
       "Orange",
       "بالبرتقالي"
      ],
      [
-      "Deeper pink",
-      "بالوردي الأغمق"
+      "Dark blue",
+      "بالأزرق الداكن"
      ]
     ],
-    "answer": "b",
+    "answer": "d",
     "img": "assets/hematoxylin-immersion.png",
     "img_h": "34mm"
    },
@@ -1197,12 +1276,12 @@
     "ar": "الخطوة التي تعطي الأنوية في هذه الصورة لونًا أزرق دائمًا وواضحًا هي:",
     "options": [
      [
-      "Bluing",
-      "الإزراق"
-     ],
-     [
       "Rinsing",
       "الشطف"
+     ],
+     [
+      "Bluing",
+      "الإزراق"
      ],
      [
       "Eosin",
@@ -1213,7 +1292,7 @@
       "نزع الماء"
      ]
     ],
-    "answer": "a",
+    "answer": "b",
     "img": "assets/nuclei-blue.png",
     "img_h": "34mm"
    },
@@ -1222,23 +1301,23 @@
     "ar": "تُظهر هذه الصورة خطوة:",
     "options": [
      [
-      "Immersion in hematoxylin",
-      "الغمر في الهيماتوكسلين"
+      "Bluing",
+      "الإزراق"
      ],
      [
       "Rinsing",
       "الشطف"
      ],
      [
-      "Bluing",
-      "الإزراق"
-     ],
-     [
       "Mounting — sealing with a coverslip",
       "التحميل — الإغلاق بساترة"
+     ],
+     [
+      "Immersion in hematoxylin",
+      "الغمر في الهيماتوكسلين"
      ]
     ],
-    "answer": "d",
+    "answer": "c",
     "img": "assets/coverslip.png",
     "img_h": "34mm"
    }
@@ -1312,6 +1391,12 @@
   ],
   "traps": [
    {
+    "en": "The slide's brackets: hematoxylin → “acidophilic”, eosin → “basophilic”?",
+    "ar": "أقواس الشريحة: الهيماتوكسلين ← «محبّة للحامض»، والإيوسين ← «محبّة للقاعدة»؟",
+    "answer_en": "Reversed on the slide (BIOS note). Hematoxylin (basic dye) stains acidic structures → BASOPHILIC; eosin (acidic dye) stains basic structures → ACIDOPHILIC / eosinophilic.",
+    "answer_ar": "مقلوبة في الشريحة (ملاحظة بايوس). الهيماتوكسلين (صبغة قاعدية) يصبغ التراكيب الحامضية ← **محبّة للقاعدة**؛ والإيوسين (صبغة حامضية) يصبغ التراكيب القاعدية ← **محبّة للحامض / للإيوسين**."
+   },
+   {
     "en": "Cartilage and collagen — are both eosin targets?",
     "ar": "الغضروف والكولاجين — هل كلاهما من أهداف الإيوسين؟",
     "answer_en": "No. Cartilage is a target of hematoxylin; collagen is a target of eosin.",
@@ -1358,14 +1443,14 @@
    {
     "en": "Write about hematoxylin: source, what it stains, color and targets.",
     "ar": "اكتب عن الهيماتوكسلين: مصدره، وما يصبغ، ولونه، وأهدافه.",
-    "answer_en": "A basic dye derived from the logwood tree (Haematoxylum campechianum). What it stains: Acidic (acidophilic) structures. Color: bluish-purple or dark blue. Targets: Cell Nucleus (because DNA/RNA is acidic), Rough Endoplasmic Reticulum, Cartilage.",
-    "answer_ar": "صبغة قاعدية مستخلصة من شجرة البقّم (`Haematoxylum campechianum`). ماذا يصبغ: التراكيب الحامضية (المحبّة للحامض). اللون: بنفسجي مزرق أو أزرق داكن. الأهداف: نواة الخلية (لأن `DNA/RNA` حامضي)، والشبكة الإندوبلازمية الخشنة، والغضروف."
+    "answer_en": "A basic dye derived from the logwood tree (Haematoxylum campechianum). What it stains: Acidic (acidophilic — BIOS: correctly basophilic) structures. Color: bluish-purple or dark blue. Targets: Cell Nucleus (because DNA/RNA is acidic), Rough Endoplasmic Reticulum, Cartilage.",
+    "answer_ar": "صبغة قاعدية مستخلصة من شجرة البقّم (`Haematoxylum campechianum`). ماذا يصبغ: التراكيب الحامضية (المحبّة للقاعدة). اللون: بنفسجي مزرق أو أزرق داكن. الأهداف: نواة الخلية (لأن `DNA/RNA` حامضي)، والشبكة الإندوبلازمية الخشنة، والغضروف."
    },
    {
     "en": "Write about eosin: what it stains, color and targets.",
     "ar": "اكتب عن الإيوسين: ما يصبغ، ولونه، وأهدافه.",
-    "answer_en": "What it stains: Basic (basophilic) structures. Color: shades of pink, red, or orange. Targets: Cytoplasm, Muscle fibers, Collagen, Red blood cells, Keratin.",
-    "answer_ar": "ماذا يصبغ: التراكيب القاعدية (المحبّة للقاعدة). اللون: درجات من الوردي أو الأحمر أو البرتقالي. الأهداف: السايتوبلازم، والألياف العضلية، والكولاجين، وكريات الدم الحمر، والكيراتين."
+    "answer_en": "What it stains: Basic (basophilic — BIOS: correctly acidophilic) structures. Color: shades of pink, red, or orange. Targets: Cytoplasm, Muscle fibers, Collagen, Red blood cells, Keratin.",
+    "answer_ar": "ماذا يصبغ: التراكيب القاعدية (المحبّة للحامض / للإيوسين). اللون: درجات من الوردي أو الأحمر أو البرتقالي. الأهداف: السايتوبلازم، والألياف العضلية، والكولاجين، وكريات الدم الحمر، والكيراتين."
    },
    {
     "en": "Describe the H&E staining process.",

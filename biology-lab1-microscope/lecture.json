@@ -46,6 +46,15 @@
    "ar": "هو المجهر الذي يستعمل **الضوء المرئي** لإضاءة الجسم. ويعمل المجهر الضوئي مجهرًا **نافذًا** (`transmission`) إذ ينفذ الضوء خلال المقطع الرقيق من الجسم أو الأجسام الرهيفة. والصورة الناتجة التي تُكبَّر بالعدسة الشيئية ثمّ بالعدسة العينية (`ocular lens`) تعكس شكل تفاصيل الجسم وألوانه."
   },
   {
+   "t": "note",
+   "en": "The source writes “the microscope that **use**” and “will **reflects**”; the correct forms are “**uses**” and “will **reflect**”.",
+   "ar": "الأصل مكتوب فيه «`use`» و«`will reflects`»، والصحيح «`uses`» و«`will reflect`».",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
    "t": "section",
    "en": "I. Binocular Light Microscope — Parts of the light microscope",
    "ar": "أولًا: المجهر الضوئي ثنائي العينية — أجزاء المجهر الضوئي"
@@ -55,7 +64,7 @@
    "src": "assets/fig1-compound-microscope.png",
    "en": "Diagram of the compound microscope",
    "ar": "مخطّط المجهر المركّب",
-   "h": "76mm"
+   "h": "66mm"
   },
   {
    "t": "h2",
@@ -74,7 +83,7 @@
    "list_ar": [
     "**القاعدة:** الجزء السفلي من المجهر، ويُصنع عادةً من مادّة متينة لأنّه يسند المجهر ليقف ويمنحه الثبات.",
     "**الذراع:** الجزء الذي يتّصل بالقاعدة ويساعد على حمل المجهر بسهولة.",
-    "**الضابط الخشن:** قرص موجود على ذراع المجهر، ووظيفته الأساسية تحريك العيّنة إلى الأمام أو الخلف لضبط الشريحة الحاملة للعيّنة حتى تدخل في البؤرة وتظهر أفضل صورة ممكنة. ويجب تحريكه وضبطه بعناية للحصول على النتائج المطلوبة."
+    "**الضابط الخشن:** قرص موجود على ذراع المجهر، ووظيفته الأساسية تحريك العيّنة **إلى الأعلى أو الأسفل** لضبط الشريحة الحاملة للعيّنة حتى تدخل في البؤرة وتظهر أفضل صورة ممكنة. ويجب تحريكه وضبطه بعناية للحصول على النتائج المطلوبة."
    ]
   },
   {
@@ -94,6 +103,15 @@
    "start": 4
   },
   {
+   "t": "note",
+   "en": "The source says the coarse adjustment moves the specimen “back or forth”; in fact it moves the stage (the specimen) **up and down** to bring it into focus.",
+   "ar": "الأصل يقول إنّ الضابط الخشن يحرّك العيّنة «إلى الأمام أو الخلف»، والصحيح أنّه يحرّك المنصّة (العيّنة) **إلى الأعلى والأسفل** لإدخالها في البؤرة.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
    "t": "h2",
    "en": "B. Optical Parts",
    "ar": "ب. الأجزاء البصرية"
@@ -109,7 +127,7 @@
     "**Objective Lenses:** is the part of microscope responsible for magnifying the image of specimen. Usually there are three objective lenses in a standard microscope of 10X, 40X and 100X. Depending upon the aim of study and nature of the specimen, the most suitable objective lens can be brought to use."
    ],
    "list_ar": [
-    "**مصدر الضوء:** مصدر للضوء يقع عادةً في قاعدة المجهر، وهو مصباح هالوجين منخفض الفولتية بنحو `110` فولت ليمنح العيّنة ضوءًا ثابتًا يسهّل التجربة/الدراسة.",
+    "**مصدر الضوء:** مصدر للضوء يقع عادةً في قاعدة المجهر، وهو مصباح هالوجين **منخفض الفولتية** يُغذّى من تيار كهربائي بنحو `110` فولت ليمنح العيّنة ضوءًا ثابتًا يسهّل التجربة/الدراسة.",
     "**المكثّف:** وظيفة عدسة المكثّف جمع الضوء من المُضيء وتركيزه على العيّنة. والمجهر المزوّد بمكثّف يعطي صورة أحدّ وأوضح من المجهر الخالي منه.",
     "**الحجاب (الدايافرام):** يُستعمل للتحكّم في كمّية الضوء الواصلة إلى العيّنة. وفي مجهر الطالب هو قرص دوّار تحت المنصّة وفوق المكثّف، وفيه فتحات متعدّدة لتسهيل تنوّع التجارب المُجراة.",
     "**العدسات الشيئية:** الجزء المسؤول عن تكبير صورة العيّنة، وعادةً توجد ثلاث عدسات شيئية في المجهر القياسي: `10X` و`40X` و`100X`. وبحسب هدف الدراسة وطبيعة العيّنة تُستعمل العدسة الشيئية الأنسب."
@@ -130,6 +148,15 @@
     "**العدسات العينية:** العدسة العينية (القريبة من العين) عدسة مكبّرة تساعد على **تكبير ثانٍ** لصورة العيّنة التي أنتجتها العدسات الشيئية."
    ],
    "start": 5
+  },
+  {
+   "t": "note",
+   "en": "The source says “a low voltage halogen bulb of about 110 volts” — the two halves disagree: the halogen bulb itself is **low voltage** (about 6–12 V) and is fed from the **110–220 V** mains through a transformer.",
+   "ar": "الأصل يقول «مصباح هالوجين منخفض الفولتية بنحو `110` فولت»، وشطرا العبارة متعارضان: المصباح نفسه **منخفض الفولتية** (نحو `6–12` فولت)، ويُغذّى من شبكة الكهرباء **`110–220` فولت** عبر محوّلة.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
   },
   {
    "t": "section",
@@ -202,7 +229,7 @@
   {
    "t": "card",
    "en": "The mechanism of work of this type of microscope depends on reflection of the object surface of incident light through the objective lens and then magnified further by eye piece lens. It is a scanning view and not transmission as it is the case in light microscope.",
-   "ar": "تعتمد آلية عمل هذا النوع من المجهر على **انعكاس** سطح الجسم للضوء الساقط خلال العدسة الشيئية، ثمّ يُكبَّر أكثر بعدسة العينية. وهي رؤية **مسحية** (`scanning`) لا نافذة (`transmission`) كما هي الحال في المجهر الضوئي."
+   "ar": "تعتمد آلية عمل هذا النوع من المجهر على **انعكاس** الضوء الساقط عن سطح الجسم خلال العدسة الشيئية، ثمّ يُكبَّر أكثر بعدسة العينية. وهي رؤية **لسطح الجسم بالضوء المنعكس** (`scanning`) لا نافذة (`transmission`) كما هي الحال في المجهر الضوئي."
   },
   {
    "t": "figure",
@@ -212,6 +239,21 @@
    "h": "72mm"
   },
   {
+   "t": "note",
+   "en": [
+    "The source writes “reflection of the object surface of incident light”; the intended meaning is the reflection **of the incident light from the object surface**.",
+    "The source calls it “a scanning view”; the stereomicroscope actually views the **surface of the object by reflected light** (giving a three-dimensional view). The word *scanning* properly belongs to the Scanning Electron Microscope."
+   ],
+   "ar": [
+    "الأصل مكتوب فيه «`reflection of the object surface of incident light`»، والمقصود انعكاس **الضوء الساقط عن سطح الجسم**.",
+    "الأصل يصفه بأنّه «رؤية مسحية» (`scanning view`)، والصحيح أنّ المجهر التشريحي يرى **سطح الجسم بالضوء المنعكس** (ويعطي صورة ثلاثية الأبعاد)، أمّا كلمة «مسحي» فتخصّ المجهر الإلكتروني الماسح."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
    "t": "section",
    "en": "Electron microscope",
    "ar": "المجهر الإلكتروني"
@@ -219,7 +261,24 @@
   {
    "t": "card",
    "en": "As a role, the resolution power of the microscope is limited by the wave length of light used in vision. The object to be seen must be greater than the half of the wave length. The shorter the wave length the more the resolution power.",
-   "ar": "`As a role`، تتحدّد قوّة تمييز المجهر بـ**طول موجة** الضوء المستعمل في الرؤية، ويجب أن يكون الجسم المراد رؤيته **أكبر من نصف طول الموجة**. وكلّما قصُر طول الموجة زادت قوّة التمييز."
+   "ar": "**كقاعدة**، تتحدّد قوّة تمييز المجهر بـ**طول موجة** الضوء المستعمل في الرؤية، ويجب أن يكون الجسم المراد رؤيته **أكبر من نصف طول الموجة**. وكلّما قصُر طول الموجة زادت قوّة التمييز."
+  },
+  {
+   "t": "note",
+   "en": [
+    "The source writes “**As a role**”; the correct phrase is “**As a rule**” (كقاعدة).",
+    "“Electron microscopes **lens is** shaped magnetic fields” → correct: “Electron microscope **lenses are** shaped magnetic fields”.",
+    "“which **show**” (twice, for a single microscope) → correct: “which **shows**”."
+   ],
+   "ar": [
+    "الأصل مكتوب فيه «`As a role`»، والصحيح «`As a rule`» أي **كقاعدة**.",
+    "«`Electron microscopes lens is`» ← والصحيح «`Electron microscope lenses are`».",
+    "«`which show`» (مرّتين، لمجهر واحد) ← والصحيح «`which shows`»."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
   },
   {
    "t": "card",
@@ -368,7 +427,7 @@
    },
    {
     "en": "The knob present on the arm that moves the specimen back or forth to bring it to focus is:",
-    "ar": "القرص الموجود على الذراع والذي يحرّك العيّنة أمامًا أو خلفًا لإدخالها في البؤرة هو:",
+    "ar": "القرص الموجود على الذراع والذي يحرّك العيّنة للأعلى أو للأسفل لإدخالها في البؤرة هو:",
     "options": [
      [
       "The coarse adjustment",
@@ -1074,7 +1133,7 @@
      ],
      [
       "A scanning view, not transmission",
-      "رؤية مسحية لا نافذة"
+      "رؤية لسطح الجسم بالضوء المنعكس، لا نافذة"
      ]
     ],
     "answer": "d"
@@ -1556,7 +1615,7 @@
     "en": "Light microscope and stereomicroscope — do both give a transmission view?",
     "ar": "المجهر الضوئي والمجهر التشريحي — هل كلاهما يعطي رؤية نافذة؟",
     "answer_en": "No. The light microscope works as transmission microscope; the stereomicroscope is a scanning view and not transmission.",
-    "answer_ar": "لا. المجهر الضوئي يعمل مجهرًا **نافذًا**، أمّا المجهر التشريحي فرؤيته **مسحية** لا نافذة."
+    "answer_ar": "لا. المجهر الضوئي يعمل مجهرًا **نافذًا**، أمّا المجهر التشريحي فرؤيته **لسطح الجسم بالضوء المنعكس** لا نافذة."
    },
    {
     "en": "Transmission or Scanning Electron Microscope — which shows the SURFACE details?",
@@ -1600,7 +1659,7 @@
     "en": "Compare the light microscope with the stereomicroscope.",
     "ar": "قارن بين المجهر الضوئي والمجهر التشريحي.",
     "answer_en": "The light microscope uses visible light that penetrates a thin section (transmission) and shows the shape and colours of the object details. The stereomicroscope examines the external features of biological materials such as a flower, insect parts or certain organs; its mechanism depends on reflection of the incident light from the object surface through the objective and then magnification by the eyepiece, so it is a scanning view, not transmission.",
-    "answer_ar": "المجهر الضوئي يستعمل ضوءًا مرئيًّا ينفذ خلال مقطع رقيق (نافذ) ويُظهر شكل تفاصيل الجسم وألوانه. أمّا المجهر التشريحي فيفحص المظاهر الخارجية للموادّ البيولوجية كالزهرة وأجزاء الحشرات وبعض الأعضاء، وتعتمد آليته على انعكاس الضوء الساقط عن سطح الجسم خلال العدسة الشيئية ثمّ تكبيره بالعينية، فهي رؤية مسحية لا نافذة."
+    "answer_ar": "المجهر الضوئي يستعمل ضوءًا مرئيًّا ينفذ خلال مقطع رقيق (نافذ) ويُظهر شكل تفاصيل الجسم وألوانه. أمّا المجهر التشريحي فيفحص المظاهر الخارجية للموادّ البيولوجية كالزهرة وأجزاء الحشرات وبعض الأعضاء، وتعتمد آليته على انعكاس الضوء الساقط عن سطح الجسم خلال العدسة الشيئية ثمّ تكبيره بالعينية، فهي رؤية لسطح الجسم بالضوء المنعكس لا نافذة."
    },
    {
     "en": "Why does the electron microscope have a higher resolving power than the light microscope?",
