@@ -1,0 +1,1880 @@
+{
+ "meta": {
+  "subject_en": "Practical Endocrinology",
+  "subject_ar": "الغدد الصماء العملي",
+  "short_ar": "غدد صماء",
+  "instructor": "م.م. بارق إسماعيل طه",
+  "unit_en": "Lab 7",
+  "unit_ar": "العملي 7",
+  "unit_label": "LAB",
+  "unit_no": "7",
+  "title_en": "Prolactin",
+  "title_ar": "البرولاكتين",
+  "kind": "Laboratories — عملي",
+  "stage": "The third stage — الثالثة"
+ },
+ "blocks": [
+  {
+   "t": "note",
+   "en": "The header of this handout's source reads **“Lab 6”**, but lab 6 of this course was **TSH, T3 and T4**; this lecture is the **seventh** practical. The number on the file is what is followed here.",
+   "ar": "رأس المصدر مكتوب فيه «`Lab 6`»، لكنّ العملي السادس في هذه المادة كان **`TSH` و`T3` و`T4`**، وهذه المحاضرة هي العملي **السابع**. والمعتمد هنا هو الرقم الذي وصل به الملفّ.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Overview of Prolactin",
+   "ar": "لمحة عامّة عن البرولاكتين"
+  },
+  {
+   "t": "card",
+   "en": "**Definition**: Prolactin is a 199-amino acid polypeptide hormone secreted by lactotroph cells in the anterior pituitary.",
+   "ar": "**التعريف**: البرولاكتين هرمون عديد الببتيد مكوَّن من **199 حمضًا أمينيًّا**، تفرزه **الخلايا اللاكتوتروفية** في **الفصّ الأمامي للغدّة النخامية**."
+  },
+  {
+   "t": "card",
+   "en": "**Functions**:",
+   "ar": "**الوظائف**:",
+   "list_en": [
+    "Stimulates milk production (lactogenesis).",
+    "Regulates immune responses.",
+    "Influences reproductive and metabolic processes."
+   ],
+   "list_ar": [
+    "يحفّز **إنتاج الحليب** (إدرار اللبن).",
+    "ينظّم **الاستجابات المناعية**.",
+    "يؤثّر في **العمليات التناسلية والأيضية**."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Regulation**:",
+   "ar": "**التنظيم**:",
+   "list_en": [
+    "**Inhibitors**: Dopamine acts as a primary inhibitor via the D2 receptors on lactotroph cells.",
+    "**Stimulators**: TRH (thyrotropin-releasing hormone), stress, pregnancy, and nipple stimulation."
+   ],
+   "list_ar": [
+    "**المثبِّطات**: يعمل **الدوبامين** مثبِّطًا أوّليًّا عبر **مستقبلات `D2`** على الخلايا اللاكتوتروفية.",
+    "**المحفِّزات**: `TRH` (الهرمون المطلِق للثيروتروبين)، والشدّة النفسية، والحمل، وتنبيه الحلمة."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Clinical Significance of Prolactin Estimation",
+   "ar": "الأهمّية السريرية لتقدير البرولاكتين"
+  },
+  {
+   "t": "card",
+   "en": "**Hyperprolactinemia** — **Common causes**:",
+   "ar": "**فرط برولاكتين الدم** — **الأسباب الشائعة**:",
+   "list_en": [
+    "Prolactin-secreting pituitary adenomas (prolactinomas).",
+    "Medications (e.g., antipsychotics, SSRIs).",
+    "Hypothyroidism and chronic kidney disease."
+   ],
+   "list_ar": [
+    "**أورام غدّية نخامية مفرِزة للبرولاكتين** (الأورام البرولاكتينية).",
+    "**الأدوية** (مثل مضادّات الذهان، ومثبّطات استرداد السيروتونين الانتقائية `SSRIs`).",
+    "**قصور الدرقية** و**مرض الكلية المزمن**."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Symptoms**:",
+   "ar": "**الأعراض**:",
+   "list_en": [
+    "**Women**: Amenorrhea, galactorrhea, infertility.",
+    "**Men**: Hypogonadism, erectile dysfunction, gynecomastia."
+   ],
+   "list_ar": [
+    "**النساء**: انقطاع الطمث، وثرّ اللبن، والعقم.",
+    "**الرجال**: قصور الغدد التناسلية، وضعف الانتصاب، والتثدّي."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Hypoprolactinemia**:",
+   "ar": "**نقص برولاكتين الدم**:",
+   "list_en": [
+    "Less common but may occur in hypopituitarism or Sheehan syndrome.",
+    "Symptoms include insufficient lactation postpartum."
+   ],
+   "list_ar": [
+    "**أقلّ شيوعًا**، لكنّه قد يحدث في **قصور النخامية** أو **متلازمة شيهان**.",
+    "من أعراضه **قصور الإرضاع بعد الولادة**."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Prolactin as a Biomarker**:",
+   "ar": "**البرولاكتين واسمًا حيويًّا**:",
+   "list_en": [
+    "Used to diagnose and monitor pituitary disorders.",
+    "Evaluates the cause of infertility or menstrual irregularities"
+   ],
+   "list_ar": [
+    "يُستعمل في **تشخيص اضطرابات الغدّة النخامية ومتابعتها**.",
+    "يقيّم **سبب العقم أو اضطرابات الدورة الشهرية**."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Normal Results",
+   "ar": "النتائج الطبيعية"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "**Men**: 2-18 ng/mL (varies by lab).",
+    "**Women** — Non-pregnant: 2-25 ng/mL.",
+    "**Women** — Pregnant: 10-209 ng/mL.",
+    "**Postmenopausal**: 1-15 ng/mL."
+   ],
+   "list_ar": [
+    "**الرجال**: `2-18 ng/mL` (يختلف باختلاف المختبر).",
+    "**النساء** — غير الحوامل: `2-25 ng/mL`.",
+    "**النساء** — الحوامل: `10-209 ng/mL`.",
+    "**بعد سنّ اليأس**: `1-15 ng/mL`."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**High Levels**:",
+   "ar": "**المستويات المرتفعة**:",
+   "list_en": [
+    "100 ng/mL: Suggestive of prolactinoma.",
+    "Mild to moderate elevation: May indicate medication effects, stress, or other conditions."
+   ],
+   "list_ar": [
+    "`100 ng/mL` (والمقصود **أكثر من** `100 ng/mL`): يرجّح وجود **ورم برولاكتيني**.",
+    "**الارتفاع الخفيف إلى المتوسّط**: قد يدلّ على **تأثير الأدوية**، أو **الشدّة النفسية**، أو حالات أخرى."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The slide prints “**100 ng/mL**: Suggestive of prolactinoma” without the **greater-than sign**; the threshold meant is **> 100 ng/mL**, since a result of exactly 100 is not what distinguishes a prolactinoma from the mild-to-moderate rise described in the next line.",
+   "ar": "كُتب في المصدر «`100 ng/mL`: يرجّح الورم البرولاكتيني» **بلا علامة «أكبر من»**، والمقصود **`> 100 ng/mL`**، لأنّ القيمة `100` بعينها ليست هي ما يفرّق الورم البرولاكتيني عن الارتفاع الخفيف إلى المتوسّط المذكور في السطر الذي يليه.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "PRINCIPLE OF THE TEST",
+   "ar": "مبدأ الفحص"
+  },
+  {
+   "t": "card",
+   "en": "The Prolactin ELISA Kit is a solid phase enzyme-linked immunosorbent assay (ELISA) based on the sandwich principle. The microtiter wells are coated with a monoclonal [mouse] antibody directed towards a unique antigenic site on a Prolactin molecule.",
+   "ar": "عدّة البرولاكتين `ELISA` هي **مقايسة ممتزّة مناعية مرتبطة بإنزيم** على **طور صلب**، قائمة على **مبدأ الشطيرة**. وآبار المايكروتيتر **مغلّفة بضدّ وحيد النسيلة [فأري]** موجَّه نحو **موقع مستضدّي فريد** على جزيء البرولاكتين."
+  },
+  {
+   "t": "section",
+   "en": "Reagents provided",
+   "ar": "الكواشف المرفقة"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "**Microtiterwells**, 12 x 8 (break apart) strips, **96 wells**; Wells coated with anti-Prolactin antibody (monoclonal).",
+    "**Standard** (Standard 0-5), 6 vials (lyophilized), 1 mL; Concentrations: 0; 5; 20; 50; 100; 200 ng/mL Conversion: 1 ng/mL = 21.1 mIU/L",
+    "**Enzyme Conjugate**, 1 vial, 11 mL, ready to use, Anti-Prolactin antibody conjugated to horseradish peroxidase; Contain non-mercury preservative.",
+    "**Substrate Solution**, 1 vial, 14 mL, ready to use, Tetramethylbenzidine (TMB).",
+    "**Stop Solution**, 1 vial, 14 mL, ready to use, contains 0.5M H2SO4."
+   ],
+   "list_ar": [
+    "**آبار المايكروتيتر**: `12 × 8` شريطًا (قابلة للفصل)، **96 بئرًا**؛ والآبار مغلّفة بضدّ البرولاكتين (وحيد النسيلة).",
+    "**القياسي** (القياسي `0-5`): 6 قنانٍ (مجفّفة بالتجميد)، `1 mL`؛ التراكيز: `0` و`5` و`20` و`50` و`100` و`200 ng/mL`. معامل التحويل: `1 ng/mL = 21.1 mIU/L`.",
+    "**المقترن الإنزيمي**: قنينة واحدة، `11 mL`، جاهز للاستعمال، ضدّ البرولاكتين مقترن بـ**بيروكسيداز الفجل الحارّ**؛ يحوي مادّة حافظة خالية من الزئبق.",
+    "**محلول الركيزة**: قنينة واحدة، `14 mL`، جاهز للاستعمال، **رباعي مثيل البنزيدين** (`TMB`).",
+    "**محلول الإيقاف**: قنينة واحدة، `14 mL`، جاهز للاستعمال، يحوي **حمض الكبريتيك `0.5M`**."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "The standards are calibrated against WHO 3rd International Standard for Prolactin IRP (84/500.) See „Preparation of Reagents“; Contain non-mercury preservative.",
+   "ar": "المحاليل القياسية **معايَرة مقابل المعيار الدولي الثالث لمنظّمة الصحّة العالمية للبرولاكتين** (المستحضر المرجعي الدولي `IRP` رقم `84/500`). انظر «تحضير الكواشف»؛ وتحوي مادّة حافظة خالية من الزئبق."
+  },
+  {
+   "t": "note",
+   "en": "Two points on this list: the first reagent is written as one word, **“Microtiterwells”**, while step 1 of the procedure writes it as two, “Microtiter wells”; and **H2SO4** is printed without subscripts — the formula is **H₂SO₄** (sulphuric acid).",
+   "ar": "ملحوظتان على هذه القائمة: الكاشف الأوّل كُتب كلمة واحدة «`Microtiterwells`»، بينما كُتب في الخطوة 1 من الإجراء كلمتين «`Microtiter wells`»؛ و«`H2SO4`» طُبعت بلا أرقام سفلية، وصيغتها الصحيحة **`H₂SO₄`** (حمض الكبريتيك).",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The lecture refers the reader to a section called **“Preparation of Reagents”**, but that section is **not part of this lecture** — it belongs to the kit's own insert. Nothing from outside the lecture has been added here in its place.",
+   "ar": "تُحيل المحاضرة القارئ إلى فقرة اسمها «`Preparation of Reagents`» (تحضير الكواشف)، لكنّ هذه الفقرة **ليست جزءًا من المحاضرة** وإنّما من نشرة العدّة نفسها. ولم يُضَف هنا شيء من خارج المحاضرة بدلًا عنها.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Storage Conditions",
+   "ar": "شروط الخزن"
+  },
+  {
+   "t": "card",
+   "en": "When stored at 2 °C - 8 °C unopened reagents will retain reactivity until expiration date. Do not use reagents beyond this date.",
+   "ar": "عند الخزن في **`2 °C - 8 °C`** تحتفظ الكواشف **غير المفتوحة** بفعّاليتها حتّى **تاريخ انتهاء الصلاحية**. ولا تُستعمل الكواشف بعد هذا التاريخ."
+  },
+  {
+   "t": "section",
+   "en": "SPECIMEN COLLECTION AND PREPARATION",
+   "ar": "جمع العيّنة وتحضيرها"
+  },
+  {
+   "t": "card",
+   "en": "Only serum should be used in this assay.",
+   "ar": "**المصل فقط** هو ما يُستعمل في هذه المقايسة."
+  },
+  {
+   "t": "card",
+   "en": "(The use of EDTA- or Heparin samples may lead to increased values while the use of citrate plasma may lead to decreased values.)",
+   "ar": "(استعمال عيّنات **`EDTA`** أو **الهيبارين** قد يؤدّي إلى **قيم مرتفعة**، بينما استعمال **بلازما السترات** قد يؤدّي إلى **قيم منخفضة**.)"
+  },
+  {
+   "t": "card",
+   "en": "**Do not use** haemolytic, icteric or lipaemic specimens.",
+   "ar": "**لا تستعمل** العيّنات **المنحلّة الدم**، أو **اليرقانية**، أو **الدهنية**."
+  },
+  {
+   "t": "section",
+   "en": "Test Procedure",
+   "ar": "إجراء الفحص"
+  },
+  {
+   "t": "card",
+   "en": "Each run must include a standard curve.",
+   "ar": "يجب أن يتضمّن **كلّ تشغيل** للفحص **منحنىً قياسيًّا**."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Secure the desired number of Microtiter wells in the holder.",
+    "Dispense 25 µL of each Standard, Control and samples with new disposable tips into appropriate wells.",
+    "Dispense 100 µL Enzyme Conjugate into each well. Thoroughly mix for 10 seconds. It is important to have a complete mixing in this step.",
+    "Incubate for 30 minutes at room temperature.",
+    "Briskly shake out the contents of the wells. Rinse the wells 5 times with distilled water (300 µL per well). Strike the wells sharply on absorbent paper to remove residual droplets.",
+    "Add 100 µL of Substrate Solution to each well.",
+    "Incubate for 10 minutes at room temperature.",
+    "Stop the enzymatic reaction by adding 50 µL of Stop Solution to each well."
+   ],
+   "list_ar": [
+    "ثبّت **العدد المطلوب** من آبار المايكروتيتر في الحامل.",
+    "وزّع **`25 µL`** من كلّ **قياسي** و**شاهد** و**عيّنة** بأطراف جديدة تُستعمل مرّة واحدة في الآبار المناسبة.",
+    "وزّع **`100 µL`** من **المقترن الإنزيمي** في كلّ بئر. امزج جيّدًا لمدّة **10 ثوانٍ**؛ ومن المهمّ أن يكون المزج **كاملًا** في هذه الخطوة.",
+    "**احضن 30 دقيقة** في **درجة حرارة الغرفة**.",
+    "انفض محتويات الآبار بسرعة. اغسل الآبار **5 مرّات** بالماء المقطّر (**`300 µL`** لكلّ بئر). اضرب الآبار بقوّة على **ورق ماصّ** لإزالة القطرات المتبقّية.",
+    "أضف **`100 µL`** من **محلول الركيزة** إلى كلّ بئر.",
+    "**احضن 10 دقائق** في درجة حرارة الغرفة.",
+    "أوقف التفاعل الإنزيمي بإضافة **`50 µL`** من **محلول الإيقاف** إلى كلّ بئر."
+   ],
+   "_ff": 1
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Determine the absorbance (OD) of each well at 450 ± 10 nm with a microtiter plate reader. It is recommended that the wells be read within 10 minutes after adding the Stop Solution."
+   ],
+   "list_ar": [
+    "اقرأ **الامتصاصية (`OD`)** لكلّ بئر عند **`450 ± 10 nm`** بقارئ صفيحة المايكروتيتر. ويُنصح بقراءة الآبار **خلال 10 دقائق** من إضافة محلول الإيقاف."
+   ],
+   "start": 9,
+   "_ff": 1
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Overview — definition and functions",
+    "topic_ar": "لمحة عامّة — التعريف والوظائف"
+   },
+   {
+    "en": "Prolactin is a polypeptide hormone made of:",
+    "ar": "البرولاكتين هرمون عديد الببتيد مكوَّن من:",
+    "options": [
+     [
+      "291 amino acids",
+      "291 حمضًا أمينيًّا"
+     ],
+     [
+      "191 amino acids",
+      "191 حمضًا أمينيًّا"
+     ],
+     [
+      "99 amino acids",
+      "99 حمضًا أمينيًّا"
+     ],
+     [
+      "199 amino acids",
+      "199 حمضًا أمينيًّا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Prolactin is secreted by:",
+    "ar": "يُفرز البرولاكتين من:",
+    "options": [
+     [
+      "Lactotroph cells in the posterior pituitary",
+      "الخلايا اللاكتوتروفية في الفصّ الخلفي للنخامية"
+     ],
+     [
+      "Lactotroph cells in the anterior pituitary",
+      "الخلايا اللاكتوتروفية في الفصّ الأمامي للنخامية"
+     ],
+     [
+      "Thyrotroph cells in the anterior pituitary",
+      "الخلايا الثيروتروفية في الفصّ الأمامي للنخامية"
+     ],
+     [
+      "The hypothalamus",
+      "الوطاء"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Which function of prolactin is described as milk production?",
+    "ar": "أيّ وظيفة للبرولاكتين توصف بأنّها إنتاج الحليب؟",
+    "options": [
+     [
+      "Gluconeogenesis",
+      "استحداث السكّر"
+     ],
+     [
+      "Lipogenesis",
+      "تكوّن الدهن"
+     ],
+     [
+      "Lactogenesis",
+      "إدرار اللبن"
+     ],
+     [
+      "Erythropoiesis",
+      "تكوّن الكريات الحمر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Besides milk production, the lecture lists among prolactin's functions:",
+    "ar": "إلى جانب إنتاج الحليب، تذكر المحاضرة من وظائف البرولاكتين:",
+    "options": [
+     [
+      "Regulating immune responses",
+      "تنظيم الاستجابات المناعية"
+     ],
+     [
+      "Regulating blood clotting",
+      "تنظيم تخثّر الدم"
+     ],
+     [
+      "Regulating bone mineralisation",
+      "تنظيم تمعدن العظم"
+     ],
+     [
+      "Regulating gastric acid secretion",
+      "تنظيم إفراز حمض المعدة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Prolactin also influences:",
+    "ar": "يؤثّر البرولاكتين كذلك في:",
+    "options": [
+     [
+      "Renal filtration only",
+      "الترشيح الكلوي فقط"
+     ],
+     [
+      "Reproductive and metabolic processes",
+      "العمليات التناسلية والأيضية"
+     ],
+     [
+      "Hearing and balance",
+      "السمع والتوازن"
+     ],
+     [
+      "Skin pigmentation",
+      "تصبّغ الجلد"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Regulation of prolactin",
+    "topic_ar": "تنظيم البرولاكتين"
+   },
+   {
+    "en": "The primary inhibitor of prolactin is:",
+    "ar": "المثبِّط الأوّلي للبرولاكتين هو:",
+    "options": [
+     [
+      "Dopamine",
+      "الدوبامين"
+     ],
+     [
+      "TRH",
+      "`TRH`"
+     ],
+     [
+      "Serotonin",
+      "السيروتونين"
+     ],
+     [
+      "Somatostatin",
+      "السوماتوستاتين"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Dopamine inhibits prolactin through:",
+    "ar": "يثبّط الدوبامين البرولاكتين عن طريق:",
+    "options": [
+     [
+      "TRH receptors in the hypothalamus",
+      "مستقبلات `TRH` في الوطاء"
+     ],
+     [
+      "The D1 receptors on thyrotroph cells",
+      "مستقبلات `D1` على الخلايا الثيروتروفية"
+     ],
+     [
+      "The D2 receptors on lactotroph cells",
+      "مستقبلات `D2` على الخلايا اللاكتوتروفية"
+     ],
+     [
+      "Oestrogen receptors in the breast",
+      "مستقبلات الإستروجين في الثدي"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "TRH, which stimulates prolactin, stands for:",
+    "ar": "اختصار `TRH` المحفِّز للبرولاكتين يعني:",
+    "options": [
+     [
+      "Tropic-releasing hormone",
+      "الهرمون المطلِق المُوجِّه"
+     ],
+     [
+      "Thyroid-regulating hormone",
+      "الهرمون المنظِّم للدرقية"
+     ],
+     [
+      "Thyroxine-releasing hormone",
+      "الهرمون المطلِق للثيروكسين"
+     ],
+     [
+      "Thyrotropin-releasing hormone",
+      "الهرمون المطلِق للثيروتروبين"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Which of the following is NOT listed in the lecture as a stimulator of prolactin?",
+    "ar": "أيّ ممّا يأتي **لم** تذكره المحاضرة محفِّزًا للبرولاكتين؟",
+    "options": [
+     [
+      "Nipple stimulation",
+      "تنبيه الحلمة"
+     ],
+     [
+      "Stress",
+      "الشدّة النفسية"
+     ],
+     [
+      "Pregnancy",
+      "الحمل"
+     ],
+     [
+      "Dopamine",
+      "الدوبامين"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Nipple stimulation acts on prolactin as:",
+    "ar": "يعمل تنبيه الحلمة على البرولاكتين بوصفه:",
+    "options": [
+     [
+      "An inhibitor",
+      "مثبِّطًا"
+     ],
+     [
+      "A stimulator",
+      "محفِّزًا"
+     ],
+     [
+      "A biomarker",
+      "واسمًا حيويًّا"
+     ],
+     [
+      "A conversion factor",
+      "معامل تحويل"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Hyperprolactinemia",
+    "topic_ar": "فرط برولاكتين الدم"
+   },
+   {
+    "en": "Prolactin-secreting pituitary adenomas are called:",
+    "ar": "الأورام الغدّية النخامية المفرِزة للبرولاكتين تُسمّى:",
+    "options": [
+     [
+      "Prolactinomas",
+      "الأورام البرولاكتينية"
+     ],
+     [
+      "Insulinomas",
+      "الأورام الإنسولينية"
+     ],
+     [
+      "Somatotropinomas",
+      "الأورام السوماتوتروبينية"
+     ],
+     [
+      "Thyroid adenomas",
+      "الأورام الغدّية الدرقية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Which medications are given as a common cause of hyperprolactinemia?",
+    "ar": "أيّ الأدوية ذُكرت سببًا شائعًا لفرط برولاكتين الدم؟",
+    "options": [
+     [
+      "Antibiotics and antihistamines",
+      "المضادّات الحيوية ومضادّات الهستامين"
+     ],
+     [
+      "Beta-blockers and statins",
+      "حاصرات بيتا والستاتينات"
+     ],
+     [
+      "Antipsychotics and SSRIs",
+      "مضادّات الذهان ومثبّطات استرداد السيروتونين الانتقائية"
+     ],
+     [
+      "Diuretics and anticoagulants",
+      "المدرّات ومضادّات التخثّر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which two diseases are listed among the common causes of hyperprolactinemia?",
+    "ar": "أيّ مرضين ذُكرا ضمن الأسباب الشائعة لفرط برولاكتين الدم؟",
+    "options": [
+     [
+      "Hyperthyroidism and liver cirrhosis",
+      "فرط الدرقية وتشمّع الكبد"
+     ],
+     [
+      "Hypothyroidism and chronic kidney disease",
+      "قصور الدرقية ومرض الكلية المزمن"
+     ],
+     [
+      "Diabetes mellitus and asthma",
+      "داء السكّري والربو"
+     ],
+     [
+      "Addison disease and coeliac disease",
+      "داء أديسون والداء البطني"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In women, the symptoms of hyperprolactinemia listed are:",
+    "ar": "في النساء، أعراض فرط برولاكتين الدم المذكورة هي:",
+    "options": [
+     [
+      "Goitre, tremor, weight loss",
+      "الدُّراق، والرعاش، ونقص الوزن"
+     ],
+     [
+      "Hirsutism, acne, obesity",
+      "الشعرانية، وحبّ الشباب، والسمنة"
+     ],
+     [
+      "Amenorrhea, galactorrhea, infertility",
+      "انقطاع الطمث، وثرّ اللبن، والعقم"
+     ],
+     [
+      "Polyuria, polydipsia, polyphagia",
+      "كثرة التبوّل والعطش والأكل"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In men, the symptoms of hyperprolactinemia listed are:",
+    "ar": "في الرجال، أعراض فرط برولاكتين الدم المذكورة هي:",
+    "options": [
+     [
+      "Hypogonadism, erectile dysfunction, gynecomastia",
+      "قصور الغدد التناسلية، وضعف الانتصاب، والتثدّي"
+     ],
+     [
+      "Hypertension, headache, sweating",
+      "ارتفاع الضغط، والصداع، والتعرّق"
+     ],
+     [
+      "Amenorrhea and galactorrhea",
+      "انقطاع الطمث وثرّ اللبن"
+     ],
+     [
+      "Insufficient lactation",
+      "قصور الإرضاع"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In the lecture, the symptoms of hyperprolactinemia are listed separately for:",
+    "ar": "في المحاضرة، تُذكر أعراض فرط برولاكتين الدم منفصلةً لـ:",
+    "options": [
+     [
+      "Treated and untreated patients",
+      "المرضى المعالَجين وغير المعالَجين"
+     ],
+     [
+      "Children and adults",
+      "الأطفال والبالغين"
+     ],
+     [
+      "Pregnant and postmenopausal women",
+      "الحوامل والنساء بعد سنّ اليأس"
+     ],
+     [
+      "Women and men",
+      "النساء والرجال"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Hypoprolactinemia and prolactin as a biomarker",
+    "topic_ar": "نقص برولاكتين الدم والبرولاكتين واسمًا حيويًّا"
+   },
+   {
+    "en": "Hypoprolactinemia is described as:",
+    "ar": "يوصف نقص برولاكتين الدم بأنّه:",
+    "options": [
+     [
+      "Never seen in practice",
+      "لا يُشاهد عمليًّا"
+     ],
+     [
+      "More common than hyperprolactinemia",
+      "أكثر شيوعًا من فرط برولاكتين الدم"
+     ],
+     [
+      "Equally common",
+      "مساوٍ له في الشيوع"
+     ],
+     [
+      "Less common than hyperprolactinemia",
+      "أقلّ شيوعًا من فرط برولاكتين الدم"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Hypoprolactinemia may occur in:",
+    "ar": "قد يحدث نقص برولاكتين الدم في:",
+    "options": [
+     [
+      "Hypopituitarism or Sheehan syndrome",
+      "قصور النخامية أو متلازمة شيهان"
+     ],
+     [
+      "Prolactinoma",
+      "الورم البرولاكتيني"
+     ],
+     [
+      "Chronic kidney disease",
+      "مرض الكلية المزمن"
+     ],
+     [
+      "Hypothyroidism",
+      "قصور الدرقية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The symptom given for hypoprolactinemia is:",
+    "ar": "العرض المذكور لنقص برولاكتين الدم هو:",
+    "options": [
+     [
+      "Galactorrhea",
+      "ثرّ اللبن"
+     ],
+     [
+      "Insufficient lactation postpartum",
+      "قصور الإرضاع بعد الولادة"
+     ],
+     [
+      "Gynecomastia",
+      "التثدّي"
+     ],
+     [
+      "Amenorrhea",
+      "انقطاع الطمث"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "As a biomarker, prolactin is used to:",
+    "ar": "واسمًا حيويًّا، يُستعمل البرولاكتين في:",
+    "options": [
+     [
+      "Monitor liver fibrosis",
+      "متابعة تليّف الكبد"
+     ],
+     [
+      "Diagnose thyroid cancer",
+      "تشخيص سرطان الدرقية"
+     ],
+     [
+      "Diagnose and monitor pituitary disorders",
+      "تشخيص اضطرابات النخامية ومتابعتها"
+     ],
+     [
+      "Screen for diabetes",
+      "تحرّي داء السكّري"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Prolactin estimation also evaluates the cause of:",
+    "ar": "يقيّم تقدير البرولاكتين كذلك سبب:",
+    "options": [
+     [
+      "Infertility or menstrual irregularities",
+      "العقم أو اضطرابات الدورة الشهرية"
+     ],
+     [
+      "Bone pain or fractures",
+      "ألم العظام أو الكسور"
+     ],
+     [
+      "Jaundice or itching",
+      "اليرقان أو الحكّة"
+     ],
+     [
+      "Weight gain or oedema",
+      "زيادة الوزن أو الوذمة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "topic_en": "Normal results",
+    "topic_ar": "النتائج الطبيعية"
+   },
+   {
+    "en": "The normal prolactin range in men is:",
+    "ar": "المدى الطبيعي للبرولاكتين في الرجال:",
+    "options": [
+     [
+      "2-25 ng/mL",
+      "`2-25 ng/mL`"
+     ],
+     [
+      "2-18 ng/mL",
+      "`2-18 ng/mL`"
+     ],
+     [
+      "1-15 ng/mL",
+      "`1-15 ng/mL`"
+     ],
+     [
+      "10-209 ng/mL",
+      "`10-209 ng/mL`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The normal prolactin range in non-pregnant women is:",
+    "ar": "المدى الطبيعي للبرولاكتين في النساء غير الحوامل:",
+    "options": [
+     [
+      "10-209 ng/mL",
+      "`10-209 ng/mL`"
+     ],
+     [
+      "2-18 ng/mL",
+      "`2-18 ng/mL`"
+     ],
+     [
+      "1-15 ng/mL",
+      "`1-15 ng/mL`"
+     ],
+     [
+      "2-25 ng/mL",
+      "`2-25 ng/mL`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The normal prolactin range in pregnancy is:",
+    "ar": "المدى الطبيعي للبرولاكتين في الحمل:",
+    "options": [
+     [
+      "1-15 ng/mL",
+      "`1-15 ng/mL`"
+     ],
+     [
+      "2-25 ng/mL",
+      "`2-25 ng/mL`"
+     ],
+     [
+      "10-209 ng/mL",
+      "`10-209 ng/mL`"
+     ],
+     [
+      "2-18 ng/mL",
+      "`2-18 ng/mL`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The normal prolactin range after the menopause is:",
+    "ar": "المدى الطبيعي للبرولاكتين بعد سنّ اليأس:",
+    "options": [
+     [
+      "1-15 ng/mL",
+      "`1-15 ng/mL`"
+     ],
+     [
+      "2-18 ng/mL",
+      "`2-18 ng/mL`"
+     ],
+     [
+      "2-25 ng/mL",
+      "`2-25 ng/mL`"
+     ],
+     [
+      "10-209 ng/mL",
+      "`10-209 ng/mL`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The men's range is followed in the lecture by the words:",
+    "ar": "يَتبع مدى الرجال في المحاضرة عبارة:",
+    "options": [
+     [
+      "(fasting sample only)",
+      "(عيّنة صائم فقط)"
+     ],
+     [
+      "(varies by lab)",
+      "(يختلف باختلاف المختبر)"
+     ],
+     [
+      "(morning sample only)",
+      "(عيّنة صباحية فقط)"
+     ],
+     [
+      "(after stress only)",
+      "(بعد الشدّة فقط)"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "A level given as suggestive of prolactinoma is:",
+    "ar": "المستوى الذي ذُكر أنّه يرجّح الورم البرولاكتيني:",
+    "options": [
+     [
+      "15 ng/mL",
+      "`15 ng/mL`"
+     ],
+     [
+      "25 ng/mL",
+      "`25 ng/mL`"
+     ],
+     [
+      "18 ng/mL",
+      "`18 ng/mL`"
+     ],
+     [
+      "100 ng/mL",
+      "`100 ng/mL`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "A mild to moderate elevation of prolactin may indicate:",
+    "ar": "الارتفاع الخفيف إلى المتوسّط في البرولاكتين قد يدلّ على:",
+    "options": [
+     [
+      "Sheehan syndrome",
+      "متلازمة شيهان"
+     ],
+     [
+      "Prolactinoma only",
+      "الورم البرولاكتيني فقط"
+     ],
+     [
+      "Medication effects, stress, or other conditions",
+      "تأثير الأدوية، أو الشدّة النفسية، أو حالات أخرى"
+     ],
+     [
+      "Hypopituitarism",
+      "قصور النخامية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "topic_en": "Principle of the test",
+    "topic_ar": "مبدأ الفحص"
+   },
+   {
+    "en": "The Prolactin ELISA Kit is:",
+    "ar": "عدّة البرولاكتين `ELISA` هي:",
+    "options": [
+     [
+      "A chemiluminescent assay",
+      "مقايسة ومضانية كيميائية"
+     ],
+     [
+      "A liquid phase radioimmunoassay",
+      "مقايسة مناعية إشعاعية في الطور السائل"
+     ],
+     [
+      "A solid phase enzyme-linked immunosorbent assay",
+      "مقايسة ممتزّة مناعية مرتبطة بإنزيم على طور صلب"
+     ],
+     [
+      "An agglutination test",
+      "فحص تلازن"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The assay is based on:",
+    "ar": "تقوم المقايسة على:",
+    "options": [
+     [
+      "The competitive principle",
+      "المبدأ التنافسي"
+     ],
+     [
+      "The sandwich principle",
+      "مبدأ الشطيرة"
+     ],
+     [
+      "The precipitation principle",
+      "مبدأ الترسيب"
+     ],
+     [
+      "The agglutination principle",
+      "مبدأ التلازن"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The microtiter wells are coated with:",
+    "ar": "آبار المايكروتيتر مغلّفة بـ:",
+    "options": [
+     [
+      "A monoclonal [mouse] antibody",
+      "ضدّ وحيد النسيلة [فأري]"
+     ],
+     [
+      "A polyclonal goat antibody",
+      "ضدّ متعدّد النسائل من الماعز"
+     ],
+     [
+      "Prolactin itself",
+      "البرولاكتين نفسه"
+     ],
+     [
+      "Horseradish peroxidase",
+      "بيروكسيداز الفجل الحارّ"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The coating antibody is directed towards:",
+    "ar": "الضدّ المغلِّف موجَّه نحو:",
+    "options": [
+     [
+      "The substrate",
+      "الركيزة"
+     ],
+     [
+      "Any site on any pituitary hormone",
+      "أيّ موقع على أيّ هرمون نخامي"
+     ],
+     [
+      "The enzyme conjugate",
+      "المقترن الإنزيمي"
+     ],
+     [
+      "A unique antigenic site on a prolactin molecule",
+      "موقع مستضدّي فريد على جزيء البرولاكتين"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Reagents provided",
+    "topic_ar": "الكواشف المرفقة"
+   },
+   {
+    "en": "The microtiter wells supplied are:",
+    "ar": "آبار المايكروتيتر المرفقة هي:",
+    "options": [
+     [
+      "12 x 8 break apart strips, 96 wells",
+      "`12 × 8` شريطًا قابلة للفصل، 96 بئرًا"
+     ],
+     [
+      "8 x 8 strips, 64 wells",
+      "`8 × 8` شريطًا، 64 بئرًا"
+     ],
+     [
+      "12 x 12 strips, 144 wells",
+      "`12 × 12` شريطًا، 144 بئرًا"
+     ],
+     [
+      "6 x 8 strips, 48 wells",
+      "`6 × 8` شريطًا، 48 بئرًا"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The standards are supplied as:",
+    "ar": "تُقدَّم المحاليل القياسية على هيئة:",
+    "options": [
+     [
+      "5 vials (ready to use), 1 mL",
+      "5 قنانٍ (جاهزة للاستعمال)، `1 mL`"
+     ],
+     [
+      "6 vials (lyophilized), 1 mL",
+      "6 قنانٍ (مجفّفة بالتجميد)، `1 mL`"
+     ],
+     [
+      "6 vials (ready to use), 11 mL",
+      "6 قنانٍ (جاهزة للاستعمال)، `11 mL`"
+     ],
+     [
+      "1 vial (lyophilized), 14 mL",
+      "قنينة واحدة (مجفّفة بالتجميد)، `14 mL`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The concentrations of the standards are:",
+    "ar": "تراكيز المحاليل القياسية هي:",
+    "options": [
+     [
+      "0; 2; 18; 25; 100; 209 ng/mL",
+      "`0` و`2` و`18` و`25` و`100` و`209 ng/mL`"
+     ],
+     [
+      "0; 10; 20; 40; 80; 160 ng/mL",
+      "`0` و`10` و`20` و`40` و`80` و`160 ng/mL`"
+     ],
+     [
+      "5; 20; 50; 100; 200; 400 ng/mL",
+      "`5` و`20` و`50` و`100` و`200` و`400 ng/mL`"
+     ],
+     [
+      "0; 5; 20; 50; 100; 200 ng/mL",
+      "`0` و`5` و`20` و`50` و`100` و`200 ng/mL`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The conversion factor given for prolactin is:",
+    "ar": "معامل التحويل المذكور للبرولاكتين:",
+    "options": [
+     [
+      "1 ng/mL = 2.11 mIU/L",
+      "`1 ng/mL = 2.11 mIU/L`"
+     ],
+     [
+      "1 ng/mL = 1.21 mIU/L",
+      "`1 ng/mL = 1.21 mIU/L`"
+     ],
+     [
+      "1 ng/mL = 21.1 mIU/L",
+      "`1 ng/mL = 21.1 mIU/L`"
+     ],
+     [
+      "1 ng/mL = 211 mIU/L",
+      "`1 ng/mL = 211 mIU/L`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The standards are calibrated against:",
+    "ar": "المحاليل القياسية معايَرة مقابل:",
+    "options": [
+     [
+      "A local laboratory pool",
+      "مجمّع مختبري محلّي"
+     ],
+     [
+      "WHO 1st International Standard for Prolactin",
+      "المعيار الدولي الأوّل لمنظّمة الصحّة العالمية للبرولاكتين"
+     ],
+     [
+      "WHO 3rd International Standard for Prolactin IRP (84/500.)",
+      "المعيار الدولي الثالث لمنظّمة الصحّة العالمية للبرولاكتين `IRP (84/500)`"
+     ],
+     [
+      "The kit's own control serum",
+      "مصل الشاهد الخاصّ بالعدّة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The Enzyme Conjugate is supplied as:",
+    "ar": "يُقدَّم المقترن الإنزيمي على هيئة:",
+    "options": [
+     [
+      "1 vial, 11 mL, ready to use",
+      "قنينة واحدة، `11 mL`، جاهز للاستعمال"
+     ],
+     [
+      "1 vial, 14 mL, ready to use",
+      "قنينة واحدة، `14 mL`، جاهز للاستعمال"
+     ],
+     [
+      "6 vials, 1 mL, lyophilized",
+      "6 قنانٍ، `1 mL`، مجفّف بالتجميد"
+     ],
+     [
+      "1 vial, 11 mL, lyophilized",
+      "قنينة واحدة، `11 mL`، مجفّف بالتجميد"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In the Enzyme Conjugate, the anti-Prolactin antibody is conjugated to:",
+    "ar": "في المقترن الإنزيمي، يكون ضدّ البرولاكتين مقترنًا بـ:",
+    "options": [
+     [
+      "Alkaline phosphatase",
+      "الفوسفاتيز القلوي"
+     ],
+     [
+      "Horseradish peroxidase",
+      "بيروكسيداز الفجل الحارّ"
+     ],
+     [
+      "Glucose oxidase",
+      "أوكسيديز الغلوكوز"
+     ],
+     [
+      "Beta-galactosidase",
+      "بيتا غالاكتوزيداز"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The Substrate Solution contains:",
+    "ar": "يحوي محلول الركيزة:",
+    "options": [
+     [
+      "Distilled water",
+      "الماء المقطّر"
+     ],
+     [
+      "0.5M H2SO4",
+      "`0.5M H2SO4`"
+     ],
+     [
+      "Horseradish peroxidase",
+      "بيروكسيداز الفجل الحارّ"
+     ],
+     [
+      "Tetramethylbenzidine (TMB)",
+      "رباعي مثيل البنزيدين (`TMB`)"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The Stop Solution contains:",
+    "ar": "يحوي محلول الإيقاف:",
+    "options": [
+     [
+      "0.5M H2SO4",
+      "`0.5M H2SO4`"
+     ],
+     [
+      "Tetramethylbenzidine",
+      "رباعي مثيل البنزيدين"
+     ],
+     [
+      "0.5M HCl",
+      "`0.5M HCl`"
+     ],
+     [
+      "A non-mercury preservative only",
+      "مادّة حافظة خالية من الزئبق فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Which reagents are stated to contain a non-mercury preservative?",
+    "ar": "أيّ الكواشف ذُكر أنّها تحوي مادّة حافظة خالية من الزئبق؟",
+    "options": [
+     [
+      "The Substrate and Stop Solutions",
+      "محلول الركيزة ومحلول الإيقاف"
+     ],
+     [
+      "The standards and the Enzyme Conjugate",
+      "المحاليل القياسية والمقترن الإنزيمي"
+     ],
+     [
+      "The microtiter wells",
+      "آبار المايكروتيتر"
+     ],
+     [
+      "All five reagents",
+      "الكواشف الخمسة جميعًا"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Storage, specimen and procedure",
+    "topic_ar": "الخزن والعيّنة والإجراء"
+   },
+   {
+    "en": "Unopened reagents retain reactivity until the expiration date when stored at:",
+    "ar": "تحتفظ الكواشف غير المفتوحة بفعّاليتها حتّى تاريخ انتهاء الصلاحية عند خزنها في:",
+    "options": [
+     [
+      "Room temperature",
+      "درجة حرارة الغرفة"
+     ],
+     [
+      "-20 °C",
+      "`-20 °C`"
+     ],
+     [
+      "2 °C - 8 °C",
+      "`2 °C - 8 °C`"
+     ],
+     [
+      "37 °C",
+      "`37 °C`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The only specimen that should be used in this assay is:",
+    "ar": "العيّنة الوحيدة التي يجب استعمالها في هذه المقايسة:",
+    "options": [
+     [
+      "Citrate plasma",
+      "بلازما السترات"
+     ],
+     [
+      "EDTA plasma",
+      "بلازما `EDTA`"
+     ],
+     [
+      "Heparin plasma",
+      "بلازما الهيبارين"
+     ],
+     [
+      "Serum",
+      "المصل"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The use of EDTA or heparin samples may lead to:",
+    "ar": "استعمال عيّنات `EDTA` أو الهيبارين قد يؤدّي إلى:",
+    "options": [
+     [
+      "Complete loss of signal",
+      "فقدان الإشارة كلّيًّا"
+     ],
+     [
+      "Decreased values",
+      "قيم منخفضة"
+     ],
+     [
+      "No change at all",
+      "عدم تغيّر إطلاقًا"
+     ],
+     [
+      "Increased values",
+      "قيم مرتفعة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The use of citrate plasma may lead to:",
+    "ar": "استعمال بلازما السترات قد يؤدّي إلى:",
+    "options": [
+     [
+      "Values identical to serum",
+      "قيم مطابقة للمصل"
+     ],
+     [
+      "Increased values",
+      "قيم مرتفعة"
+     ],
+     [
+      "Decreased values",
+      "قيم منخفضة"
+     ],
+     [
+      "A false standard curve",
+      "منحنىً قياسي كاذب"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which specimens must not be used?",
+    "ar": "أيّ العيّنات يجب ألّا تُستعمل؟",
+    "options": [
+     [
+      "Fasting specimens",
+      "عيّنات الصائم"
+     ],
+     [
+      "Haemolytic, icteric or lipaemic specimens",
+      "العيّنات المنحلّة الدم أو اليرقانية أو الدهنية"
+     ],
+     [
+      "Morning specimens",
+      "العيّنات الصباحية"
+     ],
+     [
+      "Serum specimens",
+      "عيّنات المصل"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Each run of the test must include:",
+    "ar": "يجب أن يتضمّن كلّ تشغيل للفحص:",
+    "options": [
+     [
+      "A standard curve",
+      "منحنىً قياسيًّا"
+     ],
+     [
+      "A blank well only",
+      "بئر فراغ فقط"
+     ],
+     [
+      "Two stop solutions",
+      "محلولَي إيقاف"
+     ],
+     [
+      "A diastase control",
+      "شاهد دياستاز"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The volume of each Standard, Control and sample dispensed into the wells is:",
+    "ar": "حجم كلّ قياسي وشاهد وعيّنة يُوزَّع في الآبار:",
+    "options": [
+     [
+      "50 µL",
+      "`50 µL`"
+     ],
+     [
+      "25 µL",
+      "`25 µL`"
+     ],
+     [
+      "100 µL",
+      "`100 µL`"
+     ],
+     [
+      "300 µL",
+      "`300 µL`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The volume of Enzyme Conjugate dispensed into each well is:",
+    "ar": "حجم المقترن الإنزيمي الذي يُوزَّع في كلّ بئر:",
+    "options": [
+     [
+      "100 µL",
+      "`100 µL`"
+     ],
+     [
+      "25 µL",
+      "`25 µL`"
+     ],
+     [
+      "50 µL",
+      "`50 µL`"
+     ],
+     [
+      "14 mL",
+      "`14 mL`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "After adding the Enzyme Conjugate, the plate is mixed thoroughly for:",
+    "ar": "بعد إضافة المقترن الإنزيمي، تُمزج الصفيحة جيّدًا لمدّة:",
+    "options": [
+     [
+      "30 seconds",
+      "30 ثانية"
+     ],
+     [
+      "10 minutes",
+      "10 دقائق"
+     ],
+     [
+      "10 seconds",
+      "10 ثوانٍ"
+     ],
+     [
+      "30 minutes",
+      "30 دقيقة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The first incubation lasts:",
+    "ar": "تستغرق الحضانة الأولى:",
+    "options": [
+     [
+      "60 minutes at room temperature",
+      "60 دقيقة في درجة حرارة الغرفة"
+     ],
+     [
+      "10 minutes at room temperature",
+      "10 دقائق في درجة حرارة الغرفة"
+     ],
+     [
+      "30 minutes at 37 °C",
+      "30 دقيقة في `37 °C`"
+     ],
+     [
+      "30 minutes at room temperature",
+      "30 دقيقة في درجة حرارة الغرفة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "After the first incubation the wells are rinsed:",
+    "ar": "بعد الحضانة الأولى تُغسل الآبار:",
+    "options": [
+     [
+      "Once with the Substrate Solution",
+      "مرّة واحدة بمحلول الركيزة"
+     ],
+     [
+      "3 times with distilled water, 100 µL per well",
+      "3 مرّات بالماء المقطّر، `100 µL` لكلّ بئر"
+     ],
+     [
+      "5 times with the Stop Solution",
+      "5 مرّات بمحلول الإيقاف"
+     ],
+     [
+      "5 times with distilled water, 300 µL per well",
+      "5 مرّات بالماء المقطّر، `300 µL` لكلّ بئر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "After rinsing, the wells are struck sharply on absorbent paper in order to:",
+    "ar": "بعد الغسل تُضرب الآبار بقوّة على ورق ماصّ من أجل:",
+    "options": [
+     [
+      "Mix the conjugate",
+      "مزج المقترن"
+     ],
+     [
+      "Warm the wells",
+      "تدفئة الآبار"
+     ],
+     [
+      "Remove residual droplets",
+      "إزالة القطرات المتبقّية"
+     ],
+     [
+      "Break apart the strips",
+      "فصل الشرائط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The volume of Substrate Solution added to each well is:",
+    "ar": "حجم محلول الركيزة المضاف إلى كلّ بئر:",
+    "options": [
+     [
+      "25 µL",
+      "`25 µL`"
+     ],
+     [
+      "100 µL",
+      "`100 µL`"
+     ],
+     [
+      "50 µL",
+      "`50 µL`"
+     ],
+     [
+      "300 µL",
+      "`300 µL`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The second incubation, after the substrate, lasts:",
+    "ar": "تستغرق الحضانة الثانية، بعد الركيزة:",
+    "options": [
+     [
+      "10 minutes at room temperature",
+      "10 دقائق في درجة حرارة الغرفة"
+     ],
+     [
+      "30 minutes at room temperature",
+      "30 دقيقة في درجة حرارة الغرفة"
+     ],
+     [
+      "10 seconds",
+      "10 ثوانٍ"
+     ],
+     [
+      "60 minutes at 37 °C",
+      "60 دقيقة في `37 °C`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The enzymatic reaction is stopped by adding:",
+    "ar": "يُوقَف التفاعل الإنزيمي بإضافة:",
+    "options": [
+     [
+      "50 µL of Stop Solution to each well",
+      "`50 µL` من محلول الإيقاف إلى كلّ بئر"
+     ],
+     [
+      "100 µL of Stop Solution to each well",
+      "`100 µL` من محلول الإيقاف إلى كلّ بئر"
+     ],
+     [
+      "25 µL of Stop Solution to each well",
+      "`25 µL` من محلول الإيقاف إلى كلّ بئر"
+     ],
+     [
+      "300 µL of distilled water to each well",
+      "`300 µL` من الماء المقطّر إلى كلّ بئر"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The absorbance of each well is read at:",
+    "ar": "تُقرأ امتصاصية كلّ بئر عند:",
+    "options": [
+     [
+      "405 ± 10 nm",
+      "`405 ± 10 nm`"
+     ],
+     [
+      "450 ± 10 nm",
+      "`450 ± 10 nm`"
+     ],
+     [
+      "540 ± 10 nm",
+      "`540 ± 10 nm`"
+     ],
+     [
+      "620 ± 10 nm",
+      "`620 ± 10 nm`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The wells should be read within:",
+    "ar": "يجب أن تُقرأ الآبار خلال:",
+    "options": [
+     [
+      "1 hour after adding the Stop Solution",
+      "ساعة من إضافة محلول الإيقاف"
+     ],
+     [
+      "30 minutes after adding the Stop Solution",
+      "30 دقيقة من إضافة محلول الإيقاف"
+     ],
+     [
+      "10 seconds after adding the Stop Solution",
+      "10 ثوانٍ من إضافة محلول الإيقاف"
+     ],
+     [
+      "10 minutes after adding the Stop Solution",
+      "10 دقائق من إضافة محلول الإيقاف"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The instrument used to read the plate is:",
+    "ar": "الجهاز المستعمل لقراءة الصفيحة:",
+    "options": [
+     [
+      "A gamma counter",
+      "عدّاد أشعّة غاما"
+     ],
+     [
+      "A flame photometer",
+      "مقياس الطيف اللهبي"
+     ],
+     [
+      "A microtiter plate reader",
+      "قارئ صفيحة المايكروتيتر"
+     ],
+     [
+      "A refractometer",
+      "مقياس الانكسار"
+     ]
+    ],
+    "answer": "c"
+   }
+  ],
+  "tf": [
+   {
+    "en": "Prolactin is secreted by lactotroph cells in the anterior pituitary.",
+    "ar": "يُفرز البرولاكتين من الخلايا اللاكتوتروفية في الفصّ الأمامي للغدّة النخامية.",
+    "answer": "T"
+   },
+   {
+    "en": "Prolactin is a 199-amino acid polypeptide hormone.",
+    "ar": "البرولاكتين هرمون عديد الببتيد مكوَّن من 199 حمضًا أمينيًّا.",
+    "answer": "T"
+   },
+   {
+    "en": "Dopamine stimulates prolactin secretion.",
+    "ar": "الدوبامين يحفّز إفراز البرولاكتين.",
+    "answer": "F"
+   },
+   {
+    "en": "TRH, stress, pregnancy and nipple stimulation all stimulate prolactin.",
+    "ar": "`TRH` والشدّة النفسية والحمل وتنبيه الحلمة كلّها تحفّز البرولاكتين.",
+    "answer": "T"
+   },
+   {
+    "en": "Prolactin regulates immune responses.",
+    "ar": "ينظّم البرولاكتين الاستجابات المناعية.",
+    "answer": "T"
+   },
+   {
+    "en": "Hypothyroidism is a common cause of hyperprolactinemia.",
+    "ar": "قصور الدرقية سبب شائع لفرط برولاكتين الدم.",
+    "answer": "T"
+   },
+   {
+    "en": "Gynecomastia is listed among the symptoms of hyperprolactinemia in women.",
+    "ar": "التثدّي مذكور ضمن أعراض فرط برولاكتين الدم في النساء.",
+    "answer": "F"
+   },
+   {
+    "en": "Hypoprolactinemia may occur in Sheehan syndrome.",
+    "ar": "قد يحدث نقص برولاكتين الدم في متلازمة شيهان.",
+    "answer": "T"
+   },
+   {
+    "en": "The normal prolactin range in pregnancy is 10-209 ng/mL.",
+    "ar": "المدى الطبيعي للبرولاكتين في الحمل هو `10-209 ng/mL`.",
+    "answer": "T"
+   },
+   {
+    "en": "The Prolactin ELISA Kit is based on the competitive principle.",
+    "ar": "عدّة البرولاكتين `ELISA` قائمة على المبدأ التنافسي.",
+    "answer": "F"
+   },
+   {
+    "en": "The microtiter wells are coated with a monoclonal mouse antibody.",
+    "ar": "آبار المايكروتيتر مغلّفة بضدّ وحيد النسيلة فأري.",
+    "answer": "T"
+   },
+   {
+    "en": "The conversion factor is 1 ng/mL = 21.1 mIU/L.",
+    "ar": "معامل التحويل هو `1 ng/mL = 21.1 mIU/L`.",
+    "answer": "T"
+   },
+   {
+    "en": "Plasma collected on EDTA is an acceptable specimen for this assay.",
+    "ar": "البلازما المجموعة على `EDTA` عيّنة مقبولة لهذه المقايسة.",
+    "answer": "F"
+   },
+   {
+    "en": "The absorbance is read at 450 ± 10 nm.",
+    "ar": "تُقرأ الامتصاصية عند `450 ± 10 nm`.",
+    "answer": "T"
+   }
+  ],
+  "traps": [
+   {
+    "en": "Prolactin is secreted by the anterior pituitary — so is it released by the hypothalamus?",
+    "ar": "البرولاكتين يُفرز من الفصّ الأمامي للنخامية — فهل يُطلقه الوطاء؟",
+    "answer_en": "No. The lecture states that prolactin is secreted by lactotroph cells in the anterior pituitary. TRH, which stimulates it, is a releasing hormone, but prolactin itself comes from the pituitary.",
+    "answer_ar": "لا. تنصّ المحاضرة على أنّ البرولاكتين تفرزه **الخلايا اللاكتوتروفية في الفصّ الأمامي للنخامية**. و`TRH` المحفِّز له هرمون مطلِق، أمّا البرولاكتين نفسه فمن النخامية."
+   },
+   {
+    "en": "Dopamine is a neurotransmitter — does that make it a prolactin stimulator?",
+    "ar": "الدوبامين ناقل عصبي — فهل هذا يجعله محفِّزًا للبرولاكتين؟",
+    "answer_en": "No. Dopamine is the primary inhibitor of prolactin, acting via the D2 receptors on lactotroph cells.",
+    "answer_ar": "لا. الدوبامين هو **المثبِّط الأوّلي** للبرولاكتين، ويعمل عبر **مستقبلات `D2`** على الخلايا اللاكتوتروفية."
+   },
+   {
+    "en": "Hypothyroidism raises prolactin — does hyperthyroidism raise it too?",
+    "ar": "قصور الدرقية يرفع البرولاكتين — فهل يرفعه فرط الدرقية أيضًا؟",
+    "answer_en": "The lecture lists hypothyroidism (not hyperthyroidism) with chronic kidney disease among the common causes of hyperprolactinemia.",
+    "answer_ar": "تذكر المحاضرة **قصور الدرقية** (لا فرطها) مع **مرض الكلية المزمن** ضمن الأسباب الشائعة لفرط برولاكتين الدم."
+   },
+   {
+    "en": "A prolactin of 100 ng/mL in a pregnant woman — is that a prolactinoma?",
+    "ar": "برولاكتين `100 ng/mL` عند امرأة حامل — هل هو ورم برولاكتيني؟",
+    "answer_en": "No. The lecture gives 10-209 ng/mL as the normal range in pregnancy, so 100 ng/mL falls inside it.",
+    "answer_ar": "لا. تعطي المحاضرة `10-209 ng/mL` مدًى طبيعيًّا في الحمل، فالقيمة `100 ng/mL` داخله."
+   },
+   {
+    "en": "The assay is called an immunosorbent assay — is the antibody free in solution?",
+    "ar": "تُسمّى المقايسة «ممتزّة مناعية» — فهل الضدّ حرّ في المحلول؟",
+    "answer_en": "No. It is a solid phase assay: the monoclonal antibody is coated onto the microtiter wells.",
+    "answer_ar": "لا. هي مقايسة **طور صلب**: الضدّ وحيد النسيلة **مغلَّف على آبار المايكروتيتر**."
+   },
+   {
+    "en": "Both the Substrate Solution and the Stop Solution are 14 mL and ready to use — are they interchangeable?",
+    "ar": "محلول الركيزة ومحلول الإيقاف كلاهما `14 mL` وجاهز للاستعمال — فهل يحلّ أحدهما محلّ الآخر؟",
+    "answer_en": "No. The Substrate Solution is tetramethylbenzidine (TMB), added in step 6; the Stop Solution is 0.5M H₂SO₄, and it is what stops the enzymatic reaction in step 8.",
+    "answer_ar": "لا. محلول الركيزة هو **رباعي مثيل البنزيدين (`TMB`)** ويُضاف في الخطوة 6، ومحلول الإيقاف هو **`H₂SO₄` بتركيز `0.5M`** وهو الذي يُوقف التفاعل الإنزيمي في الخطوة 8."
+   }
+  ],
+  "important": [
+   {
+    "en": "Define prolactin and list its functions.",
+    "ar": "عرّف البرولاكتين واذكر وظائفه.",
+    "answer_en": "Prolactin is a 199-amino acid polypeptide hormone secreted by lactotroph cells in the anterior pituitary. Functions: stimulates milk production (lactogenesis); regulates immune responses; influences reproductive and metabolic processes.",
+    "answer_ar": "البرولاكتين هرمون عديد الببتيد مكوَّن من 199 حمضًا أمينيًّا تفرزه الخلايا اللاكتوتروفية في الفصّ الأمامي للغدّة النخامية. ووظائفه: تحفيز إنتاج الحليب (إدرار اللبن)، وتنظيم الاستجابات المناعية، والتأثير في العمليات التناسلية والأيضية."
+   },
+   {
+    "en": "How is prolactin regulated?",
+    "ar": "كيف يُنظَّم البرولاكتين؟",
+    "answer_en": "Inhibitors: dopamine acts as a primary inhibitor via the D2 receptors on lactotroph cells. Stimulators: TRH (thyrotropin-releasing hormone), stress, pregnancy, and nipple stimulation.",
+    "answer_ar": "المثبِّطات: الدوبامين مثبِّط أوّلي يعمل عبر مستقبلات `D2` على الخلايا اللاكتوتروفية. والمحفِّزات: `TRH` (الهرمون المطلِق للثيروتروبين)، والشدّة النفسية، والحمل، وتنبيه الحلمة."
+   },
+   {
+    "en": "Write about hyperprolactinemia: common causes and symptoms.",
+    "ar": "اكتب عن فرط برولاكتين الدم: أسبابه الشائعة وأعراضه.",
+    "answer_en": "Common causes: prolactin-secreting pituitary adenomas (prolactinomas); medications (e.g., antipsychotics, SSRIs); hypothyroidism and chronic kidney disease. Symptoms — Women: amenorrhea, galactorrhea, infertility. Men: hypogonadism, erectile dysfunction, gynecomastia.",
+    "answer_ar": "الأسباب الشائعة: أورام غدّية نخامية مفرِزة للبرولاكتين (الأورام البرولاكتينية)، والأدوية (مثل مضادّات الذهان ومثبّطات استرداد السيروتونين الانتقائية)، وقصور الدرقية ومرض الكلية المزمن. والأعراض — النساء: انقطاع الطمث وثرّ اللبن والعقم؛ الرجال: قصور الغدد التناسلية وضعف الانتصاب والتثدّي."
+   },
+   {
+    "en": "What are the normal prolactin results, and what do high levels mean?",
+    "ar": "ما النتائج الطبيعية للبرولاكتين، وماذا تعني المستويات المرتفعة؟",
+    "answer_en": "Men: 2-18 ng/mL (varies by lab). Women — non-pregnant: 2-25 ng/mL; pregnant: 10-209 ng/mL. Postmenopausal: 1-15 ng/mL. High levels: 100 ng/mL is suggestive of prolactinoma; a mild to moderate elevation may indicate medication effects, stress, or other conditions.",
+    "answer_ar": "الرجال: `2-18 ng/mL` (يختلف باختلاف المختبر). النساء — غير الحوامل: `2-25 ng/mL`؛ والحوامل: `10-209 ng/mL`. وبعد سنّ اليأس: `1-15 ng/mL`. والمستويات المرتفعة: `100 ng/mL` (أي أكثر من `100`) يرجّح الورم البرولاكتيني، والارتفاع الخفيف إلى المتوسّط قد يدلّ على تأثير الأدوية أو الشدّة النفسية أو حالات أخرى."
+   },
+   {
+    "en": "Explain the principle of the Prolactin ELISA test.",
+    "ar": "اشرح مبدأ فحص البرولاكتين بـ`ELISA`.",
+    "answer_en": "The Prolactin ELISA Kit is a solid phase enzyme-linked immunosorbent assay (ELISA) based on the sandwich principle. The microtiter wells are coated with a monoclonal [mouse] antibody directed towards a unique antigenic site on a prolactin molecule.",
+    "answer_ar": "عدّة البرولاكتين `ELISA` مقايسة ممتزّة مناعية مرتبطة بإنزيم على طور صلب، قائمة على مبدأ الشطيرة. وآبار المايكروتيتر مغلّفة بضدّ وحيد النسيلة [فأري] موجَّه نحو موقع مستضدّي فريد على جزيء البرولاكتين."
+   },
+   {
+    "en": "List the reagents provided with the kit.",
+    "ar": "اذكر الكواشف المرفقة مع العدّة.",
+    "answer_en": "1. Microtiterwells, 12 x 8 (break apart) strips, 96 wells, coated with anti-Prolactin antibody (monoclonal). 2. Standard (Standard 0-5), 6 vials (lyophilized), 1 mL; concentrations 0; 5; 20; 50; 100; 200 ng/mL; conversion 1 ng/mL = 21.1 mIU/L. 3. Enzyme Conjugate, 1 vial, 11 mL, ready to use, anti-Prolactin antibody conjugated to horseradish peroxidase. 4. Substrate Solution, 1 vial, 14 mL, ready to use, tetramethylbenzidine (TMB). 5. Stop Solution, 1 vial, 14 mL, ready to use, contains 0.5M H2SO4.",
+    "answer_ar": "1) آبار المايكروتيتر: `12 × 8` شريطًا (قابلة للفصل)، 96 بئرًا، مغلّفة بضدّ البرولاكتين (وحيد النسيلة). 2) القياسي (`0-5`): 6 قنانٍ مجفّفة بالتجميد، `1 mL`، بتراكيز `0` و`5` و`20` و`50` و`100` و`200 ng/mL`، ومعامل تحويل `1 ng/mL = 21.1 mIU/L`. 3) المقترن الإنزيمي: قنينة، `11 mL`، جاهز، ضدّ البرولاكتين مقترن ببيروكسيداز الفجل الحارّ. 4) محلول الركيزة: قنينة، `14 mL`، جاهز، رباعي مثيل البنزيدين (`TMB`). 5) محلول الإيقاف: قنينة، `14 mL`، جاهز، يحوي `H₂SO₄` بتركيز `0.5M`."
+   },
+   {
+    "en": "Write the test procedure of the Prolactin ELISA.",
+    "ar": "اكتب إجراء فحص البرولاكتين بـ`ELISA`.",
+    "answer_en": "Each run must include a standard curve. 1. Secure the desired number of microtiter wells in the holder. 2. Dispense 25 µL of each standard, control and sample with new disposable tips into appropriate wells. 3. Dispense 100 µL enzyme conjugate into each well and mix thoroughly for 10 seconds. 4. Incubate for 30 minutes at room temperature. 5. Briskly shake out the contents; rinse the wells 5 times with distilled water (300 µL per well) and strike them sharply on absorbent paper. 6. Add 100 µL of substrate solution to each well. 7. Incubate for 10 minutes at room temperature. 8. Stop the reaction by adding 50 µL of stop solution to each well. 9. Determine the absorbance (OD) of each well at 450 ± 10 nm with a microtiter plate reader, within 10 minutes of adding the stop solution.",
+    "answer_ar": "يجب أن يتضمّن كلّ تشغيل منحنىً قياسيًّا. 1) ثبّت العدد المطلوب من آبار المايكروتيتر في الحامل. 2) وزّع `25 µL` من كلّ قياسي وشاهد وعيّنة بأطراف جديدة في الآبار المناسبة. 3) وزّع `100 µL` من المقترن الإنزيمي في كلّ بئر وامزج جيّدًا 10 ثوانٍ. 4) احضن 30 دقيقة في درجة حرارة الغرفة. 5) انفض المحتويات بسرعة، واغسل الآبار 5 مرّات بالماء المقطّر (`300 µL` لكلّ بئر)، واضربها بقوّة على ورق ماصّ. 6) أضف `100 µL` من محلول الركيزة إلى كلّ بئر. 7) احضن 10 دقائق في درجة حرارة الغرفة. 8) أوقف التفاعل بإضافة `50 µL` من محلول الإيقاف إلى كلّ بئر. 9) اقرأ الامتصاصية (`OD`) عند `450 ± 10 nm` بقارئ صفيحة المايكروتيتر خلال 10 دقائق من إضافة محلول الإيقاف."
+   },
+   {
+    "en": "What are the specimen requirements and storage conditions?",
+    "ar": "ما متطلّبات العيّنة وشروط الخزن؟",
+    "answer_en": "Only serum should be used in this assay. The use of EDTA- or heparin samples may lead to increased values, while the use of citrate plasma may lead to decreased values. Do not use haemolytic, icteric or lipaemic specimens. When stored at 2 °C - 8 °C unopened reagents will retain reactivity until the expiration date; do not use reagents beyond this date.",
+    "answer_ar": "المصل فقط هو ما يُستعمل في هذه المقايسة. واستعمال عيّنات `EDTA` أو الهيبارين قد يؤدّي إلى قيم مرتفعة، بينما بلازما السترات قد تؤدّي إلى قيم منخفضة. ولا تُستعمل العيّنات المنحلّة الدم أو اليرقانية أو الدهنية. وعند الخزن في `2 °C - 8 °C` تحتفظ الكواشف غير المفتوحة بفعّاليتها حتّى تاريخ انتهاء الصلاحية، ولا تُستعمل بعده."
+   }
+  ]
+ }
+}
