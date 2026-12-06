@@ -54,8 +54,10 @@ blocks = [
    "**صبغة تفريقية** سريعة وفعّالة تعطي تباينًا زاهيًا."),
  C("**Purpose**: Similar to Masson's Trichrome, it differentiates collagen from muscle and other tissues.",
    "**الغرض**: شبيهة بملوّن ماسون الثلاثي، تفرّق الكولاجين عن العضلة وبقيّة الأنسجة."),
- L(["**Collagen**: Red", "**Muscle & Cytoplasm**: Yellow", "**Nuclei**: Black/Brown"],
-   ["**الكولاجين**: أحمر", "**العضلة والسايتوبلازم**: أصفر", "**الأنوية**: أسود/بنّي"]),
+ L(["**Collagen** Red", "**Muscle & Cytoplasm**: Yellow", "**Nuclei**: Black/Brown"],
+   ["**الكولاجين** أحمر", "**العضلة والسايتوبلازم**: أصفر", "**الأنوية**: أسود/بنّي"]),
+ N("On this slide the first item is written “Collagen Red” with no colon, unlike the other two, and “Nuclei: Black/Brown” is printed under the second bullet instead of having a bullet of its own. The three are separate items: collagen, muscle & cytoplasm, and nuclei.",
+   "في هذه الشريحة كُتب البند الأوّل «`Collagen Red`» بلا نقطتين خلافًا للبندين الآخرين، وطُبع «`Nuclei: Black/Brown`» تحت البند الثاني بدل أن تكون له نقطة مستقلّة. والبنود ثلاثة منفصلة: الكولاجين، والعضلة والسايتوبلازم، والأنوية."),
  F("vangieson-artery.jpg", "Van Gieson: Collagen (Red) · Smooth Muscle (Yellow)",
    "فان غيسون: الكولاجين (أحمر) · العضلة الملساء (أصفر)", "62mm"),
 
@@ -96,7 +98,7 @@ blocks = [
    "جملة «`The essential tool for identifying glycogen, neutral mucins, and basement membranes.`» **مكرّرة مرّتين** في الشريحة، و«`key Applications`» بدأت بحرف `k` صغير."),
  FF(("pas.jpg", "PAS", "`PAS`", "44mm"),
     ("pas-d.jpg", "PAS-D — Glycogen removed by diastase.", "`PAS-D` — أُزيل الغلايكوجين بالدياستاز.", "44mm")),
- C("Thank you.", "شكرًا."),
+ C("THANK YOU", "شكرًا."),
 ]
 
 mcq = [

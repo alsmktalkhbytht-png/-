@@ -116,14 +116,23 @@
    "en": "",
    "ar": "",
    "list_en": [
-    "**Collagen**: Red",
+    "**Collagen** Red",
     "**Muscle & Cytoplasm**: Yellow",
     "**Nuclei**: Black/Brown"
    ],
    "list_ar": [
-    "**الكولاجين**: أحمر",
+    "**الكولاجين** أحمر",
     "**العضلة والسايتوبلازم**: أصفر",
     "**الأنوية**: أسود/بنّي"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "On this slide the first item is written “Collagen Red” with no colon, unlike the other two, and “Nuclei: Black/Brown” is printed under the second bullet instead of having a bullet of its own. The three are separate items: collagen, muscle & cytoplasm, and nuclei.",
+   "ar": "في هذه الشريحة كُتب البند الأوّل «`Collagen Red`» بلا نقطتين خلافًا للبندين الآخرين، وطُبع «`Nuclei: Black/Brown`» تحت البند الثاني بدل أن تكون له نقطة مستقلّة. والبنود ثلاثة منفصلة: الكولاجين، والعضلة والسايتوبلازم، والأنوية.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
    ]
   },
   {
@@ -268,7 +277,7 @@
   },
   {
    "t": "card",
-   "en": "Thank you.",
+   "en": "THANK YOU",
    "ar": "شكرًا."
   }
  ],
