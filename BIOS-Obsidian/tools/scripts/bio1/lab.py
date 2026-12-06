@@ -1,7 +1,7 @@
 import json, os, sys
 # Biology — Lab One: The Microscope (Bilad Al-Rafidain University College, Dept. of Medical Lab technologies,
 # first stage). Source 2026-11-28: 5-page PDF with 4 figures (extracted with pdfimages, unchanged).
-# English verbatim — the source's slips are kept and flagged in BIOS notes. Stage = first → wineoat, separate questions.
+# English verbatim, nothing added or cut; source slips are reported to the user (no self-made BIOS notes). Stage = first → wineoat, separate questions.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from bidi import ltr_all
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bac"))
@@ -16,6 +16,7 @@ def T(head, rows, **k): return dict(t="table", head=head, rows=rows, **k)
 def FIG(src, en, ar, h): return dict(t="figure", src="assets/" + src, en=en, ar=ar, h=h)
 def Q(en, ar, opts, ans, **k): return dict(en=en, ar=ar, options=[list(o) for o in opts], answer=ans, **k)
 def TF(en, ar, a): return dict(en=en, ar=ar, answer=a)
+def TR(en, ar, ae, aa): return dict(en=en, ar=ar, answer_en=ae, answer_ar=aa)
 def IM(en, ar, ae, aa): return dict(en=en, ar=ar, answer_en=ae, answer_ar=aa)
 O = lambda *o: [(x, y) for x, y in o]
 
@@ -24,47 +25,23 @@ blocks = [
  L(["Bilad Al-Rafidain University College", "Dept. of Medical Lab technologies", "Biology Lab One", "The Microscope"],
    ["كلّية بلاد الرافدين الجامعة", "قسم تقنيات المختبرات الطبّية", "عملي الأحياء — المحاضرة الأولى", "المجهر"],
    en="**As written on the source:**", ar="**كما هو مكتوب في الأصل:**"),
- N("The source does not name the lecturer, so the cover carries the subject and the stage only.",
-   "الأصل لا يذكر اسم التدريسي، لذلك يحمل الغلاف اسم المادة والمرحلة فقط."),
 
  SEC("The Light Microscope", "المجهر الضوئي"),
  C("Is the microscope that use the visible light for illumination of the object. The light microscope works as transmission microscope where light penetrates the thin section of the object or delicate objects. The resulted image that is magnified by the objective lens then by eyepiece (ocular lens) will reflects shape and colors of the object details.",
-   "هو المجهر الذي يستعمل **الضوء المرئي** لإضاءة الجسم (العيّنة). ويعمل المجهر الضوئي مجهرًا **نافذًا** (`transmission`) إذ ينفذ الضوء خلال المقطع الرقيق من الجسم أو الأجسام الرهيفة. والصورة الناتجة التي تُكبَّر بالعدسة الشيئية ثمّ بالعدسة العينية (`ocular lens`) تعكس شكل تفاصيل الجسم وألوانه."),
+   "هو المجهر الذي يستعمل **الضوء المرئي** لإضاءة الجسم. ويعمل المجهر الضوئي مجهرًا **نافذًا** (`transmission`) إذ ينفذ الضوء خلال المقطع الرقيق من الجسم أو الأجسام الرهيفة. والصورة الناتجة التي تُكبَّر بالعدسة الشيئية ثمّ بالعدسة العينية (`ocular lens`) تعكس شكل تفاصيل الجسم وألوانه."),
 
  SEC("I. Binocular Light Microscope — Parts of the light microscope", "أولًا: المجهر الضوئي ثنائي العينية — أجزاء المجهر الضوئي"),
  FIG("fig1-compound-microscope.png", "Diagram of the compound microscope", "مخطّط المجهر المركّب", "76mm"),
  H2("A. Mechanical Parts", "أ. الأجزاء الميكانيكية"),
- L(["**Base:** is the bottom part of the microscope, usually made up of durable material as it supports the microscope to stand and provides stability.",
-    "**Arm:** is the part of microscope that connects to the base and helps carry the microscope easily.",
-    "**Coarse Adjustment:** is a knob present on the arm of a microscope. The main function of this knob is to move the specimen back or forth to adjust the slide containing specimen in order to bring it to focus and show the best image possible. The coarse adjustment should be carefully moved and adjusted to attain desired results.",
-    "**Fine Adjustment:** is a sub part of the Coarse adjustment knob. It is used to bring the specimen into sharp focus. It must be used carefully.",
-    "**Stage:** It is a flat surface where the slide with the specimen is placed. It can be moved to center the object or part of the object.",
-    "**Clips:** are used to hold the slides in place."],
-   ["**القاعدة:** الجزء السفلي من المجهر، ويُصنع عادةً من مادّة متينة لأنّه يسند المجهر ليقف ويمنحه الثبات.",
-    "**الذراع:** الجزء الذي يتّصل بالقاعدة ويساعد على حمل المجهر بسهولة.",
-    "**الضابط الخشن (الكبير):** قرص موجود على ذراع المجهر، ووظيفته الأساسية تحريك العيّنة إلى الأمام أو الخلف لضبط الشريحة الحاملة للعيّنة حتى تدخل في البؤرة وتظهر أفضل صورة ممكنة. ويجب تحريكه وضبطه بعناية للحصول على النتائج المطلوبة.",
-    "**الضابط الدقيق (الناعم):** جزء فرعي من قرص الضابط الخشن، ويُستعمل لجعل العيّنة في بؤرة حادّة، ويجب استعماله بحذر.",
-    "**المنصّة:** سطح مستوٍ تُوضع عليه الشريحة الحاملة للعيّنة، ويمكن تحريكها لتوسيط الجسم أو جزء منه.",
-    "**المشابك:** تُستعمل لتثبيت الشرائح في مكانها."]),
+ L(['**Base:** is the bottom part of the microscope, usually made up of durable material as it supports the microscope to stand and provides stability.', '**Arm:** is the part of microscope that connects to the base and helps carry the microscope easily.', '**Coarse Adjustment:** is a knob present on the arm of a microscope. The main function of this knob is to move the specimen back or forth to adjust the slide containing specimen in order to bring it to focus and show the best image possible. The coarse adjustment should be carefully moved and adjusted to attain desired results.'],
+   ['**القاعدة:** الجزء السفلي من المجهر، ويُصنع عادةً من مادّة متينة لأنّه يسند المجهر ليقف ويمنحه الثبات.', '**الذراع:** الجزء الذي يتّصل بالقاعدة ويساعد على حمل المجهر بسهولة.', '**الضابط الخشن:** قرص موجود على ذراع المجهر، ووظيفته الأساسية تحريك العيّنة إلى الأمام أو الخلف لضبط الشريحة الحاملة للعيّنة حتى تدخل في البؤرة وتظهر أفضل صورة ممكنة. ويجب تحريكه وضبطه بعناية للحصول على النتائج المطلوبة.']),
+ L(['**Fine Adjustment:** is a sub part of the Coarse adjustment knob. It is used to bring the specimen into sharp focus. It must be used carefully.', '**Stage:** It is a flat surface where the slide with the specimen is placed. It can be moved to center the object or part of the object.', '**Clips:** are used to hold the slides in place.'],
+   ['**الضابط الدقيق:** جزء فرعي من قرص الضابط الخشن، ويُستعمل لجعل العيّنة في بؤرة حادّة، ويجب استعماله بحذر.', '**المنصّة:** سطح مستوٍ تُوضع عليه الشريحة الحاملة للعيّنة، ويمكن تحريكها لتوسيط الجسم أو جزء منه.', '**المشابك:** تُستعمل لتثبيت الشرائح في مكانها.'], start=4),
  H2("B. Optical Parts", "ب. الأجزاء البصرية"),
- L(["**Light Source:** is a source of light usually situated at the base of the microscope. It is a low voltage halogen bulb of about 110 volts to provide steady light to the sample in order to facilitate the experiment/study.",
-    "**Condenser:** The function of the condenser lens is to collect the light from the illuminator and focus it on the specimen. A microscope with a condenser provides with a sharper and clearer image than a microscope without a condenser.",
-    "**Diaphragm:** is used to control the amount of light reaching the specimen. In a student scope it is a rotating disk under the stage and above the condenser. There are various holes in the diaphragm in order to facilitate the variants in the experiments carried on.",
-    "**Objective Lenses:** is the part of microscope responsible for magnifying the image of specimen. Usually there are three objective lenses in a standard microscope of 10X, 40X and 100X. Depending upon the aim of study and nature of the specimen, the most suitable objective lens can be brought to use.",
-    "**Nose Piece:** is the part of the microscope which holds two or more objectives simultaneously to provide various magnifications in order to view the same specimen in various dimensions.",
-    "**Tube:** an integral part of the microscope that holds the eye piece and connects it to the objective lens.",
-    "**Eyepiece Lenses:** An eyepiece (near eye) is a magnifying lens helps in a second magnification of the sample image produced by the objective lenses."],
-   ["**مصدر الضوء:** مصدر للضوء يقع عادةً في قاعدة المجهر، وهو مصباح هالوجين منخفض الفولتية بنحو `110` فولت ليمنح العيّنة ضوءًا ثابتًا يسهّل التجربة/الدراسة.",
-    "**المكثّف:** وظيفة عدسة المكثّف جمع الضوء من المُضيء وتركيزه على العيّنة. والمجهر المزوّد بمكثّف يعطي صورة أحدّ وأوضح من المجهر الخالي منه.",
-    "**الحجاب (الدايافرام):** يُستعمل للتحكّم في كمّية الضوء الواصلة إلى العيّنة. وفي مجهر الطالب هو قرص دوّار تحت المنصّة وفوق المكثّف، وفيه فتحات متعدّدة لتسهيل تنوّع التجارب المُجراة.",
-    "**العدسات الشيئية:** الجزء المسؤول عن تكبير صورة العيّنة، وعادةً توجد ثلاث عدسات شيئية في المجهر القياسي: `10X` و`40X` و`100X`. وبحسب هدف الدراسة وطبيعة العيّنة تُستعمل العدسة الشيئية الأنسب.",
-    "**القطعة الأنفية:** الجزء الذي يحمل عدستين شيئيّتين أو أكثر في آنٍ واحد ليوفّر تكبيرات مختلفة لرؤية العيّنة نفسها بأبعاد مختلفة.",
-    "**الأنبوب:** جزء أساسي من المجهر يحمل العدسة العينية ويصلها بالعدسة الشيئية.",
-    "**العدسات العينية:** العدسة العينية (القريبة من العين) عدسة مكبّرة تساعد على **تكبير ثانٍ** لصورة العيّنة التي أنتجتها العدسات الشيئية."]),
- N(["⁺ The source says the light source is “a low voltage halogen bulb of about 110 volts”. The two halves disagree: a microscope halogen lamp is itself low voltage (about **6 V**, 20 W) and is fed from the **110–220 V** mains through a transformer. Answer as the lecture writes it, and know why.",
-    "The three objectives 10X, 40X and 100X are the usual set; the 100X one is the oil-immersion lens."],
-   ["⁺ الأصل يقول إنّ مصدر الضوء «مصباح هالوجين منخفض الفولتية بنحو `110` فولت»، وشطرا العبارة متعارضان: مصباح الهالوجين في المجهر منخفض الفولتية فعلًا (نحو **`6` فولت** و`20` واط) ويُغذّى من شبكة **`110–220` فولت** عبر محوّلة. أجب كما كتبت المحاضرة، واعرف السبب.",
-    "العدسات الشيئية الثلاث `10X` و`40X` و`100X` هي الطقم المعتاد، وعدسة `100X` هي عدسة **الغمر الزيتي**."]),
+ L(['**Light Source:** is a source of light usually situated at the base of the microscope. It is a low voltage halogen bulb of about 110 volts to provide steady light to the sample in order to facilitate the experiment/study.', '**Condenser:** The function of the condenser lens is to collect the light from the illuminator and focus it on the specimen. A microscope with a condenser provides with a sharper and clearer image than a microscope without a condenser.', '**Diaphragm:** is used to control the amount of light reaching the specimen. In a student scope it is a rotating disk under the stage and above the condenser. There are various holes in the diaphragm in order to facilitate the variants in the experiments carried on.', '**Objective Lenses:** is the part of microscope responsible for magnifying the image of specimen. Usually there are three objective lenses in a standard microscope of 10X, 40X and 100X. Depending upon the aim of study and nature of the specimen, the most suitable objective lens can be brought to use.'],
+   ['**مصدر الضوء:** مصدر للضوء يقع عادةً في قاعدة المجهر، وهو مصباح هالوجين منخفض الفولتية بنحو `110` فولت ليمنح العيّنة ضوءًا ثابتًا يسهّل التجربة/الدراسة.', '**المكثّف:** وظيفة عدسة المكثّف جمع الضوء من المُضيء وتركيزه على العيّنة. والمجهر المزوّد بمكثّف يعطي صورة أحدّ وأوضح من المجهر الخالي منه.', '**الحجاب (الدايافرام):** يُستعمل للتحكّم في كمّية الضوء الواصلة إلى العيّنة. وفي مجهر الطالب هو قرص دوّار تحت المنصّة وفوق المكثّف، وفيه فتحات متعدّدة لتسهيل تنوّع التجارب المُجراة.', '**العدسات الشيئية:** الجزء المسؤول عن تكبير صورة العيّنة، وعادةً توجد ثلاث عدسات شيئية في المجهر القياسي: `10X` و`40X` و`100X`. وبحسب هدف الدراسة وطبيعة العيّنة تُستعمل العدسة الشيئية الأنسب.']),
+ L(['**Nose Piece:** is the part of the microscope which holds two or more objectives simultaneously to provide various magnifications in order to view the same specimen in various dimensions.', '**Tube:** an integral part of the microscope that holds the eye piece and connects it to the objective lens.', '**Eyepiece Lenses:** An eyepiece (near eye) is a magnifying lens helps in a second magnification of the sample image produced by the objective lenses.'],
+   ['**القطعة الأنفية:** الجزء الذي يحمل عدستين شيئيّتين أو أكثر في آنٍ واحد ليوفّر تكبيرات مختلفة لرؤية العيّنة نفسها بأبعاد مختلفة.', '**الأنبوب:** جزء أساسي من المجهر يحمل العدسة العينية ويصلها بالعدسة الشيئية.', '**العدسات العينية:** العدسة العينية (القريبة من العين) عدسة مكبّرة تساعد على **تكبير ثانٍ** لصورة العيّنة التي أنتجتها العدسات الشيئية.'], start=5),
 
  SEC("Work with the light microscope — A. Preparation of slides", "العمل بالمجهر الضوئي — أ. تحضير الشرائح"),
  L(["Use clean slide and add a drop of water or a stain in the center of the slide.",
@@ -83,7 +60,7 @@ blocks = [
     "ثمّ انتقل إلى العدسة الشيئية ذات القوّة العالية وارسم الجسم."]),
  FIG("fig2-slide-preparation.png", "Slide preparation", "تحضير الشريحة", "48mm"),
 
- SEC("Notes — magnification", "ملاحظات — التكبير"),
+ SEC("Notes", "ملاحظات"),
  C("**Total magnification of the light microscope = Objective X Eye piece**",
    "**التكبير الكلّي للمجهر الضوئي = `Objective × Eye piece`** أي: العدسة الشيئية × العدسة العينية."),
  L(["Example: if Objective = 40 x, and Eye piece = 15 x , then Total magnification = 40 X 15 = 600 x",
@@ -95,14 +72,12 @@ blocks = [
  C("Stereomicroscope is used to examine the external feature of biological materials like plant parts e.g. Flower, or insect parts or certain organs of the body (fig.3).",
    "يُستعمل المجهر التشريحي لفحص **المظهر الخارجي** للموادّ البيولوجية مثل أجزاء النبات (الزهرة مثلًا) أو أجزاء الحشرات أو بعض أعضاء الجسم (الشكل 3)."),
  C("The mechanism of work of this type of microscope depends on reflection of the object surface of incident light through the objective lens and then magnified further by eye piece lens. It is a scanning view and not transmission as it is the case in light microscope.",
-   "تعتمد آلية عمل هذا النوع على **انعكاس** الضوء الساقط عن سطح الجسم ومروره خلال العدسة الشيئية، ثمّ تكبيره أكثر بعدسة العينية. وهي رؤية **مسحية** (`scanning`) لا نافذة (`transmission`) كما هي الحال في المجهر الضوئي."),
+   "تعتمد آلية عمل هذا النوع من المجهر على **انعكاس** سطح الجسم للضوء الساقط خلال العدسة الشيئية، ثمّ يُكبَّر أكثر بعدسة العينية. وهي رؤية **مسحية** (`scanning`) لا نافذة (`transmission`) كما هي الحال في المجهر الضوئي."),
  FIG("fig3-stereomicroscope.png", "Stereomicroscope", "المجهر التشريحي", "72mm"),
- N("The source writes “reflection of the object surface of incident light”; the intended meaning is the reflection **of the incident light from the object surface**.",
-   "الأصل مكتوب فيه «reflection of the object surface of incident light»، والمقصود انعكاس **الضوء الساقط عن سطح الجسم**."),
 
  SEC("Electron microscope", "المجهر الإلكتروني"),
  C("As a role, the resolution power of the microscope is limited by the wave length of light used in vision. The object to be seen must be greater than the half of the wave length. The shorter the wave length the more the resolution power.",
-   "**كقاعدة**، تتحدّد قوّة تمييز المجهر بـ**طول موجة** الضوء المستعمل في الرؤية، ويجب أن يكون الجسم المراد رؤيته **أكبر من نصف طول الموجة**. وكلّما قصُر طول الموجة زادت قوّة التمييز."),
+   "`As a role`، تتحدّد قوّة تمييز المجهر بـ**طول موجة** الضوء المستعمل في الرؤية، ويجب أن يكون الجسم المراد رؤيته **أكبر من نصف طول الموجة**. وكلّما قصُر طول الموجة زادت قوّة التمييز."),
  C("An electron microscope is a microscope that uses a beam of accelerated electrons as a source of illumination. As the wavelength of an electron can be up to 100,000 times shorter than that of visible light photons, electron microscopes have a higher resolving power than light microscopes and can reveal the structure of smaller objects.",
    "المجهر الإلكتروني مجهر يستعمل **حزمة من الإلكترونات المعجَّلة** مصدرًا للإضاءة. ولأنّ طول موجة الإلكترون قد يكون أقصر بما يصل إلى `100,000` مرّة من طول موجة فوتونات الضوء المرئي، فإنّ المجاهر الإلكترونية تملك قوّة تمييز أعلى من المجاهر الضوئية وتستطيع كشف تركيب أجسام أصغر."),
  FIG("fig4-electron-microscope.png", "The electron microscope", "المجهر الإلكتروني", "52mm"),
@@ -111,23 +86,7 @@ blocks = [
     "Electron microscopes are: Transmission Electron Microscope which show details of the structure examined or Scanning Electron Microscope which show the surface details of the object."],
    ["حقّق المجهر الإلكتروني قوّة تمييز أفضل من `50 pm` وتكبيرات تصل إلى نحو `10,000,000×`، بينما تتحدّد معظم المجاهر الضوئية بالحيود عند قوّة تمييز نحو `200 nm` وتكبيرات مفيدة دون `2000×`.",
     "عدسة المجهر الإلكتروني **مجالات مغناطيسية مشكَّلة** تكوّن منظومات عدسات بصرية إلكترونية مناظرة للعدسات الزجاجية في المجهر الضوئي البصري.",
-    "والمجاهر الإلكترونية نوعان: **المجهر الإلكتروني النافذ** (`TEM`) الذي يُظهر تفاصيل تركيب المادّة المفحوصة، و**المجهر الإلكتروني الماسح** (`SEM`) الذي يُظهر تفاصيل سطح الجسم."]),
- N(["The source writes “As a role”; the intended phrase is **as a rule**.",
-    "Units: `pm` = picometre = `10⁻¹²` m, and `nm` = nanometre = `10⁻⁹` m — so `50 pm` is four thousand times finer than `200 nm`."],
-   ["الأصل مكتوب فيه «As a role»، والمقصود **as a rule** أي «كقاعدة».",
-    "الوحدات: `pm` بيكومتر `= 10⁻¹²` م، و`nm` نانومتر `= 10⁻⁹` م — أي إنّ `50 pm` أدقّ بأربعة آلاف مرّة من `200 nm`."]),
-
- SEC("Summary — the three microscopes", "الخلاصة — المجاهر الثلاثة"),
- T(["Item", "Light microscope", "Stereomicroscope", "Electron microscope"], [
-   [["Illumination", "الإضاءة"], ["Visible light", "ضوء مرئي"], ["Visible light (incident)", "ضوء مرئي ساقط"], ["Beam of accelerated electrons", "حزمة إلكترونات معجَّلة"]],
-   [["Mode of view", "نمط الرؤية"], ["Transmission", "نافذ"], ["Scanning (reflection)", "مسحي (انعكاس)"], ["TEM transmission / SEM surface", "`TEM` نافذ / `SEM` سطحي"]],
-   [["What it shows", "ما يُظهره"], ["Thin sections, shape and colours", "المقاطع الرقيقة والشكل والألوان"], ["External features", "المظاهر الخارجية"], ["Structure of much smaller objects", "تركيب أجسام أصغر بكثير"]],
-   [["Magnification", "التكبير"], ["Up to 2000 X", "حتى `2000 X`"], ["Low (external detail)", "واطئ (تفاصيل خارجية)"], ["Up to about 10,000,000×", "حتى نحو `10,000,000×`"]],
-   [["Resolution", "قوّة التمييز"], ["About 200 nm (diffraction)", "نحو `200 nm` (بالحيود)"], ["—", "—"], ["Better than 50 pm", "أفضل من `50 pm`"]]],
-   style="summary", key_cols=[0], widths=["28mm", "", "", ""],
-   label_en="Summary", label_ar="جدول خلاصة"),
- N("This summary table is built by BIOS from the lecture's own sentences to make revision easier; every figure in it is taken from the text above.",
-   "جدول الخلاصة هذا بنته بايوس من جُمل المحاضرة نفسها لتسهيل المراجعة، وكلّ رقم فيه مأخوذ من النصّ أعلاه."),
+    "والمجاهر الإلكترونية نوعان: **المجهر الإلكتروني النافذ** (`Transmission Electron Microscope`) الذي يُظهر تفاصيل تركيب المادّة المفحوصة، و**المجهر الإلكتروني الماسح** (`Scanning Electron Microscope`) الذي يُظهر تفاصيل سطح الجسم."]),
 ]
 
 mcq = [
@@ -182,7 +141,7 @@ mcq = [
  Q("While covering the section with a cover slip you must avoid:", "عند تغطية المقطع بغطاء الشريحة يجب تجنّب:",
    O(("Formation of air bubbles", "تكوّن الفقاعات الهوائية"), ("Adding any stain", "إضافة أيّ صبغة"), ("Using a clean slide", "استعمال شريحة نظيفة"), ("Using water", "استعمال الماء")), "a"),
  Q("When the slide is first placed on the stage, the objective put in work is:", "عند وضع الشريحة أوّل مرّة على المنصّة، تُشغَّل العدسة الشيئية:",
-   O(("The low power objective", "ذات القوّة الواطئة"), ("The 100X oil immersion objective", "`100X` الغمر الزيتي"), ("The high power objective", "ذات القوّة العالية"), ("No objective at all", "لا عدسة إطلاقًا")), "a"),
+   O(("The low power objective", "ذات القوّة الواطئة"), ("The 100X objective", "العدسة `100X`"), ("The high power objective", "ذات القوّة العالية"), ("No objective at all", "لا عدسة إطلاقًا")), "a"),
  Q("Using the coarse adjustment, the stage is moved to about:", "باستعمال الضابط الخشن تُحرَّك المنصّة إلى نحو:",
    O(("0.5 cm from the objective", "`0.5` سم من العدسة الشيئية"), ("5 cm from the objective", "`5` سم من العدسة الشيئية"), ("0.5 mm from the objective", "`0.5` ملم من العدسة الشيئية"), ("Touching the objective", "ملامسة العدسة الشيئية")), "a"),
  Q("While looking through the eye piece, the picture of the object is obtained by using:", "أثناء النظر عبر العدسة العينية، تُرى صورة الجسم باستعمال:",
@@ -198,12 +157,12 @@ mcq = [
  Q("The stereomicroscope is used to examine:", "يُستعمل المجهر التشريحي لفحص:",
    O(("The external feature of biological materials", "المظهر الخارجي للموادّ البيولوجية"), ("Thin sections of tissues", "المقاطع الرقيقة للأنسجة"), ("Viruses and macromolecules", "الفيروسات والجزيئات الكبيرة"), ("Blood films only", "أفلام الدم فقط")), "a"),
  Q("Examples of materials examined by the stereomicroscope are:", "من أمثلة الموادّ التي تُفحص بالمجهر التشريحي:",
-   O(("Plant parts such as a flower, insect parts or certain body organs", "أجزاء النبات كالزهرة، وأجزاء الحشرات، وبعض أعضاء الجسم"), ("Bacterial smears", "مسحات بكتيرية"), ("Ultrathin sections for TEM", "مقاطع فائقة الرقّة لـ`TEM`"), ("Stained blood cells", "خلايا دم مصبوغة")), "a"),
+   O(("Plant parts such as a flower, insect parts or certain body organs", "أجزاء النبات كالزهرة، وأجزاء الحشرات، وبعض أعضاء الجسم"), ("Bacterial smears", "مسحات بكتيرية"), ("A beam of electrons", "حزمة إلكترونات"), ("Stained blood cells", "خلايا دم مصبوغة")), "a"),
  Q("The mechanism of the stereomicroscope depends on:", "تعتمد آلية المجهر التشريحي على:",
    O(("Reflection of incident light from the object surface", "انعكاس الضوء الساقط عن سطح الجسم"), ("Penetration of light through a thin section", "نفاذ الضوء خلال مقطع رقيق"), ("A beam of electrons", "حزمة إلكترونات"), ("Magnetic lenses", "عدسات مغناطيسية")), "a"),
  Q("The view provided by the stereomicroscope is:", "الرؤية التي يوفّرها المجهر التشريحي:",
    O(("A scanning view, not transmission", "رؤية مسحية لا نافذة"), ("A transmission view like the light microscope", "رؤية نافذة مثل المجهر الضوئي"), ("An electron view", "رؤية إلكترونية"), ("A fluorescent view", "رؤية تألّقية")), "a"),
- Q("As a rule, the resolution power of a microscope is limited by:", "كقاعدة، تتحدّد قوّة تمييز المجهر بـ:",
+ Q("The resolution power of the microscope is limited by:", "تتحدّد قوّة تمييز المجهر بـ:",
    O(("The wave length of light used in vision", "طول موجة الضوء المستعمل في الرؤية"), ("The size of the stage", "حجم المنصّة"), ("The number of objectives", "عدد العدسات الشيئية"), ("The voltage of the bulb", "فولتية المصباح")), "a"),
  Q("The object to be seen must be:", "الجسم المراد رؤيته يجب أن يكون:",
    O(("Greater than half of the wave length", "أكبر من نصف طول الموجة"), ("Smaller than half of the wave length", "أصغر من نصف طول الموجة"), ("Equal to the wave length", "مساويًا لطول الموجة"), ("Independent of the wave length", "غير متعلّق بطول الموجة")), "a"),
@@ -222,11 +181,24 @@ mcq = [
  Q("The lens of the electron microscope is:", "عدسة المجهر الإلكتروني هي:",
    O(("Shaped magnetic fields forming electron optical lens systems", "مجالات مغناطيسية مشكَّلة تكوّن منظومات عدسات بصرية إلكترونية"), ("A thick glass lens", "عدسة زجاجية سميكة"), ("A quartz lens", "عدسة من الكوارتز"), ("A liquid lens", "عدسة سائلة")), "a"),
  Q("The electron microscope that shows details of the structure examined is:", "المجهر الإلكتروني الذي يُظهر تفاصيل تركيب المادّة المفحوصة هو:",
-   O(("Transmission Electron Microscope", "المجهر الإلكتروني النافذ (`TEM`)"), ("Scanning Electron Microscope", "المجهر الإلكتروني الماسح (`SEM`)"), ("Stereomicroscope", "المجهر التشريحي"), ("Binocular light microscope", "المجهر الضوئي ثنائي العينية")), "a"),
+   O(("Transmission Electron Microscope", "المجهر الإلكتروني النافذ"), ("Scanning Electron Microscope", "المجهر الإلكتروني الماسح"), ("Stereomicroscope", "المجهر التشريحي"), ("Binocular light microscope", "المجهر الضوئي ثنائي العينية")), "a"),
  Q("The electron microscope that shows the surface details of the object is:", "المجهر الإلكتروني الذي يُظهر تفاصيل سطح الجسم هو:",
-   O(("Scanning Electron Microscope", "المجهر الإلكتروني الماسح (`SEM`)"), ("Transmission Electron Microscope", "المجهر الإلكتروني النافذ (`TEM`)"), ("Light microscope", "المجهر الضوئي"), ("Stereomicroscope", "المجهر التشريحي")), "a"),
+   O(("Scanning Electron Microscope", "المجهر الإلكتروني الماسح"), ("Transmission Electron Microscope", "المجهر الإلكتروني النافذ"), ("Light microscope", "المجهر الضوئي"), ("Stereomicroscope", "المجهر التشريحي")), "a"),
  Q("Useful magnifications of most light microscopes are below:", "التكبيرات المفيدة لمعظم المجاهر الضوئية دون:",
    O(("×2000", "`×2000`"), ("×600", "`×600`"), ("×10,000", "`×10,000`"), ("×100", "`×100`")), "a"),
+ {"topic_en": "Picture questions", "topic_ar": "أسئلة الصور"},
+ Q("This diagram (Figure 1) is a diagram of:", "هذا المخطّط (الشكل 1) هو مخطّط:",
+   O(("The compound microscope", "المجهر المركّب"), ("The stereomicroscope", "المجهر التشريحي"), ("The electron microscope", "المجهر الإلكتروني"), ("The Scanning Electron Microscope", "المجهر الإلكتروني الماسح")), "a",
+   img="assets/fig1-compound-microscope.png", img_h="44mm"),
+ Q("In this figure of slide preparation, while covering the section you must avoid:", "في شكل تحضير الشريحة هذا، عند تغطية المقطع يجب تجنّب:",
+   O(("Formation of air bubbles", "تكوّن الفقاعات الهوائية"), ("Using a drop of water", "استعمال قطرة ماء"), ("Using a clean slide", "استعمال شريحة نظيفة"), ("Placing the section in the drop", "وضع المقطع في القطرة")), "a",
+   img="assets/fig2-slide-preparation.png", img_h="34mm"),
+ Q("The microscope in this picture is used to examine:", "المجهر في هذه الصورة يُستعمل لفحص:",
+   O(("The external feature of biological materials", "المظهر الخارجي للموادّ البيولوجية"), ("The structure of smaller objects by electrons", "تركيب الأجسام الأصغر بالإلكترونات"), ("Thin sections by transmission", "المقاطع الرقيقة بالنفاذ"), ("The details of the structure examined by electrons", "تفاصيل تركيب المادّة المفحوصة بالإلكترونات")), "a",
+   img="assets/fig3-stereomicroscope.png", img_h="40mm"),
+ Q("The microscope in this picture uses as a source of illumination:", "المجهر في هذه الصورة يستعمل مصدرًا للإضاءة:",
+   O(("A beam of accelerated electrons", "حزمة من الإلكترونات المعجَّلة"), ("Visible light", "الضوء المرئي"), ("Incident light reflected from the object surface", "الضوء الساقط المنعكس عن سطح الجسم"), ("A halogen bulb", "مصباح هالوجين")), "a",
+   img="assets/fig4-electron-microscope.png", img_h="36mm"),
 ]
 mcq = balance(mcq, 311)
 
@@ -243,7 +215,31 @@ tf = [
  TF("The stereomicroscope gives a transmission view.", "يعطي المجهر التشريحي رؤية نافذة.", "F"),
  TF("The shorter the wave length, the greater the resolution power.", "كلّما قصُر طول الموجة زادت قوّة التمييز.", "T"),
  TF("The lenses of the electron microscope are made of glass.", "عدسات المجهر الإلكتروني مصنوعة من الزجاج.", "F"),
- TF("SEM shows the surface details of the object.", "يُظهر `SEM` تفاصيل سطح الجسم.", "T"),
+ TF("Scanning Electron Microscope shows the surface details of the object.", "يُظهر المجهر الإلكتروني الماسح تفاصيل سطح الجسم.", "T"),
+]
+
+traps = [
+ TR("Coarse or fine adjustment — which brings the specimen into SHARP focus?", "الضابط الخشن أم الدقيق — أيّهما يجعل العيّنة في بؤرة **حادّة**؟",
+    "The fine adjustment. The coarse adjustment moves the specimen to bring it to focus; the fine adjustment (a sub part of the coarse adjustment knob) is used to bring the specimen into sharp focus.",
+    "**الضابط الدقيق**. فالضابط الخشن يحرّك العيّنة لإدخالها في البؤرة، أمّا الدقيق (جزء فرعي من قرص الضابط الخشن) فيُستعمل لجعلها في بؤرة حادّة."),
+ TR("Condenser or diaphragm — which controls the AMOUNT of light reaching the specimen?", "المكثّف أم الحجاب — أيّهما يتحكّم في **كمّية** الضوء الواصلة إلى العيّنة؟",
+    "The diaphragm. The condenser collects the light from the illuminator and focuses it on the specimen.",
+    "**الحجاب**. أمّا المكثّف فيجمع الضوء من المُضيء ويركّزه على العيّنة."),
+ TR("Nose piece or tube — which holds the objectives?", "القطعة الأنفية أم الأنبوب — أيّهما يحمل العدسات الشيئية؟",
+    "The nose piece holds two or more objectives; the tube holds the eye piece and connects it to the objective lens.",
+    "**القطعة الأنفية** تحمل عدستين شيئيّتين أو أكثر، أمّا **الأنبوب** فيحمل العدسة العينية ويصلها بالعدسة الشيئية."),
+ TR("Objective 40 x and eye piece 15 x — is the total magnification 55 x?", "عدسة شيئية `40 x` وعينية `15 x` — هل التكبير الكلّي `55 x`؟",
+    "No. Total magnification = Objective X Eye piece = 40 X 15 = 600 x.",
+    "لا. التكبير الكلّي `=` الشيئية `×` العينية `= 40 × 15 = 600 x`."),
+ TR("Light microscope and stereomicroscope — do both give a transmission view?", "المجهر الضوئي والمجهر التشريحي — هل كلاهما يعطي رؤية نافذة؟",
+    "No. The light microscope works as transmission microscope; the stereomicroscope is a scanning view and not transmission.",
+    "لا. المجهر الضوئي يعمل مجهرًا **نافذًا**، أمّا المجهر التشريحي فرؤيته **مسحية** لا نافذة."),
+ TR("Transmission or Scanning Electron Microscope — which shows the SURFACE details?", "المجهر الإلكتروني النافذ أم الماسح — أيّهما يُظهر تفاصيل **السطح**؟",
+    "The Scanning Electron Microscope shows the surface details of the object; the Transmission Electron Microscope shows details of the structure examined.",
+    "**الماسح** يُظهر تفاصيل سطح الجسم، أمّا **النافذ** فيُظهر تفاصيل تركيب المادّة المفحوصة."),
+ TR("2000 X — is it the maximum magnification of the electron microscope?", "`2000 X` — هل هو أقصى تكبير للمجهر الإلكتروني؟",
+    "No. 2000 X is the maximum magnification of the light microscope; the electron microscope reaches magnifications of up to about 10,000,000×.",
+    "لا. `2000 X` أقصى تكبير للمجهر **الضوئي**، أمّا المجهر الإلكتروني فتصل تكبيراته إلى نحو `10,000,000×`."),
 ]
 
 important = [
@@ -266,8 +262,8 @@ important = [
     "Because resolution is limited by the wavelength used, and the shorter the wavelength the greater the resolving power. The wavelength of an electron can be up to 100,000 times shorter than that of visible light photons, so the electron microscope reaches better than 50 pm resolution and magnifications up to about 10,000,000×, while light microscopes are limited by diffraction to about 200 nm and useful magnifications below ×2000.",
     "لأنّ قوّة التمييز تتحدّد بطول الموجة المستعمل، وكلّما قصُر طول الموجة زادت قوّة التمييز. وطول موجة الإلكترون قد يكون أقصر بما يصل إلى `100,000` مرّة من طول موجة فوتونات الضوء المرئي، لذلك يبلغ المجهر الإلكتروني قوّة تمييز أفضل من `50 pm` وتكبيرات تصل إلى نحو `10,000,000×`، بينما تتحدّد المجاهر الضوئية بالحيود عند نحو `200 nm` وتكبيرات مفيدة دون `2000×`."),
  IM("What are the two types of electron microscope and what does each show?", "ما نوعا المجهر الإلكتروني وماذا يُظهر كلٌّ منهما؟",
-    "Transmission Electron Microscope (TEM), which shows details of the structure examined, and Scanning Electron Microscope (SEM), which shows the surface details of the object.",
-    "المجهر الإلكتروني النافذ (`TEM`) ويُظهر تفاصيل تركيب المادّة المفحوصة، والمجهر الإلكتروني الماسح (`SEM`) ويُظهر تفاصيل سطح الجسم."),
+    "Transmission Electron Microscope which show details of the structure examined or Scanning Electron Microscope which show the surface details of the object.",
+    "المجهر الإلكتروني النافذ (`Transmission Electron Microscope`) ويُظهر تفاصيل تركيب المادّة المفحوصة، أو المجهر الإلكتروني الماسح (`Scanning Electron Microscope`) ويُظهر تفاصيل سطح الجسم."),
 ]
 
 meta = dict(subject_en="Biology", subject_ar="علم الأحياء", short_ar="احياء",
@@ -276,7 +272,7 @@ meta = dict(subject_en="Biology", subject_ar="علم الأحياء", short_ar="
             kind="Laboratory — عملي", stage="The first stage — الأولى")
 d = "/home/user/-/biology-lab1-microscope"; os.makedirs(d, exist_ok=True)
 json.dump({"meta": meta, "blocks": ltr_all(blocks),
-           "questions": {"mcq": ltr_all(mcq), "tf": ltr_all(tf), "traps": [], "important": ltr_all(important)}},
+           "questions": {"mcq": ltr_all(mcq), "tf": ltr_all(tf), "traps": ltr_all(traps), "important": ltr_all(important)}},
           open(d + "/lecture.json", "w"), ensure_ascii=False, indent=1)
 from collections import Counter
-print("lab:", len([q for q in mcq if "answer" in q]), "MCQ", dict(sorted(Counter(q["answer"] for q in mcq).items())), "| TF", len(tf), "| SA", len(important))
+print("lab:", len([q for q in mcq if "answer" in q]), "MCQ", dict(sorted(Counter(q["answer"] for q in mcq if "answer" in q).items())), "| TF", len(tf), "| traps", len(traps), "| SA", len(important))
