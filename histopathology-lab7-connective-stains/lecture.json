@@ -1,0 +1,1552 @@
+{
+ "meta": {
+  "subject_en": "Histopathology",
+  "subject_ar": "علم الأمراض النسيجية",
+  "short_ar": "انسجة",
+  "instructor": "م.م. آية وسمي",
+  "unit_en": "Lab 7",
+  "unit_ar": "العملي 7",
+  "unit_label": "LAB",
+  "unit_no": "7",
+  "title_en": "Connective and other mesenchymal tissues with their stains — Carbohydrates",
+  "title_ar": "الأنسجة الضامّة وغيرها من الأنسجة الميزنشيمية وصبغاتها — الكربوهيدرات",
+  "kind": "Laboratories — عملي",
+  "stage": "The third stage — الثالثة"
+ },
+ "blocks": [
+  {
+   "t": "card",
+   "en": "By: M.S.C AYA WESMII",
+   "ar": "إعداد: م.م. آية وسمي"
+  },
+  {
+   "t": "section",
+   "en": "Haematoxylin and Eosin (H&E)",
+   "ar": "الهيماتوكسلين والإيوسين (`H&E`)"
+  },
+  {
+   "t": "card",
+   "en": "The routine stain for visualising fundamental tissue structure.",
+   "ar": "الصبغة الروتينية لإظهار **بنية النسيج الأساسية**."
+  },
+  {
+   "t": "card",
+   "en": "**Principle**: A combination of a **basic dye (Haematoxylin)** and an **acidic dye (Eosin)**.",
+   "ar": "**المبدأ**: مزيج من **صبغة قاعدية (الهيماتوكسلين)** و**صبغة حامضية (الإيوسين)**."
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Haematoxylin Stains**: Acidic components (like nuclear DNA) are stained **blue/purple**.",
+    "**Eosin Stains**: Basic components (like cytoplasmic proteins and collagen) are stained in varying shades of **pink/red**."
+   ],
+   "ar": [
+    "**ما يصبغه الهيماتوكسلين**: المكوّنات الحامضية (مثل `DNA` النواة) تُصبغ **أزرق/بنفسجيًا**.",
+    "**ما يصبغه الإيوسين**: المكوّنات القاعدية (مثل بروتينات السايتوبلازم والكولاجين) تُصبغ بدرجات من **الوردي/الأحمر**."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/he-artery.jpg",
+   "en": "H&E: Nuclei (Blue) · Cytoplasm (Pink) · Collagen (Pink)",
+   "ar": "صبغة `H&E`: الأنوية (أزرق) · السايتوبلازم (وردي) · الكولاجين (وردي)",
+   "h": "62mm",
+   "fit": "contain"
+  },
+  {
+   "t": "section",
+   "en": "Differentiating Collagen from Muscle: Masson's Trichrome",
+   "ar": "تمييز الكولاجين عن العضلة: ملوّن ماسون الثلاثي"
+  },
+  {
+   "t": "card",
+   "en": "The classic stain for assessing **fibrosis** and distinguishing **connective tissue from muscle**.",
+   "ar": "الصبغة التقليدية لتقييم **التليّف** وتمييز **النسيج الضامّ عن العضلة**."
+  },
+  {
+   "t": "card",
+   "en": "**Purpose**: To selectively stain collagen, providing a stark contrast with other tissue elements like muscle and cytoplasm.",
+   "ar": "**الغرض**: تصبيغ الكولاجين انتقائيًا، بما يعطي تباينًا حادًّا مع عناصر النسيج الأخرى كالعضلة والسايتوبلازم."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "**Collagen**: Blue or Green (depending on the variant)",
+    "**Muscle Fibres**: Red",
+    "**Nuclei**: Dark Brown/Black"
+   ],
+   "list_ar": [
+    "**الكولاجين**: أزرق أو أخضر (حسب النسخة المستعملة)",
+    "**الألياف العضلية**: أحمر",
+    "**الأنوية**: بنّي داكن/أسود"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Key Applications**: Essential for staging fibrosis in **liver cirrhosis** and **kidney disease**; crucial for distinguishing between tumours of **muscle versus connective tissue** origin.",
+   "ar": "**التطبيقات المهمّة**: أساسية لتحديد مرحلة التليّف في **تشمّع الكبد** و**أمراض الكلية**، وحاسمة للتفريق بين الأورام ذات المنشأ **العضلي والنسيج الضامّ**."
+  },
+  {
+   "t": "figure",
+   "src": "assets/masson-liver.jpg",
+   "en": "Masson's Trichrome: Collagen / Fibrosis (Blue) · Hepatocytes / Muscle (Red)",
+   "ar": "ملوّن ماسون الثلاثي: الكولاجين/التليّف (أزرق) · الخلايا الكبدية/العضلة (أحمر)",
+   "h": "62mm",
+   "fit": "contain"
+  },
+  {
+   "t": "section",
+   "en": "An Alternative Palette for Collagen: Van Gieson's Stain",
+   "ar": "لوحة ألوان بديلة للكولاجين: صبغة فان غيسون"
+  },
+  {
+   "t": "card",
+   "en": "A rapid and effective **differential stain** producing a vibrant contrast.",
+   "ar": "**صبغة تفريقية** سريعة وفعّالة تعطي تباينًا زاهيًا."
+  },
+  {
+   "t": "card",
+   "en": "**Purpose**: Similar to Masson's Trichrome, it differentiates collagen from muscle and other tissues.",
+   "ar": "**الغرض**: شبيهة بملوّن ماسون الثلاثي، تفرّق الكولاجين عن العضلة وبقيّة الأنسجة."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "**Collagen**: Red",
+    "**Muscle & Cytoplasm**: Yellow",
+    "**Nuclei**: Black/Brown"
+   ],
+   "list_ar": [
+    "**الكولاجين**: أحمر",
+    "**العضلة والسايتوبلازم**: أصفر",
+    "**الأنوية**: أسود/بنّي"
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/vangieson-artery.jpg",
+   "en": "Van Gieson: Collagen (Red) · Smooth Muscle (Yellow)",
+   "ar": "فان غيسون: الكولاجين (أحمر) · العضلة الملساء (أصفر)",
+   "h": "62mm",
+   "fit": "contain"
+  },
+  {
+   "t": "section",
+   "en": "Revealing the Delicate Scaffolding: Stains for Reticular Fibres",
+   "ar": "كشف السقالة الدقيقة: صبغات الألياف الشبكية"
+  },
+  {
+   "t": "card",
+   "en": "Using **silver** to unveil the fine supportive meshwork of organs.",
+   "ar": "استعمال **الفضّة** لكشف الشبكة الداعمة الدقيقة في الأعضاء."
+  },
+  {
+   "t": "card",
+   "en": "**Stain Type**: Silver Impregnation Stains (e.g., **Gomori's**, **Wilder's**).",
+   "ar": "**نوع الصبغة**: صبغات **التشرّب بالفضّة** (مثل **غوموري** و**وايلدر**)."
+  },
+  {
+   "t": "card",
+   "en": "**Key Applications**: Assessing the delicate architecture of the **liver**, **lymph nodes**, and **spleen**. Crucial for identifying **basement membranes**.",
+   "ar": "**التطبيقات المهمّة**: تقييم البنية الدقيقة لـ**الكبد** و**العقد اللمفية** و**الطحال**. وحاسمة في تحديد **الأغشية القاعدية**."
+  },
+  {
+   "t": "figure",
+   "src": "assets/reticular-silver.jpg",
+   "en": "Reticular Fibres (Black)",
+   "ar": "الألياف الشبكية (أسود)",
+   "h": "62mm",
+   "fit": "contain"
+  },
+  {
+   "t": "section",
+   "en": "Highlighting Elasticity: Stains for Elastic Fibres",
+   "ar": "إبراز المرونة: صبغات الألياف المرنة"
+  },
+  {
+   "t": "card",
+   "en": "Identifying the resilient fibres critical to the function of **dynamic tissues**.",
+   "ar": "تحديد الألياف المرنة الحاسمة لوظيفة **الأنسجة المتحرّكة**."
+  },
+  {
+   "t": "card",
+   "en": "**Primary Stains:**",
+   "ar": "**الصبغات الأساسية:**",
+   "list_en": [
+    "**Verhoeff-Van Gieson (WO)**: Elastic fibres stain **black/blue-black**, with collagen counterstained **red** and other tissues **yellow**.",
+    "**Orcein or Resorcin-Fuchsin**: Elastic fibres stain **brown or dark purple**."
+   ],
+   "list_ar": [
+    "**فيرهوف–فان غيسون** (`WO`): الألياف المرنة تُصبغ **أسود/أسود مزرقًّا**، مع تصبيغ مضادّ للكولاجين بـ**الأحمر** ولبقيّة الأنسجة بـ**الأصفر**.",
+    "**الأورسين أو الريزورسين–فوكسين**: الألياف المرنة تُصبغ **بنّيًا أو بنفسجيًا داكنًا**."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The source abbreviates Verhoeff-Van Gieson as “(WO)”. The usual abbreviation of this stain is **(VVG)**.",
+   "ar": "الأصل يختصر فيرهوف–فان غيسون بـ«`WO`»، والاختصار المتعارف عليه لهذه الصبغة هو **`VVG`**.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Key Applications**: Studying the integrity of blood vessels in conditions like **aortic aneurysms** and **atherosclerosis**. Assessing tissues in the **lungs** and **skin**",
+   "ar": "**التطبيقات المهمّة**: دراسة سلامة الأوعية الدموية في حالات مثل **أمهات الدم الأبهرية** و**التصلّب العصيدي**. وتقييم أنسجة **الرئتين** و**الجلد**."
+  },
+  {
+   "t": "figures",
+   "items": [
+    {
+     "src": "assets/elastic-laminae.jpg",
+     "en": "Elastic Laminae (Black) · Collagen (Red)",
+     "ar": "الصفائح المرنة (أسود) · الكولاجين (أحمر)",
+     "h": "46mm",
+     "fit": "contain"
+    },
+    {
+     "src": "assets/solar-elastosis.jpg",
+     "en": "Solar Elastosis (Dark Purple)",
+     "ar": "التنكّس المرن الشمسي (بنفسجي داكن)",
+     "h": "46mm",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "en": "The Broad-Spectrum Carbohydrate Stain: Periodic Acid-Schiff (PAS)",
+   "ar": "صبغة الكربوهيدرات واسعة الطيف: حمض البيريوديك–شيف (`PAS`)"
+  },
+  {
+   "t": "card",
+   "en": "The essential tool for identifying **glycogen**, **neutral mucins**, and **basement membranes**.",
+   "ar": "الأداة الأساسية لتحديد **الغلايكوجين** و**الميوسينات المتعادلة** و**الأغشية القاعدية**."
+  },
+  {
+   "t": "card",
+   "en": "**The Diastase Control (PAS-D)**: A crucial diagnostic step. Pre-treatment with the **diastase** enzyme digests glycogen. Any remaining PAS-positive staining is therefore due to **mucins or glycoproteins**",
+   "ar": "**شاهد الدياستاز** (`PAS-D`): خطوة تشخيصية حاسمة. المعالجة المسبقة بإنزيم **الدياستاز** تهضم الغلايكوجين، فأيّ تصبيغ `PAS` إيجابي متبقٍّ يعود إذن إلى **الميوسينات أو البروتينات السكّرية**."
+  },
+  {
+   "t": "card",
+   "en": "**key Applications**: **Liver** (glycogen stores), **Kidney** (glomerular basement membranes), **Intestine** (goblet cell mucins).",
+   "ar": "**التطبيقات المهمّة**: **الكبد** (مخازن الغلايكوجين)، و**الكلية** (الأغشية القاعدية الكبيبية)، و**الأمعاء** (ميوسينات الخلايا الكأسية)."
+  },
+  {
+   "t": "note",
+   "en": "The sentence “The essential tool for identifying glycogen, neutral mucins, and basement membranes.” is **written twice** on the slide, and “key Applications” begins with a small k.",
+   "ar": "جملة «`The essential tool for identifying glycogen, neutral mucins, and basement membranes.`» **مكرّرة مرّتين** في الشريحة، و«`key Applications`» بدأت بحرف `k` صغير.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "figures",
+   "items": [
+    {
+     "src": "assets/pas.jpg",
+     "en": "PAS",
+     "ar": "`PAS`",
+     "h": "44mm",
+     "fit": "contain"
+    },
+    {
+     "src": "assets/pas-d.jpg",
+     "en": "PAS-D — Glycogen removed by diastase.",
+     "ar": "`PAS-D` — أُزيل الغلايكوجين بالدياستاز.",
+     "h": "44mm",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "t": "card",
+   "en": "Thank you.",
+   "ar": "شكرًا."
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Haematoxylin and Eosin",
+    "topic_ar": "الهيماتوكسلين والإيوسين"
+   },
+   {
+    "en": "H&E is described as the routine stain for visualising:",
+    "ar": "يوصف `H&E` بأنه الصبغة الروتينية لإظهار:",
+    "options": [
+     [
+      "Glycogen only",
+      "الغلايكوجين فقط"
+     ],
+     [
+      "Elastic fibres only",
+      "الألياف المرنة فقط"
+     ],
+     [
+      "Reticular fibres only",
+      "الألياف الشبكية فقط"
+     ],
+     [
+      "Fundamental tissue structure",
+      "بنية النسيج الأساسية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The principle of H&E is a combination of:",
+    "ar": "مبدأ `H&E` هو مزيج من:",
+    "options": [
+     [
+      "A basic dye (Haematoxylin) and an acidic dye (Eosin)",
+      "صبغة قاعدية (الهيماتوكسلين) وصبغة حامضية (الإيوسين)"
+     ],
+     [
+      "Two basic dyes",
+      "صبغتين قاعديتين"
+     ],
+     [
+      "Two acidic dyes",
+      "صبغتين حامضيتين"
+     ],
+     [
+      "A silver salt and an acidic dye",
+      "ملح فضّة وصبغة حامضية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Haematoxylin stains acidic components such as nuclear DNA:",
+    "ar": "يصبغ الهيماتوكسلين المكوّنات الحامضية مثل `DNA` النواة:",
+    "options": [
+     [
+      "Pink/red",
+      "ورديًا/أحمر"
+     ],
+     [
+      "Blue/purple",
+      "أزرق/بنفسجيًا"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Black",
+      "أسود"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Eosin stains basic components such as cytoplasmic proteins and collagen:",
+    "ar": "يصبغ الإيوسين المكوّنات القاعدية مثل بروتينات السايتوبلازم والكولاجين:",
+    "options": [
+     [
+      "Dark brown/black",
+      "بنّيًا داكنًا/أسود"
+     ],
+     [
+      "Blue/purple",
+      "أزرق/بنفسجيًا"
+     ],
+     [
+      "In varying shades of pink/red",
+      "بدرجات من الوردي/الأحمر"
+     ],
+     [
+      "Green",
+      "أخضر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In the H&E picture of the lecture, the collagen appears:",
+    "ar": "في صورة `H&E` في المحاضرة يظهر الكولاجين:",
+    "options": [
+     [
+      "Black",
+      "أسود"
+     ],
+     [
+      "Blue",
+      "أزرق"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Pink",
+      "ورديًا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Masson's Trichrome",
+    "topic_ar": "ملوّن ماسون الثلاثي"
+   },
+   {
+    "en": "Masson's Trichrome is the classic stain for:",
+    "ar": "ملوّن ماسون الثلاثي هو الصبغة التقليدية لـ:",
+    "options": [
+     [
+      "Revealing reticular fibres",
+      "كشف الألياف الشبكية"
+     ],
+     [
+      "Identifying glycogen",
+      "تحديد الغلايكوجين"
+     ],
+     [
+      "Assessing fibrosis and distinguishing connective tissue from muscle",
+      "تقييم التليّف وتمييز النسيج الضامّ عن العضلة"
+     ],
+     [
+      "Staining elastic fibres black",
+      "تصبيغ الألياف المرنة بالأسود"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The purpose of Masson's Trichrome is to:",
+    "ar": "الغرض من ملوّن ماسون الثلاثي:",
+    "options": [
+     [
+      "Selectively stain collagen, giving a stark contrast with muscle and cytoplasm",
+      "تصبيغ الكولاجين انتقائيًا بتباين حادّ مع العضلة والسايتوبلازم"
+     ],
+     [
+      "Digest glycogen before staining",
+      "هضم الغلايكوجين قبل التصبيغ"
+     ],
+     [
+      "Impregnate the tissue with silver",
+      "تشريب النسيج بالفضّة"
+     ],
+     [
+      "Stain basement membranes only",
+      "تصبيغ الأغشية القاعدية فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Masson's Trichrome, collagen stains:",
+    "ar": "في ملوّن ماسون الثلاثي يُصبغ الكولاجين:",
+    "options": [
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Blue or green, depending on the variant",
+      "أزرق أو أخضر حسب النسخة المستعملة"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Dark brown/black",
+      "بنّيًا داكنًا/أسود"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Masson's Trichrome, muscle fibres stain:",
+    "ar": "في ملوّن ماسون الثلاثي تُصبغ الألياف العضلية:",
+    "options": [
+     [
+      "Black",
+      "أسود"
+     ],
+     [
+      "Blue",
+      "أزرق"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In Masson's Trichrome, nuclei stain:",
+    "ar": "في ملوّن ماسون الثلاثي تُصبغ الأنوية:",
+    "options": [
+     [
+      "Dark brown/black",
+      "بنّيًا داكنًا/أسود"
+     ],
+     [
+      "Blue or green",
+      "أزرق أو أخضر"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Masson's Trichrome is essential for staging fibrosis in:",
+    "ar": "ملوّن ماسون الثلاثي أساسي لتحديد مرحلة التليّف في:",
+    "options": [
+     [
+      "Aortic aneurysms",
+      "أمهات الدم الأبهرية"
+     ],
+     [
+      "Liver cirrhosis and kidney disease",
+      "تشمّع الكبد وأمراض الكلية"
+     ],
+     [
+      "Goblet cell mucins",
+      "ميوسينات الخلايا الكأسية"
+     ],
+     [
+      "Solar elastosis",
+      "التنكّس المرن الشمسي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Masson's Trichrome is crucial for distinguishing between tumours of:",
+    "ar": "ملوّن ماسون الثلاثي حاسم للتفريق بين أورام:",
+    "options": [
+     [
+      "Liver versus kidney origin",
+      "منشأ الكبد مقابل الكلية"
+     ],
+     [
+      "Epithelial versus nervous origin",
+      "المنشأ الظهاري مقابل العصبي"
+     ],
+     [
+      "Muscle versus connective tissue origin",
+      "المنشأ العضلي مقابل النسيج الضامّ"
+     ],
+     [
+      "Blood versus lymph origin",
+      "منشأ الدم مقابل اللمف"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "topic_en": "Van Gieson's stain",
+    "topic_ar": "صبغة فان غيسون"
+   },
+   {
+    "en": "Van Gieson's stain is described as:",
+    "ar": "توصف صبغة فان غيسون بأنها:",
+    "options": [
+     [
+      "An enzyme digestion step",
+      "خطوة هضم إنزيمي"
+     ],
+     [
+      "A silver impregnation stain",
+      "صبغة تشرّب بالفضّة"
+     ],
+     [
+      "A carbohydrate stain",
+      "صبغة كربوهيدرات"
+     ],
+     [
+      "A rapid and effective differential stain producing a vibrant contrast",
+      "صبغة تفريقية سريعة وفعّالة تعطي تباينًا زاهيًا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The purpose of Van Gieson's stain is:",
+    "ar": "الغرض من صبغة فان غيسون:",
+    "options": [
+     [
+      "Similar to Masson's Trichrome — differentiating collagen from muscle and other tissues",
+      "شبيه بملوّن ماسون الثلاثي — تفريق الكولاجين عن العضلة وبقيّة الأنسجة"
+     ],
+     [
+      "Identifying basement membranes only",
+      "تحديد الأغشية القاعدية فقط"
+     ],
+     [
+      "Digesting glycogen",
+      "هضم الغلايكوجين"
+     ],
+     [
+      "Staining reticular fibres black",
+      "تصبيغ الألياف الشبكية بالأسود"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Van Gieson's stain, collagen is:",
+    "ar": "في صبغة فان غيسون يكون الكولاجين:",
+    "options": [
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Blue",
+      "أزرق"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Green",
+      "أخضر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Van Gieson's stain, muscle and cytoplasm are:",
+    "ar": "في صبغة فان غيسون تكون العضلة والسايتوبلازم:",
+    "options": [
+     [
+      "Red",
+      "حمراء"
+     ],
+     [
+      "Yellow",
+      "صفراء"
+     ],
+     [
+      "Blue",
+      "زرقاء"
+     ],
+     [
+      "Black",
+      "سوداء"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Van Gieson's stain, nuclei are:",
+    "ar": "في صبغة فان غيسون تكون الأنوية:",
+    "options": [
+     [
+      "Blue",
+      "زرقاء"
+     ],
+     [
+      "Red",
+      "حمراء"
+     ],
+     [
+      "Yellow",
+      "صفراء"
+     ],
+     [
+      "Black/brown",
+      "سوداء/بنّية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The colour of collagen is the main difference between the two stains. In Masson's Trichrome it is blue or green, while in Van Gieson it is:",
+    "ar": "لون الكولاجين هو الفرق الرئيس بين الصبغتين: في ماسون أزرق أو أخضر، وفي فان غيسون:",
+    "options": [
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Black",
+      "أسود"
+     ],
+     [
+      "Brown",
+      "بنّي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Reticular fibres",
+    "topic_ar": "الألياف الشبكية"
+   },
+   {
+    "en": "Reticular fibre stains use:",
+    "ar": "تستعمل صبغات الألياف الشبكية:",
+    "options": [
+     [
+      "Silver, to unveil the fine supportive meshwork of organs",
+      "الفضّة، لكشف الشبكة الداعمة الدقيقة في الأعضاء"
+     ],
+     [
+      "Periodic acid",
+      "حمض البيريوديك"
+     ],
+     [
+      "Diastase",
+      "الدياستاز"
+     ],
+     [
+      "Orcein",
+      "الأورسين"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The stain type used for reticular fibres is:",
+    "ar": "نوع الصبغة المستعمل للألياف الشبكية:",
+    "options": [
+     [
+      "Differential acidic stains",
+      "الصبغات الحامضية التفريقية"
+     ],
+     [
+      "Trichrome stains",
+      "الصبغات الثلاثية"
+     ],
+     [
+      "Silver impregnation stains",
+      "صبغات التشرّب بالفضّة"
+     ],
+     [
+      "Carbohydrate stains",
+      "صبغات الكربوهيدرات"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which are given as examples of silver impregnation stains?",
+    "ar": "ما الأمثلة المذكورة على صبغات التشرّب بالفضّة؟",
+    "options": [
+     [
+      "Masson's and Van Gieson's",
+      "ماسون وفان غيسون"
+     ],
+     [
+      "Orcein and Resorcin-Fuchsin",
+      "الأورسين والريزورسين–فوكسين"
+     ],
+     [
+      "Gomori's and Wilder's",
+      "غوموري ووايلدر"
+     ],
+     [
+      "PAS and PAS-D",
+      "`PAS` و`PAS-D`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Silver stains are used for assessing the delicate architecture of:",
+    "ar": "تُستعمل صبغات الفضّة لتقييم البنية الدقيقة لـ:",
+    "options": [
+     [
+      "The intestine only",
+      "الأمعاء فقط"
+     ],
+     [
+      "The lungs and skin",
+      "الرئتين والجلد"
+     ],
+     [
+      "The aorta only",
+      "الأبهر فقط"
+     ],
+     [
+      "The liver, lymph nodes and spleen",
+      "الكبد والعقد اللمفية والطحال"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Silver impregnation stains are crucial for identifying:",
+    "ar": "صبغات التشرّب بالفضّة حاسمة في تحديد:",
+    "options": [
+     [
+      "Basement membranes",
+      "الأغشية القاعدية"
+     ],
+     [
+      "Glycogen stores",
+      "مخازن الغلايكوجين"
+     ],
+     [
+      "Muscle fibres",
+      "الألياف العضلية"
+     ],
+     [
+      "Goblet cell mucins",
+      "ميوسينات الخلايا الكأسية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In the lecture's picture, the reticular fibres appear:",
+    "ar": "في صورة المحاضرة تظهر الألياف الشبكية:",
+    "options": [
+     [
+      "Red",
+      "حمراء"
+     ],
+     [
+      "Black",
+      "سوداء"
+     ],
+     [
+      "Blue",
+      "زرقاء"
+     ],
+     [
+      "Yellow",
+      "صفراء"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Elastic fibres",
+    "topic_ar": "الألياف المرنة"
+   },
+   {
+    "en": "Stains for elastic fibres identify the resilient fibres critical to the function of:",
+    "ar": "صبغات الألياف المرنة تحدّد الألياف المرنة الحاسمة لوظيفة:",
+    "options": [
+     [
+      "Dynamic tissues",
+      "الأنسجة المتحرّكة"
+     ],
+     [
+      "Glandular tissues",
+      "الأنسجة الغدّية"
+     ],
+     [
+      "Nervous tissue",
+      "النسيج العصبي"
+     ],
+     [
+      "Bone",
+      "العظم"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Verhoeff-Van Gieson, elastic fibres stain:",
+    "ar": "في فيرهوف–فان غيسون تُصبغ الألياف المرنة:",
+    "options": [
+     [
+      "Yellow",
+      "أصفر"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Black/blue-black",
+      "أسود/أسود مزرقًّا"
+     ],
+     [
+      "Brown",
+      "بنّيًا"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Verhoeff-Van Gieson, collagen is counterstained:",
+    "ar": "في فيرهوف–فان غيسون يُصبغ الكولاجين بالتصبيغ المضادّ:",
+    "options": [
+     [
+      "Black, with other tissues brown",
+      "أسود، وبقيّة الأنسجة بنّية"
+     ],
+     [
+      "Yellow, with other tissues red",
+      "أصفر، وبقيّة الأنسجة حمراء"
+     ],
+     [
+      "Blue, with other tissues green",
+      "أزرق، وبقيّة الأنسجة خضراء"
+     ],
+     [
+      "Red, with other tissues yellow",
+      "أحمر، وبقيّة الأنسجة صفراء"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "With Orcein or Resorcin-Fuchsin, elastic fibres stain:",
+    "ar": "بالأورسين أو الريزورسين–فوكسين تُصبغ الألياف المرنة:",
+    "options": [
+     [
+      "Black/blue-black",
+      "أسود/أسود مزرقًّا"
+     ],
+     [
+      "Brown or dark purple",
+      "بنّيًا أو بنفسجيًا داكنًا"
+     ],
+     [
+      "Red",
+      "أحمر"
+     ],
+     [
+      "Yellow",
+      "أصفر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Elastic fibre stains are used to study the integrity of blood vessels in conditions like:",
+    "ar": "تُستعمل صبغات الألياف المرنة لدراسة سلامة الأوعية الدموية في حالات مثل:",
+    "options": [
+     [
+      "Goblet cell hyperplasia",
+      "فرط تنسّج الخلايا الكأسية"
+     ],
+     [
+      "Liver cirrhosis and kidney disease",
+      "تشمّع الكبد وأمراض الكلية"
+     ],
+     [
+      "Aortic aneurysms and atherosclerosis",
+      "أمهات الدم الأبهرية والتصلّب العصيدي"
+     ],
+     [
+      "Glycogen storage disease",
+      "داء خزن الغلايكوجين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Besides blood vessels, elastic fibre stains assess tissues in:",
+    "ar": "إضافةً إلى الأوعية الدموية، تقيّم صبغات الألياف المرنة أنسجة:",
+    "options": [
+     [
+      "The liver and spleen",
+      "الكبد والطحال"
+     ],
+     [
+      "The lungs and skin",
+      "الرئتين والجلد"
+     ],
+     [
+      "The kidney and intestine",
+      "الكلية والأمعاء"
+     ],
+     [
+      "The lymph nodes",
+      "العقد اللمفية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The usual abbreviation of the Verhoeff-Van Gieson stain is (BIOS note):",
+    "ar": "الاختصار المتعارف عليه لصبغة فيرهوف–فان غيسون هو (ملاحظة بايوس):",
+    "options": [
+     [
+      "MT",
+      "`MT`"
+     ],
+     [
+      "WO",
+      "`WO`"
+     ],
+     [
+      "PAS",
+      "`PAS`"
+     ],
+     [
+      "VVG",
+      "`VVG`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Periodic Acid-Schiff (PAS)",
+    "topic_ar": "حمض البيريوديك–شيف (PAS)"
+   },
+   {
+    "en": "PAS is described as the broad-spectrum stain for:",
+    "ar": "يوصف `PAS` بأنه الصبغة واسعة الطيف لـ:",
+    "options": [
+     [
+      "Carbohydrates",
+      "الكربوهيدرات"
+     ],
+     [
+      "Elastic fibres",
+      "الألياف المرنة"
+     ],
+     [
+      "Reticular fibres",
+      "الألياف الشبكية"
+     ],
+     [
+      "Muscle fibres",
+      "الألياف العضلية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "PAS is the essential tool for identifying:",
+    "ar": "`PAS` هو الأداة الأساسية لتحديد:",
+    "options": [
+     [
+      "Collagen and muscle",
+      "الكولاجين والعضلة"
+     ],
+     [
+      "Glycogen, neutral mucins and basement membranes",
+      "الغلايكوجين والميوسينات المتعادلة والأغشية القاعدية"
+     ],
+     [
+      "Elastic laminae",
+      "الصفائح المرنة"
+     ],
+     [
+      "Nuclei and cytoplasm",
+      "الأنوية والسايتوبلازم"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In the diastase control (PAS-D), the pre-treatment enzyme digests:",
+    "ar": "في شاهد الدياستاز (`PAS-D`) يهضم الإنزيم المستعمل في المعالجة المسبقة:",
+    "options": [
+     [
+      "Elastic fibres",
+      "الألياف المرنة"
+     ],
+     [
+      "Collagen",
+      "الكولاجين"
+     ],
+     [
+      "Glycogen",
+      "الغلايكوجين"
+     ],
+     [
+      "Basement membranes",
+      "الأغشية القاعدية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "After diastase pre-treatment, any remaining PAS-positive staining is due to:",
+    "ar": "بعد المعالجة المسبقة بالدياستاز، أيّ تصبيغ `PAS` إيجابي متبقٍّ يعود إلى:",
+    "options": [
+     [
+      "Mucins or glycoproteins",
+      "الميوسينات أو البروتينات السكّرية"
+     ],
+     [
+      "Glycogen",
+      "الغلايكوجين"
+     ],
+     [
+      "Collagen",
+      "الكولاجين"
+     ],
+     [
+      "Reticular fibres",
+      "الألياف الشبكية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The diastase control is described in the lecture as:",
+    "ar": "يوصف شاهد الدياستاز في المحاضرة بأنه:",
+    "options": [
+     [
+      "A mounting medium",
+      "وسط تحميل"
+     ],
+     [
+      "An optional cosmetic step",
+      "خطوة تجميلية اختيارية"
+     ],
+     [
+      "A counterstain",
+      "تصبيغ مضادّ"
+     ],
+     [
+      "A crucial diagnostic step",
+      "خطوة تشخيصية حاسمة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "A key application of PAS in the liver is:",
+    "ar": "من تطبيقات `PAS` المهمّة في الكبد:",
+    "options": [
+     [
+      "Reticular meshwork",
+      "الشبكة الشبكية"
+     ],
+     [
+      "Fibrosis staging",
+      "تحديد مرحلة التليّف"
+     ],
+     [
+      "Elastic laminae",
+      "الصفائح المرنة"
+     ],
+     [
+      "Glycogen stores",
+      "مخازن الغلايكوجين"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "A key application of PAS in the kidney is:",
+    "ar": "من تطبيقات `PAS` المهمّة في الكلية:",
+    "options": [
+     [
+      "Collagen fibrosis",
+      "تليّف الكولاجين"
+     ],
+     [
+      "Smooth muscle",
+      "العضلة الملساء"
+     ],
+     [
+      "Glomerular basement membranes",
+      "الأغشية القاعدية الكبيبية"
+     ],
+     [
+      "Elastic fibres",
+      "الألياف المرنة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "A key application of PAS in the intestine is:",
+    "ar": "من تطبيقات `PAS` المهمّة في الأمعاء:",
+    "options": [
+     [
+      "Goblet cell mucins",
+      "ميوسينات الخلايا الكأسية"
+     ],
+     [
+      "Glycogen stores",
+      "مخازن الغلايكوجين"
+     ],
+     [
+      "Basement membranes",
+      "الأغشية القاعدية"
+     ],
+     [
+      "Elastic laminae",
+      "الصفائح المرنة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "topic_en": "Picture questions",
+    "topic_ar": "أسئلة الصور"
+   },
+   {
+    "en": "The stain used in this picture is:",
+    "ar": "الصبغة المستعملة في هذه الصورة:",
+    "options": [
+     [
+      "Van Gieson's stain",
+      "صبغة فان غيسون"
+     ],
+     [
+      "Masson's Trichrome",
+      "ملوّن ماسون الثلاثي"
+     ],
+     [
+      "A silver impregnation stain",
+      "صبغة تشرّب بالفضّة"
+     ],
+     [
+      "PAS",
+      "`PAS`"
+     ]
+    ],
+    "answer": "b",
+    "img": "assets/masson-liver.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "In this picture, the blue material is:",
+    "ar": "في هذه الصورة المادّة الزرقاء هي:",
+    "options": [
+     [
+      "Collagen / fibrosis",
+      "الكولاجين/التليّف"
+     ],
+     [
+      "Hepatocytes",
+      "الخلايا الكبدية"
+     ],
+     [
+      "Muscle fibres",
+      "الألياف العضلية"
+     ],
+     [
+      "Nuclei",
+      "الأنوية"
+     ]
+    ],
+    "answer": "a",
+    "img": "assets/masson-liver.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "The stain used in this picture, in which collagen is red and smooth muscle yellow, is:",
+    "ar": "الصبغة في هذه الصورة، التي يظهر فيها الكولاجين أحمر والعضلة الملساء صفراء، هي:",
+    "options": [
+     [
+      "Orcein",
+      "الأورسين"
+     ],
+     [
+      "Masson's Trichrome",
+      "ملوّن ماسون الثلاثي"
+     ],
+     [
+      "Gomori's silver stain",
+      "صبغة غوموري الفضّية"
+     ],
+     [
+      "Van Gieson's stain",
+      "صبغة فان غيسون"
+     ]
+    ],
+    "answer": "d",
+    "img": "assets/vangieson-artery.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "The black fibres in this picture are:",
+    "ar": "الألياف السوداء في هذه الصورة هي:",
+    "options": [
+     [
+      "Muscle fibres",
+      "الألياف العضلية"
+     ],
+     [
+      "Collagen fibres",
+      "ألياف الكولاجين"
+     ],
+     [
+      "Reticular fibres",
+      "الألياف الشبكية"
+     ],
+     [
+      "Goblet cells",
+      "الخلايا الكأسية"
+     ]
+    ],
+    "answer": "c",
+    "img": "assets/reticular-silver.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "In this picture the elastic laminae are black and the collagen red. The stain is:",
+    "ar": "في هذه الصورة الصفائح المرنة سوداء والكولاجين أحمر، فالصبغة:",
+    "options": [
+     [
+      "Masson's Trichrome",
+      "ملوّن ماسون الثلاثي"
+     ],
+     [
+      "Verhoeff-Van Gieson",
+      "فيرهوف–فان غيسون"
+     ],
+     [
+      "PAS-D",
+      "`PAS-D`"
+     ],
+     [
+      "Wilder's silver stain",
+      "صبغة وايلدر الفضّية"
+     ]
+    ],
+    "answer": "b",
+    "img": "assets/elastic-laminae.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "The dark purple material labelled in this skin section is:",
+    "ar": "المادّة البنفسجية الداكنة المؤشَّرة في مقطع الجلد هذا هي:",
+    "options": [
+     [
+      "Glycogen",
+      "الغلايكوجين"
+     ],
+     [
+      "Solar elastosis",
+      "التنكّس المرن الشمسي"
+     ],
+     [
+      "Collagen",
+      "الكولاجين"
+     ],
+     [
+      "Reticular fibres",
+      "الألياف الشبكية"
+     ]
+    ],
+    "answer": "b",
+    "img": "assets/solar-elastosis.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "The magenta material in this PAS-stained liver is:",
+    "ar": "المادّة الأرجوانية في هذا الكبد المصبوغ بـ`PAS` هي:",
+    "options": [
+     [
+      "Elastic fibres",
+      "الألياف المرنة"
+     ],
+     [
+      "Collagen",
+      "الكولاجين"
+     ],
+     [
+      "Glycogen",
+      "الغلايكوجين"
+     ],
+     [
+      "Muscle",
+      "العضلة"
+     ]
+    ],
+    "answer": "c",
+    "img": "assets/pas.jpg",
+    "img_h": "40mm"
+   },
+   {
+    "en": "Why has the staining disappeared in this section?",
+    "ar": "لماذا اختفى التصبيغ في هذا المقطع؟",
+    "options": [
+     [
+      "The collagen was digested",
+      "هُضم الكولاجين"
+     ],
+     [
+      "The section was not stained at all",
+      "لم يُصبغ المقطع أصلًا"
+     ],
+     [
+      "Silver impregnation failed",
+      "فشل التشرّب بالفضّة"
+     ],
+     [
+      "The glycogen was removed by diastase",
+      "أُزيل الغلايكوجين بالدياستاز"
+     ]
+    ],
+    "answer": "d",
+    "img": "assets/pas-d.jpg",
+    "img_h": "40mm"
+   }
+  ],
+  "tf": [
+   {
+    "en": "H&E is the routine stain for visualising fundamental tissue structure.",
+    "ar": "`H&E` هو الصبغة الروتينية لإظهار بنية النسيج الأساسية.",
+    "answer": "T"
+   },
+   {
+    "en": "In H&E, haematoxylin is the acidic dye and eosin the basic dye.",
+    "ar": "في `H&E` الهيماتوكسلين هو الصبغة الحامضية والإيوسين الصبغة القاعدية.",
+    "answer": "F"
+   },
+   {
+    "en": "Masson's Trichrome stains collagen blue or green depending on the variant.",
+    "ar": "يصبغ ملوّن ماسون الثلاثي الكولاجين أزرق أو أخضر حسب النسخة المستعملة.",
+    "answer": "T"
+   },
+   {
+    "en": "In Masson's Trichrome, muscle fibres are yellow.",
+    "ar": "في ملوّن ماسون الثلاثي تكون الألياف العضلية صفراء.",
+    "answer": "F"
+   },
+   {
+    "en": "Masson's Trichrome is essential for staging fibrosis in liver cirrhosis and kidney disease.",
+    "ar": "ملوّن ماسون الثلاثي أساسي لتحديد مرحلة التليّف في تشمّع الكبد وأمراض الكلية.",
+    "answer": "T"
+   },
+   {
+    "en": "In Van Gieson's stain, collagen is red and muscle and cytoplasm are yellow.",
+    "ar": "في صبغة فان غيسون يكون الكولاجين أحمر والعضلة والسايتوبلازم صفراء.",
+    "answer": "T"
+   },
+   {
+    "en": "Reticular fibre stains are silver impregnation stains such as Gomori's and Wilder's.",
+    "ar": "صبغات الألياف الشبكية هي صبغات تشرّب بالفضّة مثل غوموري ووايلدر.",
+    "answer": "T"
+   },
+   {
+    "en": "Silver stains are crucial for identifying basement membranes.",
+    "ar": "صبغات الفضّة حاسمة في تحديد الأغشية القاعدية.",
+    "answer": "T"
+   },
+   {
+    "en": "In Verhoeff-Van Gieson, elastic fibres stain yellow.",
+    "ar": "في فيرهوف–فان غيسون تُصبغ الألياف المرنة بالأصفر.",
+    "answer": "F"
+   },
+   {
+    "en": "Orcein or Resorcin-Fuchsin stain elastic fibres brown or dark purple.",
+    "ar": "الأورسين أو الريزورسين–فوكسين يصبغان الألياف المرنة بنّيًا أو بنفسجيًا داكنًا.",
+    "answer": "T"
+   },
+   {
+    "en": "Elastic fibre stains are used in aortic aneurysms and atherosclerosis.",
+    "ar": "تُستعمل صبغات الألياف المرنة في أمهات الدم الأبهرية والتصلّب العصيدي.",
+    "answer": "T"
+   },
+   {
+    "en": "PAS identifies glycogen, neutral mucins and basement membranes.",
+    "ar": "يحدّد `PAS` الغلايكوجين والميوسينات المتعادلة والأغشية القاعدية.",
+    "answer": "T"
+   },
+   {
+    "en": "Diastase pre-treatment digests collagen.",
+    "ar": "المعالجة المسبقة بالدياستاز تهضم الكولاجين.",
+    "answer": "F"
+   },
+   {
+    "en": "After diastase, any remaining PAS-positive staining is due to mucins or glycoproteins.",
+    "ar": "بعد الدياستاز يعود أيّ تصبيغ `PAS` إيجابي متبقٍّ إلى الميوسينات أو البروتينات السكّرية.",
+    "answer": "T"
+   }
+  ],
+  "traps": [
+   {
+    "en": "Collagen — blue or red?",
+    "ar": "الكولاجين — أزرق أم أحمر؟",
+    "answer_en": "It depends on the stain: Masson's Trichrome → blue or green; Van Gieson → red; Verhoeff-Van Gieson counterstains it red.",
+    "answer_ar": "يعتمد على الصبغة: ماسون الثلاثي ← **أزرق أو أخضر**؛ فان غيسون ← **أحمر**؛ وفيرهوف–فان غيسون يصبغه بالتصبيغ المضادّ **أحمر**."
+   },
+   {
+    "en": "Muscle — red or yellow?",
+    "ar": "العضلة — حمراء أم صفراء؟",
+    "answer_en": "Masson's Trichrome → muscle fibres red; Van Gieson → muscle & cytoplasm yellow.",
+    "answer_ar": "ماسون الثلاثي ← الألياف العضلية **حمراء**؛ فان غيسون ← العضلة والسايتوبلازم **صفراء**."
+   },
+   {
+    "en": "Van Gieson and Verhoeff-Van Gieson — the same stain?",
+    "ar": "فان غيسون وفيرهوف–فان غيسون — الصبغة نفسها؟",
+    "answer_en": "No. Van Gieson is for collagen (red) versus muscle (yellow); Verhoeff-Van Gieson is a primary stain for elastic fibres (black/blue-black) with the Van Gieson counterstain.",
+    "answer_ar": "لا. **فان غيسون** للكولاجين (أحمر) مقابل العضلة (أصفر)؛ و**فيرهوف–فان غيسون** صبغة أساسية للألياف المرنة (أسود/أسود مزرق) مع تصبيغ فان غيسون المضادّ."
+   },
+   {
+    "en": "Reticular fibres and basement membranes — which stain?",
+    "ar": "الألياف الشبكية والأغشية القاعدية — أيّ صبغة؟",
+    "answer_en": "Both appear in the silver impregnation section, but basement membranes are also a PAS target (glomerular basement membranes in the kidney).",
+    "answer_ar": "كلاهما في قسم التشرّب بالفضّة، لكنّ **الأغشية القاعدية** هدف لـ`PAS` أيضًا (الأغشية القاعدية الكبيبية في الكلية)."
+   },
+   {
+    "en": "PAS-D: does the diastase stain anything?",
+    "ar": "`PAS-D`: هل يصبغ الدياستاز شيئًا؟",
+    "answer_en": "No. Diastase is an enzyme used as a pre-treatment that digests glycogen; it is a control, not a dye.",
+    "answer_ar": "لا. الدياستاز **إنزيم** يُستعمل معالجةً مسبقة تهضم الغلايكوجين، فهو **شاهد** لا صبغة."
+   },
+   {
+    "en": "If a PAS-positive structure stays positive after diastase, is it glycogen?",
+    "ar": "إذا بقي تركيب `PAS` إيجابي بعد الدياستاز، هل هو غلايكوجين؟",
+    "answer_en": "No — the glycogen would have been digested. The remaining positivity is due to mucins or glycoproteins.",
+    "answer_ar": "لا — الغلايكوجين يكون قد هُضم. والإيجابية المتبقّية تعود إلى **الميوسينات أو البروتينات السكّرية**."
+   }
+  ],
+  "important": [
+   {
+    "en": "What is the principle of H&E, and what does each dye stain?",
+    "ar": "ما مبدأ `H&E`، وماذا تصبغ كلّ صبغة؟",
+    "answer_en": "H&E is the routine stain for visualising fundamental tissue structure. Principle: a combination of a basic dye (Haematoxylin) and an acidic dye (Eosin). Haematoxylin stains acidic components (like nuclear DNA) blue/purple. Eosin stains basic components (like cytoplasmic proteins and collagen) in varying shades of pink/red.",
+    "answer_ar": "`H&E` هو الصبغة الروتينية لإظهار بنية النسيج الأساسية. المبدأ: مزيج من صبغة قاعدية (الهيماتوكسلين) وصبغة حامضية (الإيوسين). الهيماتوكسلين يصبغ المكوّنات الحامضية (مثل `DNA` النواة) أزرق/بنفسجيًا، والإيوسين يصبغ المكوّنات القاعدية (مثل بروتينات السايتوبلازم والكولاجين) بدرجات من الوردي/الأحمر."
+   },
+   {
+    "en": "Write about Masson's Trichrome: purpose, colours and key applications.",
+    "ar": "اكتب عن ملوّن ماسون الثلاثي: الغرض والألوان والتطبيقات المهمّة.",
+    "answer_en": "The classic stain for assessing fibrosis and distinguishing connective tissue from muscle. Purpose: to selectively stain collagen, providing a stark contrast with other tissue elements like muscle and cytoplasm. Collagen: blue or green (depending on the variant); Muscle fibres: red; Nuclei: dark brown/black. Key applications: essential for staging fibrosis in liver cirrhosis and kidney disease; crucial for distinguishing between tumours of muscle versus connective tissue origin.",
+    "answer_ar": "الصبغة التقليدية لتقييم التليّف وتمييز النسيج الضامّ عن العضلة. الغرض: تصبيغ الكولاجين انتقائيًا بتباين حادّ مع عناصر النسيج الأخرى كالعضلة والسايتوبلازم. الكولاجين: أزرق أو أخضر (حسب النسخة)؛ الألياف العضلية: أحمر؛ الأنوية: بنّي داكن/أسود. التطبيقات: أساسية لتحديد مرحلة التليّف في تشمّع الكبد وأمراض الكلية، وحاسمة للتفريق بين الأورام ذات المنشأ العضلي والنسيج الضامّ."
+   },
+   {
+    "en": "Write about Van Gieson's stain and its colours.",
+    "ar": "اكتب عن صبغة فان غيسون وألوانها.",
+    "answer_en": "A rapid and effective differential stain producing a vibrant contrast. Purpose: similar to Masson's Trichrome, it differentiates collagen from muscle and other tissues. Collagen: red; Muscle & cytoplasm: yellow; Nuclei: black/brown.",
+    "answer_ar": "صبغة تفريقية سريعة وفعّالة تعطي تباينًا زاهيًا. الغرض: شبيهة بملوّن ماسون الثلاثي، تفرّق الكولاجين عن العضلة وبقيّة الأنسجة. الكولاجين: أحمر؛ العضلة والسايتوبلازم: أصفر؛ الأنوية: أسود/بنّي."
+   },
+   {
+    "en": "Write about the stains for reticular fibres.",
+    "ar": "اكتب عن صبغات الألياف الشبكية.",
+    "answer_en": "Using silver to unveil the fine supportive meshwork of organs. Stain type: silver impregnation stains (e.g., Gomori's, Wilder's). Key applications: assessing the delicate architecture of the liver, lymph nodes, and spleen; crucial for identifying basement membranes. Reticular fibres appear black.",
+    "answer_ar": "استعمال الفضّة لكشف الشبكة الداعمة الدقيقة في الأعضاء. نوع الصبغة: صبغات التشرّب بالفضّة (مثل غوموري ووايلدر). التطبيقات: تقييم البنية الدقيقة للكبد والعقد اللمفية والطحال، وحاسمة في تحديد الأغشية القاعدية. والألياف الشبكية تظهر سوداء."
+   },
+   {
+    "en": "Write about the stains for elastic fibres.",
+    "ar": "اكتب عن صبغات الألياف المرنة.",
+    "answer_en": "Identifying the resilient fibres critical to the function of dynamic tissues. Primary stains: Verhoeff-Van Gieson (WO) — elastic fibres stain black/blue-black, with collagen counterstained red and other tissues yellow; Orcein or Resorcin-Fuchsin — elastic fibres stain brown or dark purple. Key applications: studying the integrity of blood vessels in conditions like aortic aneurysms and atherosclerosis; assessing tissues in the lungs and skin.",
+    "answer_ar": "تحديد الألياف المرنة الحاسمة لوظيفة الأنسجة المتحرّكة. الصبغات الأساسية: فيرهوف–فان غيسون (`WO`، والمتعارف عليه `VVG`) — الألياف المرنة أسود/أسود مزرق، مع تصبيغ مضادّ للكولاجين بالأحمر ولبقيّة الأنسجة بالأصفر؛ والأورسين أو الريزورسين–فوكسين — الألياف المرنة بنّية أو بنفسجية داكنة. التطبيقات: دراسة سلامة الأوعية الدموية في حالات مثل أمهات الدم الأبهرية والتصلّب العصيدي، وتقييم أنسجة الرئتين والجلد."
+   },
+   {
+    "en": "Write about PAS and the diastase control (PAS-D).",
+    "ar": "اكتب عن `PAS` وشاهد الدياستاز (`PAS-D`).",
+    "answer_en": "The broad-spectrum carbohydrate stain: Periodic Acid-Schiff (PAS). The essential tool for identifying glycogen, neutral mucins, and basement membranes. The Diastase Control (PAS-D): a crucial diagnostic step — pre-treatment with the diastase enzyme digests glycogen, so any remaining PAS-positive staining is therefore due to mucins or glycoproteins. Key applications: liver (glycogen stores), kidney (glomerular basement membranes), intestine (goblet cell mucins).",
+    "answer_ar": "صبغة الكربوهيدرات واسعة الطيف: حمض البيريوديك–شيف (`PAS`). وهي الأداة الأساسية لتحديد الغلايكوجين والميوسينات المتعادلة والأغشية القاعدية. شاهد الدياستاز (`PAS-D`): خطوة تشخيصية حاسمة — المعالجة المسبقة بإنزيم الدياستاز تهضم الغلايكوجين، فأيّ تصبيغ `PAS` إيجابي متبقٍّ يعود إلى الميوسينات أو البروتينات السكّرية. التطبيقات: الكبد (مخازن الغلايكوجين)، والكلية (الأغشية القاعدية الكبيبية)، والأمعاء (ميوسينات الخلايا الكأسية)."
+   }
+  ]
+ }
+}
