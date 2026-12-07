@@ -1,0 +1,2194 @@
+{
+ "meta": {
+  "subject_en": "Human Genetics",
+  "subject_ar": "الوراثة البشرية",
+  "short_ar": "وراثة",
+  "unit_label": "LAB",
+  "kind": "Laboratories — عملي",
+  "stage": "The third stage — الثالثة",
+  "instructor": "م.م. نور م. فاضل",
+  "unit_en": "Lab 7",
+  "unit_ar": "العملي 7",
+  "unit_no": "7",
+  "title_en": "Sex linked inheritance",
+  "title_ar": "الوراثة المرتبطة بالجنس",
+  "file_name": "BIOS - وراثة عملي المحاضرة السابعة"
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "en": "Sex linked inheritance",
+   "ar": "الوراثة المرتبطة بالجنس"
+  },
+  {
+   "t": "card",
+   "en": "**Sex linked inheritance**: A genetic trait, having to do with the X and Y sex chromosomes. Genes that are carried by either sex chromosome are said to be sex linked. The inheritance of a trait that is determined by a gene located on sex chromosome, i.e., X and Y chromosome.",
+   "ar": "**الوراثة المرتبطة بالجنس**: صفة وراثية لها علاقة بالكروموسومين الجنسيين `X` و`Y`. والجينات التي يحملها أيّ من الكروموسومين الجنسيين يُقال عنها إنّها **مرتبطة بالجنس**. وهي وراثة صفة يحدّدها جين يقع على كروموسوم جنسي، أي الكروموسوم `X` أو `Y`."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Genes that control body characters are located on X chromosomes, are called as X-linked gene.",
+    "The phenotypes controlled by X-linked genes are called X-linked characters and inheritance is called X-linked inheritance, e.g. Hemophilia, Color blindness, etc.",
+    "Genes that control body characters are located on Y chromosomes, are called as Y-linked gene.",
+    "The phenotypes controlled by Y-linked genes are called Y-linked characters and inheritance is called Y-linked inheritance, e.g. Hypertrichosis."
+   ],
+   "list_ar": [
+    "الجينات التي تتحكّم في صفات الجسم وتقع على الكروموسوم `X` تُسمّى **الجين المرتبط بـ`X`**.",
+    "والطُّرُز الظاهرية التي تتحكّم فيها الجينات المرتبطة بـ`X` تُسمّى **الصفات المرتبطة بـ`X`**، وتُسمّى وراثتها **الوراثة المرتبطة بـ`X`**، ومثالها **الهيموفيليا** و**عمى الألوان** وغيرهما.",
+    "والجينات التي تتحكّم في صفات الجسم وتقع على الكروموسوم `Y` تُسمّى **الجين المرتبط بـ`Y`**.",
+    "والطُّرُز الظاهرية التي تتحكّم فيها الجينات المرتبطة بـ`Y` تُسمّى **الصفات المرتبطة بـ`Y`**، وتُسمّى وراثتها **الوراثة المرتبطة بـ`Y`**، ومثالها **كثرة الشعر** (`Hypertrichosis`)."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The four bullets are written in the source with a comma where a relative pronoun is meant — “Genes that control body characters are located on X chromosomes, **are called as** X-linked gene” — and the meaning is: genes that control body characters **and are** located on the X chromosome are called X-linked genes. The same wording is repeated for the Y chromosome.",
+   "ar": "البنود الأربعة مكتوبة في المصدر بفاصلة في موضع الاسم الموصول — «`are called as`» — والمقصود: الجينات التي تتحكّم في صفات الجسم **وتقع** على الكروموسوم `X` تُسمّى جينات مرتبطة بـ`X`. والصياغة نفسها مكرّرة مع الكروموسوم `Y`.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Color Vision Deficiency (CVD) or Color Blindness",
+   "ar": "قصور رؤية الألوان أو عمى الألوان"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Color blind individual cannot distinguish between red and green color.",
+    "Red blindness is called protonopia and green blindness is called deutronopia.",
+    "Color blindness is a recessive character caused by gene cc located on X chromosome.",
+    "Normal person contain genes AA or Aa or A alone (Male & Female).",
+    "Since it is X-linked, male possess only one gene, i.e., male is hemizygote for color blindness."
+   ],
+   "list_ar": [
+    "الشخص المصاب بعمى الألوان **لا يستطيع التمييز بين اللونين الأحمر والأخضر**.",
+    "ويُسمّى **عمى الأحمر** `protonopia` و**عمى الأخضر** `deutronopia`.",
+    "وعمى الألوان **صفة متنحّية** يسبّبها الجين `cc` الواقع على الكروموسوم `X`.",
+    "أمّا الشخص الطبيعي فيحمل الجينات `AA` أو `Aa` أو `A` وحده (الذكر والأنثى).",
+    "ولأنّها مرتبطة بـ`X`، فإنّ الذكر يملك **جينًا واحدًا فقط**، أي أنّه **أحادي الزيجوت** (`hemizygote`) لعمى الألوان."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "Two spellings and one symbol to watch. The names are printed “**protonopia**” and “**deutronopia**”; the standard spellings are **__protanopia__** (red blindness) and **__deuteranopia__** (green blindness). And “caused by gene **cc**” names the **genotype**, not the gene: the gene is `c`, and `cc` is the colour-blind genotype of a female. The lecture then writes the normal allele as **A** (`AA`, `Aa`, `A`) although the colour-blind allele was called `c`, so the two letters in these lines do not belong to one pair; the table below drops the letters altogether and marks the carrier chromosome as `Xᶜ`.",
+   "ar": "إملاءان ورمزٌ ينبغي الانتباه إليها. الاسمان مطبوعان «`protonopia`» و«`deutronopia`»، والإملاء القياسي **`protanopia`** (عمى الأحمر) و**`deuteranopia`** (عمى الأخضر). وقولُه «`caused by gene cc`» يسمّي **الطراز الوراثي** لا الجين: فالجين هو `c`، و`cc` هو طراز الأنثى المصابة. ثمّ تكتب المحاضرة الأليل الطبيعي بحرف **`A`** (`AA` و`Aa` و`A`) مع أنّ أليل عمى الألوان سُمّي `c`، فالحرفان في هذين السطرين ليسا من زوج واحد؛ والجدول أدناه يترك الحروف أصلًا ويضع العلامة على الكروموسوم نفسه `Xᶜ`.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "Color vision deficiency gene is X-linked and recessive.",
+   "ar": "جين قصور رؤية الألوان **مرتبط بـ`X` ومتنحٍّ**."
+  },
+  {
+   "t": "table",
+   "style": "summary",
+   "label_en": "Genotype and phenotype in colour blindness",
+   "label_ar": "الطراز الوراثي والطراز الظاهري في عمى الألوان",
+   "head": [
+    [
+     "Genotype",
+     "الطراز الوراثي"
+    ],
+    [
+     "Phenotype",
+     "الطراز الظاهري"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "widths": [
+    "32%",
+    "68%"
+   ],
+   "rows": [
+    [
+     "`X X`",
+     [
+      "Female with normal vision",
+      "أنثى سليمة البصر"
+     ]
+    ],
+    [
+     "`Xᶜ X`",
+     [
+      "Carrier female with normal vision",
+      "أنثى حاملة سليمة البصر"
+     ]
+    ],
+    [
+     "`Xᶜ Xᶜ`",
+     [
+      "Color blind female",
+      "أنثى مصابة بعمى الألوان"
+     ]
+    ],
+    [
+     "`X Y`",
+     [
+      "Male with normal vision",
+      "ذكر سليم البصر"
+     ]
+    ],
+    [
+     "`Xᶜ Y`",
+     [
+      "Color blind male",
+      "ذكر مصاب بعمى الألوان"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "note",
+   "en": "In the source this list is not a drawn table: it is two columns of **aligned text** under the words “Genotype” and “Phenotype”. It is set as a table here so that each genotype stays beside its phenotype; no entry has been changed. The letter `c` is printed in the source as a **raised** letter on the X — `Xᶜ` — which marks the X chromosome that carries the colour-blindness allele; a plain X carries the normal allele.",
+   "ar": "هذه القائمة في المصدر **ليست جدولًا مرسومًا**، وإنّما عمودان من **النصّ المحاذى** تحت كلمتَي «`Genotype`» و«`Phenotype`». ووُضعت هنا جدولًا ليبقى كلّ طراز وراثي بإزاء طرازه الظاهري، ولم يُغيَّر أيّ محتوى. والحرف `c` مطبوع في المصدر **مرفوعًا** فوق الـ`X` — `Xᶜ` — وهو يدلّ على الكروموسوم `X` الحامل لأليل عمى الألوان، أمّا الـ`X` المجرّدة فتحمل الأليل الطبيعي.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The table is the whole rule of an X-linked recessive trait: a **female** needs the allele **twice** (`Xᶜ Xᶜ`) to show it, and with one copy (`Xᶜ X`) she is a **carrier** with normal vision. A **male** has one X only, so a single `Xᶜ` makes him colour blind — this is what the lecture means by calling him a **hemizygote**.",
+   "ar": "الجدول يجمع قاعدة الصفة المتنحّية المرتبطة بـ`X` كلّها: فالأنثى تحتاج الأليل **مرّتين** (`Xᶜ Xᶜ`) حتى تُظهر الصفة، وبنسخة واحدة (`Xᶜ X`) تكون **حاملة** سليمة البصر. أمّا الذكر فليس عنده إلّا `X` واحدة، فيكفيه `Xᶜ` واحد ليكون مصابًا — وهذا ما تعنيه المحاضرة بوصفه **أحادي الزيجوت**.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Hemophilia",
+   "ar": "الهيموفيليا (الناعور)"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "It is known as Bleeder’s disease due to delayed blood clotting.",
+    "Delayed clotting is because of the absence of antihemophilic globulin.",
+    "In normal healthy individual, blood clots in 2 – 8 min but in hemophiliac individual, it is delayed for 20 min to 24 h resulting in continuous bleeding from the wound",
+    "It is a sex-linked recessive character caused by recessive gene represented as hh and normal condition is due to dominant gene H."
+   ],
+   "list_ar": [
+    "تُعرف بـ**داء النزّافين** (`Bleeder’s disease`) بسبب **تأخّر تخثّر الدم**.",
+    "وتأخّر التخثّر سببه **غياب الغلوبيولين المضادّ للهيموفيليا** (`antihemophilic globulin`).",
+    "ففي الشخص السليم يتخثّر الدم خلال **`2 – 8` دقائق**، أمّا في المصاب بالهيموفيليا فيتأخّر من **20 دقيقة إلى 24 ساعة**، فينتج عن ذلك **نزف مستمرّ من الجرح**.",
+    "وهي **صفة متنحّية مرتبطة بالجنس** يسبّبها جين متنحٍّ يُرمز له بـ`hh`، والحالة الطبيعية سببها الجين السائد `H`."
+   ],
+   "_ff": 1
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "It is also X-linked and therefore male is hemizygote follows criss-cross inheritance."
+   ],
+   "list_ar": [
+    "وهي كذلك **مرتبطة بـ`X`**، ولذلك يكون الذكر **أحادي الزيجوت**، وتتبع **الوراثة المتصالبة** (`criss‑cross inheritance`)."
+   ],
+   "start": 5,
+   "_ff": 1
+  },
+  {
+   "t": "note",
+   "en": "Here too “recessive gene represented as **hh**” names the **genotype**: the recessive allele is `h` and `hh` is the genotype of an affected female, while an affected male is `Xʰ Y`. **Criss-cross inheritance** is the pattern the lecture names twice: the father passes his X to his **daughters** and the mother passes an X to her **sons**, so the trait of a father appears in his grandsons through his daughters.",
+   "ar": "هنا أيضًا قولُه «`represented as hh`» يسمّي **الطراز الوراثي**: فالأليل المتنحّي `h`، و`hh` طراز الأنثى المصابة، أمّا الذكر المصاب فطرازه `Xʰ Y`. و**الوراثة المتصالبة** هي النمط الذي تسمّيه المحاضرة مرّتين: الأب يُورث الـ`X` **لبناته**، والأمّ تُورث `X` **لأبنائها**، فتظهر صفة الأب في أحفاده من بناته.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Questions",
+   "ar": "الأسئلة"
+  },
+  {
+   "t": "note",
+   "en": "The lecture ends with six questions. **Q1** is answered in its own text; **Q2 to Q6 are given with no answers**, so each of them is followed by a block headed “BIOS solution”. These solutions are **our own working**, not part of the source, and they use nothing but the lecture's own rules: the colour-blindness and haemophilia alleles are X-linked and recessive, and a male is a hemizygote.",
+   "ar": "تنتهي المحاضرة بستّة أسئلة. **السؤال 1** مُجاب عنه في نصّه؛ أمّا **الأسئلة 2 إلى 6 فبلا أجوبة**، فأُتبع كلّ واحد منها بكتلة عنوانها «حلّ بايوس». وهذه الحلول **من عملنا نحن** لا من المصدر، ولم نستعمل فيها غير قواعد المحاضرة نفسها: أليلا عمى الألوان والهيموفيليا مرتبطان بـ`X` ومتنحّيان، والذكر أحادي الزيجوت.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q1",
+   "ar": "السؤال 1"
+  },
+  {
+   "t": "card",
+   "en": "**Q 1- (i)** Marriage between color-blind man and normal vision woman. When color-blind man marries with a normal vision woman, then they will produce normal vision male and female individuals in F1. The marriage between a F1 normal vision woman and normal vision male will produce in F2 two normal vision female, one normal vision male and one color-blind male.",
+   "ar": "**س1، الفرع `(i)`** زواج بين **رجل مصاب بعمى الألوان** و**امرأة سليمة البصر**. فعندما يتزوّج رجل مصاب بعمى الألوان من امرأة سليمة البصر يُنتجان في الجيل `F1` **ذكورًا وإناثًا سليمي البصر**. وزواج **امرأة سليمة البصر من `F1`** من **رجل سليم البصر** يُنتج في الجيل `F2`: **أنثيين سليمتَي البصر، وذكرًا سليم البصر، وذكرًا مصابًا بعمى الألوان**."
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`X`",
+    "`X`"
+   ],
+   "rows": [
+    [
+     "`Xᶜ`",
+     "`XᶜX`",
+     "`XᶜX`"
+    ],
+    [
+     "`Y`",
+     "`XY`",
+     "`XY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "F1: colour-blind man Xᶜ Y × normal woman X X",
+   "label_ar": "الجيل `F1`: رجل مصاب `Xᶜ Y` × امرأة سليمة `X X`"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`X`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xᶜ`",
+     "`XᶜX`",
+     "`XᶜY`"
+    ],
+    [
+     "`X`",
+     "`XX`",
+     "`XY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "F2: carrier woman Xᶜ X × normal man X Y",
+   "label_ar": "الجيل `F2`: امرأة حاملة `Xᶜ X` × رجل سليم `X Y`"
+  },
+  {
+   "t": "note",
+   "en": "The two squares show what the lecture states in words. In F1 the daughters are `Xᶜ X` — carriers with normal vision — and the sons are `X Y`, normal; so every F1 individual has normal vision. When the F1 carrier woman marries a normal man, the F2 is `X X` and `Xᶜ X` (two females with normal vision), `X Y` (one normal male) and `Xᶜ Y` (one colour-blind male). This is criss-cross inheritance: the allele of the grandfather reappears in his grandson through his daughter.",
+   "ar": "المربّعان يُظهران ما قالته المحاضرة بالكلام. ففي `F1` تكون البنات `Xᶜ X` — حاملات سليمات البصر — والأبناء `X Y` سليمون؛ فكلّ أفراد `F1` سليمو البصر. وحين تتزوّج المرأة الحاملة من `F1` رجلًا سليمًا يكون `F2`: `X X` و`Xᶜ X` (أنثيان سليمتا البصر)، و`X Y` (ذكر سليم)، و`Xᶜ Y` (ذكر مصاب). وهذه هي **الوراثة المتصالبة**: أليل الجدّ يعود للظهور في حفيده عن طريق ابنته.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The question is numbered “Q 1- **(i)**” in the source, but no part (ii) follows it.",
+   "ar": "السؤال مرقّم في المصدر «`Q 1‑ (i)`»، لكن لا يوجد بعده جزء (`ii`).",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q2",
+   "ar": "السؤال 2"
+  },
+  {
+   "t": "card",
+   "en": "**Q2-** If red eye male fruit fly Drosophila (`XᴿY`) crosses with white-eyed female fruit fly (`XʳXʳ`), then what will be genotypes and phenotypic ratio of their offspring?",
+   "ar": "**س2-** إذا هُجِّن **ذكر ذبابة الفاكهة الأحمر العين** (`XᴿY`) مع **أنثى ذبابة فاكهة بيضاء العين** (`XʳXʳ`)، فما **الطُّرُز الوراثية والنسبة الظاهرية** لنسلهما؟"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xʳ`",
+    "`Xʳ`"
+   ],
+   "rows": [
+    [
+     "`Xᴿ`",
+     "`XᴿXʳ`",
+     "`XᴿXʳ`"
+    ],
+    [
+     "`Y`",
+     "`XʳY`",
+     "`XʳY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q2: XᴿY × XʳXʳ",
+   "label_ar": "س2: `XᴿY` × `XʳXʳ`"
+  },
+  {
+   "t": "note",
+   "en": "The father gives `Xᴿ` to every daughter and `Y` to every son; the mother gives `Xʳ` to all. The genotypes are 1 `XᴿXʳ` : 1 `XʳY`, that is **all the females `XᴿXʳ` and all the males `XʳY`**. In the phenotype every female is **red-eyed** (red is dominant) and every male is **white-eyed**, a ratio of **1 red-eyed female : 1 white-eyed male**, or 50% red to 50% white. This is criss-cross inheritance again: the daughters take the father's eye colour and the sons the mother's.",
+   "ar": "الأب يُعطي `Xᴿ` لكلّ بنت و`Y` لكلّ ابن، والأمّ تُعطي `Xʳ` للجميع. فالطُّرُز `1 XᴿXʳ` : `1 XʳY`، أي أنّ **كلّ الإناث `XᴿXʳ` وكلّ الذكور `XʳY`**. وفي الطراز الظاهري تكون كلّ أنثى **حمراء العين** (لأنّ الأحمر سائد) وكلّ ذكر **أبيض العين**، فالنسبة **`1` أنثى حمراء : `1` ذكر أبيض**، أي `50%` أحمر و`50%` أبيض. وهذه هي الوراثة المتصالبة مرّة أخرى: البنات يأخذن لون عين الأب والأبناء لون عين الأمّ.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q3",
+   "ar": "السؤال 3"
+  },
+  {
+   "t": "card",
+   "en": "**Q3-** A female Drosophila of unknown genotype was crossed with a white-eyed male fly of genotype (`XʳY`). Half of the male and half of the female offspring were red-eyed, and half of the male and half of the female offspring were white eyed. What was the genotype of? the female fly?",
+   "ar": "**س3-** هُجِّنت **أنثى ذبابة فاكهة مجهولة الطراز** مع **ذكر أبيض العين** طرازه (`XʳY`). فكان **نصف الذكور ونصف الإناث** في النسل **حمر العيون**، و**نصف الذكور ونصف الإناث** **بيض العيون**. فما طراز الأنثى الوراثي؟"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "a. `XᴿY`",
+    "b. `XᴿXᴿ`",
+    "C. `XʳY`",
+    "d. `XᴿXʳ`"
+   ],
+   "list_ar": [
+    "أ. `XᴿY`",
+    "ب. `XᴿXᴿ`",
+    "ج. `XʳY`",
+    "د. `XᴿXʳ`"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xʳ`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xᴿ`",
+     "`XᴿXʳ`",
+     "`XᴿY`"
+    ],
+    [
+     "`Xʳ`",
+     "`XʳXʳ`",
+     "`XʳY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q3: XᴿXʳ × XʳY",
+   "label_ar": "س3: `XᴿXʳ` × `XʳY`"
+  },
+  {
+   "t": "note",
+   "en": "The answer is **d — `XᴿXʳ`**. A heterozygous female gives `Xᴿ` to half her offspring and `Xʳ` to the other half, so the daughters are half `XᴿXʳ` (red) and half `XʳXʳ` (white), and the sons are half `XᴿY` (red) and half `XʳY` (white) — exactly the result described. A `XᴿXᴿ` female (option b) would give **all** red-eyed offspring, and options a and C are **male** genotypes, which cannot belong to a female fly.",
+   "ar": "الجواب **د — `XᴿXʳ`**. فالأنثى المتغايرة تُعطي `Xᴿ` لنصف نسلها و`Xʳ` للنصف الآخر، فتكون البنات نصفهنّ `XᴿXʳ` (حمر) ونصفهنّ `XʳXʳ` (بيض)، والأبناء نصفهم `XᴿY` (حمر) ونصفهم `XʳY` (بيض) — وهو عين ما وُصف. أمّا الأنثى `XᴿXᴿ` (الخيار ب) فتُعطي نسلًا **كلّه أحمر العين**، والخياران أ وج **طرازان ذكريان** لا يصحّان لأنثى.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "Options **a** (`XᴿY`) and **C** (`XʳY`) carry a Y chromosome, so they are the genotypes of **males**, although the question asks for the genotype of a **female** fly. The last sentence also carries a **question mark in its middle** — “the genotype **of?** the female fly?” — where the line simply breaks in the file; the option letters are printed a, b, **C**, d, with the third one capital; and the second option is followed by two stray marks in the file.",
+   "ar": "الخياران **أ** (`XᴿY`) و**ج** (`XʳY`) يحملان كروموسوم `Y`، فهما طرازا **ذكرين**، مع أنّ السؤال يطلب طراز **أنثى**. وفي الجملة الأخيرة كذلك **علامة استفهام في وسطها** — «`the genotype of?`» — في موضع انكسار السطر في الملف؛ وطُبعت حروف الخيارات `a` و`b` و**`C`** و`d`، الثالث بحرف كبير؛ وبعد الخيار الثاني علامتان زائدتان في الملف.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q4",
+   "ar": "السؤال 4"
+  },
+  {
+   "t": "card",
+   "en": "**Q4.** Hemophilia in humans is due to an X-chromosome mutation. What will be the results of mating between a normal (non-carrier) female and a hemophiliac male?",
+   "ar": "**س4.** الهيموفيليا في الإنسان سببها **طفرة في الكروموسوم `X`**. فما نتائج التزاوج بين **أنثى طبيعية (غير حاملة)** و**ذكر مصاب بالهيموفيليا**؟"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xʰ`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xᴴ`",
+     "`XᴴXʰ`",
+     "`XᴴY`"
+    ],
+    [
+     "`Xᴴ`",
+     "`XᴴXʰ`",
+     "`XᴴY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q4: normal non-carrier female XᴴXᴴ × hemophiliac male XʰY",
+   "label_ar": "س4: أنثى طبيعية غير حاملة `XᴴXᴴ` × ذكر مصاب `XʰY`"
+  },
+  {
+   "t": "note",
+   "en": "The mother gives `Xᴴ` to every child and the father gives `Xʰ` to his daughters and `Y` to his sons. So every daughter is `Xᴴ Xʰ` — **normal but a carrier** — and every son is `Xᴴ Y`, **normal and not a carrier**, since his X comes from the mother. **No child is a haemophiliac**, yet the disease can reappear in the next generation through the daughters: this is the criss-cross pattern the lecture mentions.",
+   "ar": "الأمّ تُعطي `Xᴴ` لكلّ ولد، والأب يُعطي `Xʰ` لبناته و`Y` لأبنائه. فكلّ بنت `Xᴴ Xʰ` — **طبيعية لكنّها حاملة** — وكلّ ابن `Xᴴ Y`، **طبيعي وغير حامل**، لأنّ كروموسوم `X` عنده من الأمّ. فـ**لا يُصاب أيّ ولد بالمرض**، لكنّه قد يعود في الجيل التالي عن طريق البنات: وهذا هو النمط المتصالب الذي تذكره المحاضرة.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q5",
+   "ar": "السؤال 5"
+  },
+  {
+   "t": "card",
+   "en": "**Q5-** A sex – linked recessive gene (c) produces red – green color blindness in human. a normal woman whose father was color blind marries a color blind man.",
+   "ar": "**س5-** جين **متنحٍّ مرتبط بالجنس** (`c`) يُحدث **عمى الألوان الأحمر–الأخضر** في الإنسان. وامرأة **سليمة البصر كان أبوها مصابًا بعمى الألوان** تزوّجت **رجلًا مصابًا بعمى الألوان**."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "a. what genotypes are possible for the mother of the color blind man?",
+    "b. what are the chances that the first child from this marriage will be a color blind boy?",
+    "c. of all the girls produced by these parents, what percentage in expected to be color blind?",
+    "d. of all the children (sex unspecified) from these parents, what proportion is expected to be normal."
+   ],
+   "list_ar": [
+    "أ. ما **الطُّرُز الوراثية الممكنة لأمّ الرجل المصاب** بعمى الألوان؟",
+    "ب. ما **احتمال أن يكون الطفل الأوّل** من هذا الزواج **ولدًا مصابًا** بعمى الألوان؟",
+    "ج. من **مجموع البنات** الناتجات من هذين الأبوين، ما **النسبة المئوية** المتوقّعة للمصابات بعمى الألوان؟",
+    "د. من **مجموع الأولاد** (بلا تحديد الجنس)، ما **النسبة** المتوقّعة أن تكون **سليمة**؟"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xᶜ`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xᶜ`",
+     "`XᶜXᶜ`",
+     "`XᶜY`"
+    ],
+    [
+     "`X`",
+     "`XᶜX`",
+     "`XY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q5: carrier woman Xᶜ X × colour-blind man Xᶜ Y",
+   "label_ar": "س5: امرأة حاملة `Xᶜ X` × رجل مصاب `Xᶜ Y`"
+  },
+  {
+   "t": "note",
+   "en": "**First the parents.** The woman has normal vision, so she is not `Xᶜ Xᶜ`; but her father was colour blind (`Xᶜ Y`) and a father gives his X to every daughter, so she must carry his `Xᶜ`: she is `Xᶜ X`, a carrier. The husband is `Xᶜ Y`. The square above is their cross.",
+   "ar": "**أوّلًا الأبوان.** المرأة سليمة البصر فهي ليست `Xᶜ Xᶜ`؛ لكنّ أباها كان مصابًا (`Xᶜ Y`)، والأب يُعطي كروموسوم `X` لكلّ بنت، فلا بدّ أنّها تحمل `Xᶜ` منه: فهي `Xᶜ X` حاملة. والزوج `Xᶜ Y`. والمربّع أعلاه هو تهجينهما.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**BIOS solution — the four parts**:",
+   "ar": "**حلّ بايوس — الأجزاء الأربعة**:",
+   "list_en": [
+    "**a.** The colour-blind man is `Xᶜ Y`, and his single X came from his mother, so she carries at least one `Xᶜ`: she is either `Xᶜ X` (a carrier with normal vision) or `Xᶜ Xᶜ` (colour blind).",
+    "**b.** The four equally likely children are `Xᶜ Xᶜ`, `Xᶜ X`, `Xᶜ Y` and `X Y`. The colour-blind boy is `Xᶜ Y`, one of the four, so the chance is **1/4 = 25%**.",
+    "**c.** The girls are `Xᶜ Xᶜ` and `Xᶜ X`; the first is colour blind and the second is a carrier with normal vision, so **50% of the girls** are expected to be colour blind.",
+    "**d.** Of the four children, `Xᶜ X` (a carrier girl with normal vision) and `X Y` (a normal boy) have normal vision, so **1/2 of all the children** are expected to be normal."
+   ],
+   "list_ar": [
+    "**أ.** الرجل المصاب `Xᶜ Y`، وكروموسوم `X` الوحيد عنده جاءه من أمّه، فهي تحمل `Xᶜ` واحدًا على الأقلّ: فهي إمّا `Xᶜ X` (حاملة سليمة البصر) أو `Xᶜ Xᶜ` (مصابة).",
+    "**ب.** الأولاد الأربعة المتساوو الاحتمال هم `Xᶜ Xᶜ` و`Xᶜ X` و`Xᶜ Y` و`X Y`. والولد المصاب هو `Xᶜ Y`، واحد من أربعة، فالاحتمال **`1/4` = `25%`**.",
+    "**ج.** البنتان `Xᶜ Xᶜ` و`Xᶜ X`؛ الأولى مصابة والثانية حاملة سليمة البصر، فالمتوقّع أن تكون **`50%` من البنات** مصابات بعمى الألوان.",
+    "**د.** من الأولاد الأربعة، `Xᶜ X` (بنت حاملة سليمة البصر) و`X Y` (ولد سليم) سليما البصر، فالمتوقّع أن يكون **`1/2` من مجموع الأولاد** سليمًا."
+   ]
+  },
+  {
+   "t": "note",
+   "en": "In part (c) the source prints “what percentage **in** expected to be color blind”, where the word meant is **is**.",
+   "ar": "في الجزء (ج) طُبع في المصدر «`percentage in expected`»، والكلمة المقصودة **`is`** لا **`in`**.",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Q6",
+   "ar": "السؤال 6"
+  },
+  {
+   "t": "card",
+   "en": "**Q6 -** In Drosophila, the gene for white eye color is X-linked and recessive to another X-linked, dominant gene for red-eye color. It is discovered by Morgan in 1910. Following crosses between white eyed and red eyed Drosophila will make clear the characteristic criss-cross inheritance of gene for white eyed color in it:",
+   "ar": "**س6 -** في **ذبابة الفاكهة** يكون جين **لون العين الأبيض** مرتبطًا بـ`X` ومتنحّيًا أمام جين آخر مرتبط بـ`X` **سائد للون العين الأحمر**. وقد اكتشف ذلك **مورغان سنة 1910**. والتهجينان الآتيان بين الذباب الأبيض العين والأحمر العين يوضّحان **الوراثة المتصالبة** المميّزة لجين اللون الأبيض فيها:"
+  },
+  {
+   "t": "card",
+   "en": "**(a) Red eyed female × White eyed male** If a wild red eyed female Drosophila is crossed with a mutant white eyed male Drosophila, all the F1 individuals irrespective of their sex have red eyes.",
+   "ar": "**(أ) أنثى حمراء العين × ذكر أبيض العين**: إذا هُجِّنت **أنثى برّية حمراء العين** مع **ذكر طافر أبيض العين**، كانت كلّ أفراد `F1` **حمراء العيون** بغضّ النظر عن جنسها."
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xʳ`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xᴿ`",
+     "`XᴿXʳ`",
+     "`XᴿY`"
+    ],
+    [
+     "`Xᴿ`",
+     "`XᴿXʳ`",
+     "`XᴿY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q6 (a): XᴿXᴿ × XʳY",
+   "label_ar": "س6 (أ): `XᴿXᴿ` × `XʳY`"
+  },
+  {
+   "t": "note",
+   "en": "The wild red-eyed female is `XᴿXᴿ` and the mutant male is `XʳY`. The daughters are `XᴿXʳ` and the sons `XᴿY`, so **all the F1 are red-eyed**, as the lecture says; the daughters carry the white allele without showing it.",
+   "ar": "الأنثى البرّية الحمراء `XᴿXᴿ` والذكر الطافر `XʳY`. فالبنات `XᴿXʳ` والأبناء `XᴿY`، فيكون **كلّ `F1` أحمر العين** كما تقول المحاضرة؛ والبنات يحملن أليل الأبيض من غير أن يُظهرنه.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**(b) White eyed female × Red eyed male**. When a white eyed female Drosophila is crossed with a red eyed male Drosophila, all the female individuals in the F1 generation are red eyed.",
+   "ar": "**(ب) أنثى بيضاء العين × ذكر أحمر العين**: إذا هُجِّنت **أنثى بيضاء العين** مع **ذكر أحمر العين**، كانت كلّ **الإناث** في الجيل `F1` **حمراء العيون**."
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Gametes",
+     "الأمشاج"
+    ],
+    "`Xᴿ`",
+    "`Y`"
+   ],
+   "rows": [
+    [
+     "`Xʳ`",
+     "`XᴿXʳ`",
+     "`XʳY`"
+    ],
+    [
+     "`Xʳ`",
+     "`XᴿXʳ`",
+     "`XʳY`"
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "style": "summary",
+   "widths": [
+    "44%",
+    "29%",
+    "29%"
+   ],
+   "label_en": "Q6 (b): XʳXʳ × XᴿY",
+   "label_ar": "س6 (ب): `XʳXʳ` × `XᴿY`"
+  },
+  {
+   "t": "note",
+   "en": "The white-eyed female is `XʳXʳ` and the red-eyed male `XᴿY`. The daughters are `XᴿXʳ`, red-eyed as the lecture says; and the sons are `XʳY`, so **all the males of the F1 are white-eyed**. This is the criss-cross itself: the daughters take the father's colour and the sons the mother's.",
+   "ar": "الأنثى البيضاء `XʳXʳ` والذكر الأحمر `XᴿY`. فالبنات `XᴿXʳ` حمراء العيون كما تقول المحاضرة؛ والأبناء `XʳY`، فتكون **كلّ ذكور `F1` بيضاء العيون**. وهذا هو التصالب نفسه: البنات يأخذن لون الأب والأبناء لون الأمّ.",
+   "label": [
+    "BIOS solution",
+    "حلّ بايوس"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "The sentence of cross (b) stops at the females — “all the female individuals in the F1 generation are red eyed” — and **says nothing about the males**, although they are the whole point of the example: they are white-eyed, and that is what makes the inheritance “criss-cross”. Cross (a), by contrast, names both sexes (“irrespective of their sex”).",
+   "ar": "جملة التهجين (ب) تقف عند الإناث — فكلّهنّ «`are red eyed`» — و**لا تقول شيئًا عن الذكور**، مع أنّهم مقصود المثال كلّه: فهم بيض العيون، وهذا هو ما يجعل الوراثة «متصالبة». أمّا التهجين (أ) فقد ذكر الجنسين معًا («`irrespective of their sex`» أي مهما كان جنسهم).",
+   "label": [
+    "BIOS note",
+    "ملاحظة بايوس"
+   ]
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Sex linked inheritance — the definition",
+    "topic_ar": "الوراثة المرتبطة بالجنس — التعريف"
+   },
+   {
+    "en": "A sex-linked trait has to do with:",
+    "ar": "الصفة المرتبطة بالجنس لها علاقة بـ:",
+    "options": [
+     [
+      "The nucleolus",
+      "النوية"
+     ],
+     [
+      "The autosomes only",
+      "الكروموسومات الجسمية فقط"
+     ],
+     [
+      "The mitochondrial DNA",
+      "الحمض النووي للميتوكوندريا"
+     ],
+     [
+      "The X and Y sex chromosomes",
+      "الكروموسومين الجنسيين `X` و`Y`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Genes that are carried by either sex chromosome are said to be:",
+    "ar": "الجينات التي يحملها أيّ من الكروموسومين الجنسيين يُقال عنها إنّها:",
+    "options": [
+     [
+      "Sex limited",
+      "محدودة بالجنس"
+     ],
+     [
+      "Sex linked",
+      "مرتبطة بالجنس"
+     ],
+     [
+      "Sex influenced",
+      "متأثّرة بالجنس"
+     ],
+     [
+      "Autosomal",
+      "جسمية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Genes controlling body characters that are located on the X chromosome are called:",
+    "ar": "الجينات التي تتحكّم في صفات الجسم وتقع على الكروموسوم `X` تُسمّى:",
+    "options": [
+     [
+      "Autosomal genes",
+      "جينات جسمية"
+     ],
+     [
+      "Y-linked genes",
+      "جينات مرتبطة بـ`Y`"
+     ],
+     [
+      "X-linked genes",
+      "جينات مرتبطة بـ`X`"
+     ],
+     [
+      "Hemizygous genes",
+      "جينات أحادية الزيجوت"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The inheritance of phenotypes controlled by X-linked genes is called:",
+    "ar": "وراثة الطُّرُز الظاهرية التي تتحكّم فيها الجينات المرتبطة بـ`X` تُسمّى:",
+    "options": [
+     [
+      "X-linked inheritance",
+      "الوراثة المرتبطة بـ`X`"
+     ],
+     [
+      "Y-linked inheritance",
+      "الوراثة المرتبطة بـ`Y`"
+     ],
+     [
+      "Autosomal inheritance",
+      "الوراثة الجسمية"
+     ],
+     [
+      "Maternal inheritance",
+      "الوراثة الأمومية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The examples of X-linked characters given in the lecture are:",
+    "ar": "أمثلة الصفات المرتبطة بـ`X` المذكورة في المحاضرة:",
+    "options": [
+     [
+      "Hypertrichosis and hemophilia",
+      "كثرة الشعر والهيموفيليا"
+     ],
+     [
+      "Hemophilia and colour blindness",
+      "الهيموفيليا وعمى الألوان"
+     ],
+     [
+      "Hypertrichosis only",
+      "كثرة الشعر فقط"
+     ],
+     [
+      "Pattern baldness and colour blindness",
+      "الصلع النمطي وعمى الألوان"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The example of a Y-linked character given in the lecture is:",
+    "ar": "مثال الصفة المرتبطة بـ`Y` المذكور في المحاضرة:",
+    "options": [
+     [
+      "Hypertrichosis",
+      "كثرة الشعر `Hypertrichosis`"
+     ],
+     [
+      "Hemophilia",
+      "الهيموفيليا"
+     ],
+     [
+      "Colour blindness",
+      "عمى الألوان"
+     ],
+     [
+      "Albinism",
+      "المهق"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "A trait determined by a gene located on a sex chromosome is inherited by:",
+    "ar": "الصفة التي يحدّدها جين واقع على كروموسوم جنسي تُورَث بـ:",
+    "options": [
+     [
+      "Cytoplasmic inheritance",
+      "الوراثة السيتوبلازمية"
+     ],
+     [
+      "Sex limited inheritance",
+      "الوراثة المحدودة بالجنس"
+     ],
+     [
+      "Sex linked inheritance",
+      "الوراثة المرتبطة بالجنس"
+     ],
+     [
+      "Polygenic inheritance",
+      "الوراثة متعدّدة الجينات"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "topic_en": "Colour blindness",
+    "topic_ar": "عمى الألوان"
+   },
+   {
+    "en": "A colour blind individual cannot distinguish between:",
+    "ar": "المصاب بعمى الألوان لا يستطيع التمييز بين:",
+    "options": [
+     [
+      "Red and blue colour",
+      "اللونين الأحمر والأزرق"
+     ],
+     [
+      "Blue and yellow colour",
+      "اللونين الأزرق والأصفر"
+     ],
+     [
+      "Black and white",
+      "الأسود والأبيض"
+     ],
+     [
+      "Red and green colour",
+      "اللونين الأحمر والأخضر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Red blindness is called:",
+    "ar": "عمى الأحمر يُسمّى:",
+    "options": [
+     [
+      "Hemizygosis",
+      "`hemizygosis`"
+     ],
+     [
+      "Deutronopia",
+      "`deutronopia`"
+     ],
+     [
+      "Hypertrichosis",
+      "`Hypertrichosis`"
+     ],
+     [
+      "Protonopia",
+      "`protonopia`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Green blindness is called:",
+    "ar": "عمى الأخضر يُسمّى:",
+    "options": [
+     [
+      "Protonopia",
+      "`protonopia`"
+     ],
+     [
+      "Deutronopia",
+      "`deutronopia`"
+     ],
+     [
+      "Hemophilia",
+      "الهيموفيليا"
+     ],
+     [
+      "Hypertrichosis",
+      "`Hypertrichosis`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Colour blindness is:",
+    "ar": "عمى الألوان:",
+    "options": [
+     [
+      "A recessive character",
+      "صفة متنحّية"
+     ],
+     [
+      "A dominant character",
+      "صفة سائدة"
+     ],
+     [
+      "A codominant character",
+      "صفة مشتركة السيادة"
+     ],
+     [
+      "An autosomal dominant character",
+      "صفة جسمية سائدة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "According to the lecture, the gene of colour blindness is located on:",
+    "ar": "بحسب المحاضرة، يقع جين عمى الألوان على:",
+    "options": [
+     [
+      "An autosome",
+      "كروموسوم جسمي"
+     ],
+     [
+      "The Y chromosome",
+      "الكروموسوم `Y`"
+     ],
+     [
+      "The X chromosome",
+      "الكروموسوم `X`"
+     ],
+     [
+      "Both X and Y",
+      "`X` و`Y` معًا"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The lecture says a normal person contains the genes:",
+    "ar": "تقول المحاضرة إنّ الشخص الطبيعي يحمل الجينات:",
+    "options": [
+     [
+      "cc only",
+      "`cc` فقط"
+     ],
+     [
+      "AA or Aa or A alone",
+      "`AA` أو `Aa` أو `A` وحده"
+     ],
+     [
+      "AA only",
+      "`AA` فقط"
+     ],
+     [
+      "Aa only",
+      "`Aa` فقط"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Why does the male possess only one gene for colour blindness?",
+    "ar": "لماذا يملك الذكر جينًا واحدًا فقط لعمى الألوان؟",
+    "options": [
+     [
+      "Because the gene is dominant in males",
+      "لأنّ الجين سائد في الذكور"
+     ],
+     [
+      "Because the gene is on the Y chromosome",
+      "لأنّ الجين على الكروموسوم `Y`"
+     ],
+     [
+      "Because the trait is X-linked and he has one X chromosome",
+      "لأنّ الصفة مرتبطة بـ`X` وعنده كروموسوم `X` واحد"
+     ],
+     [
+      "Because he inherits it from his father",
+      "لأنّه يرثه من أبيه"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "A male carrying one colour-blindness allele is said to be:",
+    "ar": "الذكر الذي يحمل أليل عمى ألوان واحدًا يُقال عنه إنّه:",
+    "options": [
+     [
+      "A hemizygote",
+      "أحادي الزيجوت `hemizygote`"
+     ],
+     [
+      "A homozygote",
+      "متماثل الزيجوت"
+     ],
+     [
+      "A heterozygote",
+      "متغاير الزيجوت"
+     ],
+     [
+      "A carrier",
+      "حامل"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The colour vision deficiency gene is:",
+    "ar": "جين قصور رؤية الألوان:",
+    "options": [
+     [
+      "Autosomal and recessive",
+      "جسمي ومتنحٍّ"
+     ],
+     [
+      "X-linked and dominant",
+      "مرتبط بـ`X` وسائد"
+     ],
+     [
+      "Y-linked and recessive",
+      "مرتبط بـ`Y` ومتنحٍّ"
+     ],
+     [
+      "X-linked and recessive",
+      "مرتبط بـ`X` ومتنحٍّ"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "The genotype table of colour blindness",
+    "topic_ar": "جدول طُرُز عمى الألوان"
+   },
+   {
+    "en": "According to the table, the genotype Xᶜ X is:",
+    "ar": "بحسب الجدول، الطراز `Xᶜ X` هو:",
+    "options": [
+     [
+      "Color blind male",
+      "ذكر مصاب بعمى الألوان"
+     ],
+     [
+      "Color blind female",
+      "أنثى مصابة بعمى الألوان"
+     ],
+     [
+      "Female with normal vision",
+      "أنثى سليمة البصر"
+     ],
+     [
+      "Carrier female with normal vision",
+      "أنثى حاملة سليمة البصر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "According to the table, the genotype Xᶜ Xᶜ is:",
+    "ar": "بحسب الجدول، الطراز `Xᶜ Xᶜ` هو:",
+    "options": [
+     [
+      "Color blind female",
+      "أنثى مصابة بعمى الألوان"
+     ],
+     [
+      "Carrier female with normal vision",
+      "أنثى حاملة سليمة البصر"
+     ],
+     [
+      "Female with normal vision",
+      "أنثى سليمة البصر"
+     ],
+     [
+      "Color blind male",
+      "ذكر مصاب بعمى الألوان"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "According to the table, the genotype Xᶜ Y is:",
+    "ar": "بحسب الجدول، الطراز `Xᶜ Y` هو:",
+    "options": [
+     [
+      "Male with normal vision",
+      "ذكر سليم البصر"
+     ],
+     [
+      "Color blind male",
+      "ذكر مصاب بعمى الألوان"
+     ],
+     [
+      "Carrier male",
+      "ذكر حامل"
+     ],
+     [
+      "Color blind female",
+      "أنثى مصابة بعمى الألوان"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "According to the table, the genotype X Y is:",
+    "ar": "بحسب الجدول، الطراز `X Y` هو:",
+    "options": [
+     [
+      "Carrier male with normal vision",
+      "ذكر حامل سليم البصر"
+     ],
+     [
+      "Color blind male",
+      "ذكر مصاب بعمى الألوان"
+     ],
+     [
+      "Male with normal vision",
+      "ذكر سليم البصر"
+     ],
+     [
+      "Female with normal vision",
+      "أنثى سليمة البصر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "How many copies of the allele must a female carry to be colour blind?",
+    "ar": "كم نسخة من الأليل يجب أن تحمل الأنثى حتى تكون مصابة بعمى الألوان؟",
+    "options": [
+     [
+      "Two",
+      "نسختين"
+     ],
+     [
+      "One",
+      "نسخة واحدة"
+     ],
+     [
+      "Three",
+      "ثلاث نسخ"
+     ],
+     [
+      "None",
+      "لا شيء"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "A female carrying one colour-blindness allele is:",
+    "ar": "الأنثى الحاملة لأليل عمى ألوان واحد تكون:",
+    "options": [
+     [
+      "Colour blind",
+      "مصابة بعمى الألوان"
+     ],
+     [
+      "A carrier with normal vision",
+      "حاملة سليمة البصر"
+     ],
+     [
+      "Hemizygous",
+      "أحادية الزيجوت"
+     ],
+     [
+      "Unable to pass it on",
+      "غير قادرة على نقله"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Hemophilia",
+    "topic_ar": "الهيموفيليا"
+   },
+   {
+    "en": "Hemophilia is known as:",
+    "ar": "تُعرف الهيموفيليا بـ:",
+    "options": [
+     [
+      "Morgan's disease",
+      "داء مورغان"
+     ],
+     [
+      "Bleeder's syndrome",
+      "متلازمة النزّافين"
+     ],
+     [
+      "Clotting disease",
+      "داء التخثّر"
+     ],
+     [
+      "Bleeder's disease",
+      "داء النزّافين `Bleeder’s disease`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Hemophilia is known as Bleeder's disease due to:",
+    "ar": "سُمّيت الهيموفيليا بداء النزّافين بسبب:",
+    "options": [
+     [
+      "Loss of red blood cells",
+      "فقدان كريات الدم الحمراء"
+     ],
+     [
+      "Rapid blood clotting",
+      "سرعة تخثّر الدم"
+     ],
+     [
+      "Delayed blood clotting",
+      "تأخّر تخثّر الدم"
+     ],
+     [
+      "Deficiency of iron",
+      "عوز الحديد"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The delayed clotting in hemophilia is because of the absence of:",
+    "ar": "تأخّر التخثّر في الهيموفيليا سببه غياب:",
+    "options": [
+     [
+      "Antihemophilic globulin",
+      "الغلوبيولين المضادّ للهيموفيليا"
+     ],
+     [
+      "Hemoglobin",
+      "الهيموغلوبين"
+     ],
+     [
+      "Albumin",
+      "الألبومين"
+     ],
+     [
+      "Fibrin only",
+      "الفيبرين فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In a normal healthy individual, blood clots in:",
+    "ar": "في الشخص السليم يتخثّر الدم خلال:",
+    "options": [
+     [
+      "20 min to 24 h",
+      "من 20 دقيقة إلى 24 ساعة"
+     ],
+     [
+      "2 – 8 min",
+      "`2 – 8` دقائق"
+     ],
+     [
+      "8 – 20 min",
+      "`8 – 20` دقيقة"
+     ],
+     [
+      "Less than one minute",
+      "أقلّ من دقيقة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In a hemophiliac individual, clotting is delayed for:",
+    "ar": "في المصاب بالهيموفيليا يتأخّر التخثّر:",
+    "options": [
+     [
+      "8 – 20 h",
+      "`8 – 20` ساعة"
+     ],
+     [
+      "2 – 8 min",
+      "`2 – 8` دقائق"
+     ],
+     [
+      "One week",
+      "أسبوعًا"
+     ],
+     [
+      "20 min to 24 h",
+      "من 20 دقيقة إلى 24 ساعة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The result of the delayed clotting in hemophilia is:",
+    "ar": "نتيجة تأخّر التخثّر في الهيموفيليا:",
+    "options": [
+     [
+      "Loss of colour vision",
+      "فقدان رؤية الألوان"
+     ],
+     [
+      "Formation of clots inside the vessels",
+      "تكوّن خثرات داخل الأوعية"
+     ],
+     [
+      "Continuous bleeding from the wound",
+      "نزف مستمرّ من الجرح"
+     ],
+     [
+      "Excess hair growth",
+      "فرط نموّ الشعر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Hemophilia is described in the lecture as:",
+    "ar": "توصف الهيموفيليا في المحاضرة بأنّها:",
+    "options": [
+     [
+      "An autosomal recessive character",
+      "صفة جسمية متنحّية"
+     ],
+     [
+      "A sex-linked dominant character",
+      "صفة سائدة مرتبطة بالجنس"
+     ],
+     [
+      "A sex-linked recessive character",
+      "صفة متنحّية مرتبطة بالجنس"
+     ],
+     [
+      "A Y-linked character",
+      "صفة مرتبطة بـ`Y`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In hemophilia, the normal condition is due to:",
+    "ar": "في الهيموفيليا، الحالة الطبيعية سببها:",
+    "options": [
+     [
+      "The recessive gene h",
+      "الجين المتنحّي `h`"
+     ],
+     [
+      "The dominant gene H",
+      "الجين السائد `H`"
+     ],
+     [
+      "The gene cc",
+      "الجين `cc`"
+     ],
+     [
+      "The absence of any gene",
+      "غياب أيّ جين"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The lecture says that in hemophilia the male is a hemizygote and the trait follows:",
+    "ar": "تقول المحاضرة إنّ الذكر في الهيموفيليا أحادي الزيجوت وإنّ الصفة تتبع:",
+    "options": [
+     [
+      "Criss-cross inheritance",
+      "الوراثة المتصالبة"
+     ],
+     [
+      "Blending inheritance",
+      "الوراثة المختلطة"
+     ],
+     [
+      "Maternal inheritance only",
+      "الوراثة الأمومية فقط"
+     ],
+     [
+      "Codominance",
+      "السيادة المشتركة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "topic_en": "The crosses of the lecture",
+    "topic_ar": "تهجينات المحاضرة"
+   },
+   {
+    "en": "In Q1, a colour-blind man marries a normal vision woman. The F1 individuals are:",
+    "ar": "في السؤال 1، تزوّج رجل مصاب بعمى الألوان امرأة سليمة البصر. أفراد `F1`:",
+    "options": [
+     [
+      "Colour blind females only",
+      "إناث مصابات فقط"
+     ],
+     [
+      "Colour blind males and females",
+      "ذكور وإناث مصابون"
+     ],
+     [
+      "Colour blind males only",
+      "ذكور مصابون فقط"
+     ],
+     [
+      "Normal vision males and females",
+      "ذكور وإناث سليمو البصر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In Q1, the F2 from the F1 normal vision woman and a normal vision male is:",
+    "ar": "في السؤال 1، الجيل `F2` من امرأة `F1` سليمة البصر ورجل سليم البصر:",
+    "options": [
+     [
+      "Two normal vision females, one normal vision male and one colour-blind male",
+      "أنثيان سليمتا البصر وذكر سليم وذكر مصاب"
+     ],
+     [
+      "Two colour-blind females and two normal males",
+      "أنثيان مصابتان وذكران سليمان"
+     ],
+     [
+      "All the children colour blind",
+      "كلّ الأولاد مصابون"
+     ],
+     [
+      "All the children with normal vision",
+      "كلّ الأولاد سليمو البصر"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Q1, the daughters of the colour-blind father are:",
+    "ar": "في السؤال 1، بنات الأب المصاب بعمى الألوان:",
+    "options": [
+     [
+      "Colour blind",
+      "مصابات بعمى الألوان"
+     ],
+     [
+      "Carriers with normal vision",
+      "حاملات سليمات البصر"
+     ],
+     [
+      "Free of the allele",
+      "خاليات من الأليل"
+     ],
+     [
+      "Hemizygous",
+      "أحاديات الزيجوت"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Q2, the red-eyed male fruit fly has the genotype:",
+    "ar": "في السؤال 2، ذكر ذبابة الفاكهة الأحمر العين طرازه:",
+    "options": [
+     [
+      "XʳXʳ",
+      "`XʳXʳ`"
+     ],
+     [
+      "XʳY",
+      "`XʳY`"
+     ],
+     [
+      "XᴿXʳ",
+      "`XᴿXʳ`"
+     ],
+     [
+      "XᴿY",
+      "`XᴿY`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In Q2, the white-eyed female fruit fly has the genotype:",
+    "ar": "في السؤال 2، أنثى ذبابة الفاكهة البيضاء العين طرازها:",
+    "options": [
+     [
+      "XᴿXʳ",
+      "`XᴿXʳ`"
+     ],
+     [
+      "XᴿXᴿ",
+      "`XᴿXᴿ`"
+     ],
+     [
+      "XʳXʳ",
+      "`XʳXʳ`"
+     ],
+     [
+      "XʳY",
+      "`XʳY`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Q2, the genotypes of the offspring are:",
+    "ar": "في السؤال 2، الطُّرُز الوراثية للنسل:",
+    "options": [
+     [
+      "All the offspring XᴿXᴿ",
+      "كلّ النسل `XᴿXᴿ`"
+     ],
+     [
+      "All females XʳXʳ and all males XᴿY",
+      "كلّ الإناث `XʳXʳ` وكلّ الذكور `XᴿY`"
+     ],
+     [
+      "All females XᴿXʳ and all males XʳY",
+      "كلّ الإناث `XᴿXʳ` وكلّ الذكور `XʳY`"
+     ],
+     [
+      "All the offspring XʳY",
+      "كلّ النسل `XʳY`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Q2, the phenotypic ratio of the offspring is:",
+    "ar": "في السؤال 2، النسبة الظاهرية للنسل:",
+    "options": [
+     [
+      "1 red-eyed female : 1 white-eyed male",
+      "`1` أنثى حمراء العين : `1` ذكر أبيض العين"
+     ],
+     [
+      "1 white-eyed female : 1 red-eyed male",
+      "`1` أنثى بيضاء العين : `1` ذكر أحمر العين"
+     ],
+     [
+      "All red-eyed",
+      "الكلّ أحمر العين"
+     ],
+     [
+      "3 red-eyed : 1 white-eyed",
+      "`3` حمر : `1` أبيض"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Q3, the genotype of the unknown female fly is:",
+    "ar": "في السؤال 3، طراز الأنثى المجهولة:",
+    "options": [
+     [
+      "XᴿXᴿ",
+      "`XᴿXᴿ`"
+     ],
+     [
+      "XᴿXʳ",
+      "`XᴿXʳ`"
+     ],
+     [
+      "XᴿY",
+      "`XᴿY`"
+     ],
+     [
+      "XʳY",
+      "`XʳY`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Why can options a and C of Q3 be ruled out at once?",
+    "ar": "لماذا يُستبعد الخياران أ وج في السؤال 3 من أوّل نظرة؟",
+    "options": [
+     [
+      "They are heterozygous",
+      "لأنّهما متغايرا الزيجوت"
+     ],
+     [
+      "They carry two X chromosomes",
+      "لأنّهما يحملان كروموسومَي `X`"
+     ],
+     [
+      "They are homozygous",
+      "لأنّهما متماثلا الزيجوت"
+     ],
+     [
+      "They carry a Y chromosome, so they are male genotypes",
+      "لأنّهما يحملان كروموسوم `Y` فهما طرازان ذكريان"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In Q3, what would a XᴿXᴿ female have produced with a XʳY male?",
+    "ar": "في السؤال 3، ماذا كانت ستُنتج أنثى `XᴿXᴿ` مع ذكر `XʳY`؟",
+    "options": [
+     [
+      "All red-eyed offspring",
+      "نسلًا كلّه أحمر العين"
+     ],
+     [
+      "All white-eyed offspring",
+      "نسلًا كلّه أبيض العين"
+     ],
+     [
+      "Half red and half white in both sexes",
+      "نصفًا أحمر ونصفًا أبيض في الجنسين"
+     ],
+     [
+      "Red-eyed males only",
+      "ذكورًا حمر العيون فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Q4, the daughters of a normal non-carrier mother and a hemophiliac father are:",
+    "ar": "في السؤال 4، بنات أمّ طبيعية غير حاملة وأب مصاب بالهيموفيليا:",
+    "options": [
+     [
+      "Hemophiliacs",
+      "مصابات"
+     ],
+     [
+      "Normal carriers",
+      "طبيعيات حاملات"
+     ],
+     [
+      "Normal and not carriers",
+      "طبيعيات غير حاملات"
+     ],
+     [
+      "Half of them hemophiliacs",
+      "نصفهنّ مصابات"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Q4, the sons of that marriage are:",
+    "ar": "في السؤال 4، أبناء ذلك الزواج:",
+    "options": [
+     [
+      "Half of them hemophiliacs",
+      "نصفهم مصابون"
+     ],
+     [
+      "All hemophiliacs",
+      "كلّهم مصابون"
+     ],
+     [
+      "Normal and not carriers",
+      "طبيعيون وغير حاملين"
+     ],
+     [
+      "Carriers",
+      "حاملون"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Q4, how many of the children are hemophiliacs?",
+    "ar": "في السؤال 4، كم من الأولاد مصاب بالهيموفيليا؟",
+    "options": [
+     [
+      "Half of the children",
+      "نصف الأولاد"
+     ],
+     [
+      "All the sons",
+      "كلّ الأبناء"
+     ],
+     [
+      "All the daughters",
+      "كلّ البنات"
+     ],
+     [
+      "None of them",
+      "لا أحد منهم"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In Q5, the genotype of the normal woman whose father was colour blind is:",
+    "ar": "في السؤال 5، طراز المرأة السليمة التي كان أبوها مصابًا:",
+    "options": [
+     [
+      "Xᶜ Y",
+      "`Xᶜ Y`"
+     ],
+     [
+      "X X",
+      "`X X`"
+     ],
+     [
+      "Xᶜ Xᶜ",
+      "`Xᶜ Xᶜ`"
+     ],
+     [
+      "Xᶜ X",
+      "`Xᶜ X`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Why must that woman be a carrier?",
+    "ar": "لماذا لا بدّ أن تكون تلك المرأة حاملة؟",
+    "options": [
+     [
+      "Because she married a colour-blind man",
+      "لأنّها تزوّجت رجلًا مصابًا"
+     ],
+     [
+      "Because her mother was colour blind",
+      "لأنّ أمّها كانت مصابة"
+     ],
+     [
+      "Because her father gives his X to every daughter",
+      "لأنّ أباها يُعطي كروموسوم `X` لكلّ بنت"
+     ],
+     [
+      "Because the allele is dominant in women",
+      "لأنّ الأليل سائد في النساء"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Q5 (a), the possible genotypes of the mother of the colour-blind man are:",
+    "ar": "في السؤال 5 (أ)، الطُّرُز الممكنة لأمّ الرجل المصاب:",
+    "options": [
+     [
+      "X X only",
+      "`X X` فقط"
+     ],
+     [
+      "Xᶜ X or Xᶜ Xᶜ",
+      "`Xᶜ X` أو `Xᶜ Xᶜ`"
+     ],
+     [
+      "Xᶜ Xᶜ only",
+      "`Xᶜ Xᶜ` فقط"
+     ],
+     [
+      "Xᶜ Y",
+      "`Xᶜ Y`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Q5 (b), the chance that the first child is a colour-blind boy is:",
+    "ar": "في السؤال 5 (ب)، احتمال أن يكون الطفل الأوّل ولدًا مصابًا:",
+    "options": [
+     [
+      "1/4",
+      "`1/4`"
+     ],
+     [
+      "1/2",
+      "`1/2`"
+     ],
+     [
+      "3/4",
+      "`3/4`"
+     ],
+     [
+      "1",
+      "`1`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Q5 (c), the percentage of the girls expected to be colour blind is:",
+    "ar": "في السؤال 5 (ج)، النسبة المئوية المتوقّعة للبنات المصابات:",
+    "options": [
+     [
+      "25%",
+      "`25%`"
+     ],
+     [
+      "50%",
+      "`50%`"
+     ],
+     [
+      "75%",
+      "`75%`"
+     ],
+     [
+      "100%",
+      "`100%`"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In Q5 (d), the proportion of all the children expected to be normal is:",
+    "ar": "في السؤال 5 (د)، نسبة مجموع الأولاد المتوقّع أن تكون سليمة:",
+    "options": [
+     [
+      "1/2",
+      "`1/2`"
+     ],
+     [
+      "1/4",
+      "`1/4`"
+     ],
+     [
+      "3/4",
+      "`3/4`"
+     ],
+     [
+      "None",
+      "لا أحد"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In Q6, the gene for white eye colour in Drosophila is:",
+    "ar": "في السؤال 6، جين لون العين الأبيض في ذبابة الفاكهة:",
+    "options": [
+     [
+      "Y-linked and recessive",
+      "مرتبط بـ`Y` ومتنحٍّ"
+     ],
+     [
+      "X-linked and dominant",
+      "مرتبط بـ`X` وسائد"
+     ],
+     [
+      "X-linked and recessive",
+      "مرتبط بـ`X` ومتنحٍّ"
+     ],
+     [
+      "Autosomal and dominant",
+      "جسمي وسائد"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Q6, the gene for red eye colour in Drosophila is described as:",
+    "ar": "في السؤال 6، جين لون العين الأحمر في ذبابة الفاكهة موصوف بأنّه:",
+    "options": [
+     [
+      "Autosomal and recessive",
+      "جسمي ومتنحٍّ"
+     ],
+     [
+      "X-linked and recessive",
+      "مرتبط بـ`X` ومتنحٍّ"
+     ],
+     [
+      "Y-linked and dominant",
+      "مرتبط بـ`Y` وسائد"
+     ],
+     [
+      "X-linked and dominant",
+      "مرتبط بـ`X` وسائد"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Who discovered the white-eye gene of Drosophila, and when?",
+    "ar": "من اكتشف جين العين البيضاء في ذبابة الفاكهة، ومتى؟",
+    "options": [
+     [
+      "Landsteiner in 1910",
+      "لاندشتاينر سنة 1910"
+     ],
+     [
+      "Morgan in 1900",
+      "مورغان سنة 1900"
+     ],
+     [
+      "Mendel in 1910",
+      "مندل سنة 1910"
+     ],
+     [
+      "Morgan in 1910",
+      "مورغان سنة 1910"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In cross (a) of Q6, a wild red-eyed female × a mutant white-eyed male gives in F1:",
+    "ar": "في التهجين (أ) من السؤال 6، أنثى برّية حمراء × ذكر طافر أبيض يُعطي في `F1`:",
+    "options": [
+     [
+      "Red-eyed females and white-eyed males",
+      "إناثًا حمرًا وذكورًا بيضًا"
+     ],
+     [
+      "All individuals white-eyed",
+      "كلّ الأفراد بيض العيون"
+     ],
+     [
+      "All individuals red-eyed irrespective of sex",
+      "كلّ الأفراد حمر العيون مهما كان جنسهم"
+     ],
+     [
+      "White-eyed females and red-eyed males",
+      "إناثًا بيضًا وذكورًا حمرًا"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In cross (b) of Q6, a white-eyed female × a red-eyed male gives F1 females that are:",
+    "ar": "في التهجين (ب) من السؤال 6، أنثى بيضاء × ذكر أحمر يُعطي إناث `F1`:",
+    "options": [
+     [
+      "White eyed",
+      "بيضاء العيون"
+     ],
+     [
+      "Red eyed",
+      "حمراء العيون"
+     ],
+     [
+      "Half red and half white",
+      "نصفها أحمر ونصفها أبيض"
+     ],
+     [
+      "Without eyes",
+      "بلا عيون"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "What does “criss-cross inheritance” mean in these crosses?",
+    "ar": "ماذا تعني «الوراثة المتصالبة» في هذه التهجينات؟",
+    "options": [
+     [
+      "The daughters take the father's character and the sons the mother's",
+      "البنات يأخذن صفة الأب والأبناء صفة الأمّ"
+     ],
+     [
+      "The sons take the father's character and the daughters the mother's",
+      "الأبناء يأخذون صفة الأب والبنات صفة الأمّ"
+     ],
+     [
+      "All the children take the mother's character",
+      "كلّ الأولاد يأخذون صفة الأمّ"
+     ],
+     [
+      "The character disappears in F1",
+      "تختفي الصفة في `F1`"
+     ]
+    ],
+    "answer": "a"
+   }
+  ],
+  "tf": [
+   {
+    "en": "Genes carried by either sex chromosome are said to be sex linked.",
+    "ar": "الجينات التي يحملها أيّ من الكروموسومين الجنسيين يُقال عنها إنّها مرتبطة بالجنس.",
+    "answer": "T"
+   },
+   {
+    "en": "Hemophilia and colour blindness are given in the lecture as Y-linked characters.",
+    "ar": "الهيموفيليا وعمى الألوان مذكورتان في المحاضرة صفتين مرتبطتين بـ`Y`.",
+    "answer": "F"
+   },
+   {
+    "en": "Hypertrichosis is the lecture's example of a Y-linked character.",
+    "ar": "كثرة الشعر هي مثال المحاضرة على الصفة المرتبطة بـ`Y`.",
+    "answer": "T"
+   },
+   {
+    "en": "A colour blind individual cannot distinguish between red and green colour.",
+    "ar": "المصاب بعمى الألوان لا يستطيع التمييز بين الأحمر والأخضر.",
+    "answer": "T"
+   },
+   {
+    "en": "According to the lecture, red blindness is called deutronopia.",
+    "ar": "بحسب المحاضرة، عمى الأحمر يُسمّى `deutronopia`.",
+    "answer": "F"
+   },
+   {
+    "en": "Colour blindness is a dominant character located on the Y chromosome.",
+    "ar": "عمى الألوان صفة سائدة تقع على الكروموسوم `Y`.",
+    "answer": "F"
+   },
+   {
+    "en": "The male is a hemizygote for colour blindness because he has only one X chromosome.",
+    "ar": "الذكر أحادي الزيجوت لعمى الألوان لأنّ عنده كروموسوم `X` واحدًا فقط.",
+    "answer": "T"
+   },
+   {
+    "en": "According to the table, Xᶜ X is a colour blind female.",
+    "ar": "بحسب الجدول، `Xᶜ X` أنثى مصابة بعمى الألوان.",
+    "answer": "F"
+   },
+   {
+    "en": "According to the table, Xᶜ Y is a colour blind male.",
+    "ar": "بحسب الجدول، `Xᶜ Y` ذكر مصاب بعمى الألوان.",
+    "answer": "T"
+   },
+   {
+    "en": "Hemophilia is known as Bleeder's disease due to delayed blood clotting.",
+    "ar": "تُعرف الهيموفيليا بداء النزّافين بسبب تأخّر تخثّر الدم.",
+    "answer": "T"
+   },
+   {
+    "en": "In a normal healthy individual, blood clots in 20 min to 24 h.",
+    "ar": "في الشخص السليم يتخثّر الدم في مدّة من 20 دقيقة إلى 24 ساعة.",
+    "answer": "F"
+   },
+   {
+    "en": "The delayed clotting in hemophilia is because of the absence of antihemophilic globulin.",
+    "ar": "تأخّر التخثّر في الهيموفيليا سببه غياب الغلوبيولين المضادّ للهيموفيليا.",
+    "answer": "T"
+   },
+   {
+    "en": "In Q2, all the female offspring of XᴿY × XʳXʳ are white-eyed.",
+    "ar": "في السؤال 2، كلّ إناث نسل `XᴿY` × `XʳXʳ` بيض العيون.",
+    "answer": "F"
+   },
+   {
+    "en": "The gene for white eye colour in Drosophila was discovered by Morgan in 1910.",
+    "ar": "اكتُشف جين لون العين الأبيض في ذبابة الفاكهة على يد مورغان سنة 1910.",
+    "answer": "T"
+   }
+  ],
+  "traps": [
+   {
+    "en": "A carrier female and a colour-blind female — is there a difference in what we can see?",
+    "ar": "أنثى حاملة وأنثى مصابة — هل بينهما فرق فيما نراه؟",
+    "answer_en": "Yes, and it is the whole point. `Xᶜ X` is a **carrier with normal vision**: she carries the allele and passes it on, but shows nothing. Only `Xᶜ Xᶜ`, with the allele on **both** X chromosomes, is colour blind.",
+    "answer_ar": "نعم، وهذا هو المقصود كلّه. فـ`Xᶜ X` **حاملة سليمة البصر**: تحمل الأليل وتنقله لكنّها لا تُظهر شيئًا. ولا تكون مصابة إلّا `Xᶜ Xᶜ`، أي من تحمل الأليل على **كلتا** الـ`X`."
+   },
+   {
+    "en": "“Sex-linked” and “sex-influenced” — the same thing?",
+    "ar": "«مرتبط بالجنس» و«متأثّر بالجنس» — شيء واحد؟",
+    "answer_en": "No. A **sex-linked** gene sits on a sex chromosome, X or Y, as this lecture defines it. A sex-influenced gene is **autosomal**, and only its dominance changes with the sex of the bearer.",
+    "answer_ar": "لا. فالجين **المرتبط بالجنس** يقع على كروموسوم جنسي، `X` أو `Y`، كما تعرّفه هذه المحاضرة. أمّا الجين **المتأثّر بالجنس** فهو **جسمي**، وإنّما تتغيّر سيادته بتغيّر جنس حامله."
+   },
+   {
+    "en": "The lecture writes the colour-blindness gene as “cc” and the normal as “AA or Aa” — are these two different genes?",
+    "ar": "المحاضرة تكتب جين عمى الألوان «`cc`» والطبيعي «`AA` أو `Aa`» — فهل هما جينان مختلفان؟",
+    "answer_en": "No, one gene with two alleles. The letters are simply not consistent in those two lines: `cc` is the **genotype** of an affected female and `A` stands for the normal allele. The table settles it by marking the chromosome itself: `Xᶜ` carries the colour-blindness allele, a plain X the normal one.",
+    "answer_ar": "لا، بل جين واحد بأليلين. والحروف في هذين السطرين غير متّسقة ليس إلّا: فـ`cc` هو **طراز** الأنثى المصابة، و`A` يرمز للأليل الطبيعي. والجدول يحسم الأمر بوضع العلامة على الكروموسوم نفسه: `Xᶜ` يحمل أليل عمى الألوان، والـ`X` المجرّدة تحمل الطبيعي."
+   },
+   {
+    "en": "In Q4 the father is a haemophiliac — so are his sons?",
+    "ar": "في السؤال 4 الأب مصاب بالهيموفيليا — فهل أبناؤه مصابون؟",
+    "answer_en": "No, none of them. A father gives his sons the **Y**, not the X; their single X comes from the normal non-carrier mother, so every son is `Xᴴ Y`. It is the **daughters** who take his `Xʰ` and become carriers.",
+    "answer_ar": "لا، ولا واحد منهم. فالأب يُعطي أبناءه **الـ`Y`** لا الـ`X`؛ وكروموسوم `X` الوحيد عندهم من الأمّ الطبيعية غير الحاملة، فكلّ ابن `Xᴴ Y`. وإنّما **البنات** هنّ من يأخذن `Xʰ` فيصرن حاملات."
+   },
+   {
+    "en": "In Q5 the answer to (b) is 1/4 and to (c) 50% — why two different numbers for the same cross?",
+    "ar": "في السؤال 5 جواب (ب) `1/4` وجواب (ج) `50%` — فلِمَ رقمان مختلفان للتهجين نفسه؟",
+    "answer_en": "Because they count over different groups. (b) asks for a colour-blind **boy** out of **all** the children, and he is one of the four, 1/4. (c) asks what share of the **girls** are colour blind, and of the two girls one is, 50%.",
+    "answer_ar": "لأنّهما يحسبان على مجموعتين مختلفتين. فـ(ب) يسأل عن **ولد** مصاب من **مجموع** الأولاد، وهو واحد من أربعة، أي `1/4`. أمّا (ج) فيسأل كم نصيب **البنات** المصابات، وبنت واحدة من اثنتين، أي `50%`."
+   },
+   {
+    "en": "Cross (b) of Q6 says all the F1 females are red eyed — so is every F1 fly red eyed, as in cross (a)?",
+    "ar": "التهجين (ب) من السؤال 6 يقول إنّ كلّ إناث `F1` حمراء العيون — فهل كلّ ذباب `F1` أحمر العين كما في (أ)؟",
+    "answer_en": "No. In cross (b) the mother is `XʳXʳ`, so each son takes an `Xʳ` from her and a `Y` from his father: every F1 **male is white-eyed**. The lecture's sentence simply stops at the females.",
+    "answer_ar": "لا. ففي التهجين (ب) الأمّ `XʳXʳ`، فيأخذ كلّ ابن `Xʳ` منها و`Y` من أبيه: فكلّ **ذكر** في `F1` **أبيض العين**. وجملة المحاضرة تقف عند الإناث ليس إلّا."
+   }
+  ],
+  "important": [
+   {
+    "en": "Define sex linked inheritance.",
+    "ar": "عرّف الوراثة المرتبطة بالجنس.",
+    "answer_en": "A genetic trait, having to do with the X and Y sex chromosomes. Genes that are carried by either sex chromosome are said to be sex linked. It is the inheritance of a trait that is determined by a gene located on a sex chromosome, i.e., the X and Y chromosome.",
+    "answer_ar": "صفة وراثية لها علاقة بالكروموسومين الجنسيين `X` و`Y`. والجينات التي يحملها أيّ من الكروموسومين الجنسيين يُقال عنها إنّها مرتبطة بالجنس. وهي وراثة صفة يحدّدها جين يقع على كروموسوم جنسي، أي `X` أو `Y`."
+   },
+   {
+    "en": "Distinguish X-linked from Y-linked genes and characters, with the lecture's examples.",
+    "ar": "فرّق بين الجينات والصفات المرتبطة بـ`X` والمرتبطة بـ`Y` مع أمثلة المحاضرة.",
+    "answer_en": "Genes that control body characters and are located on the X chromosome are called X-linked genes; the phenotypes they control are X-linked characters and their inheritance is X-linked inheritance, e.g. hemophilia and colour blindness. Genes that control body characters and are located on the Y chromosome are called Y-linked genes; the phenotypes they control are Y-linked characters and their inheritance is Y-linked inheritance, e.g. hypertrichosis.",
+    "answer_ar": "الجينات التي تتحكّم في صفات الجسم وتقع على الكروموسوم `X` تُسمّى جينات مرتبطة بـ`X`، والطُّرُز التي تتحكّم فيها صفات مرتبطة بـ`X`، ووراثتها وراثة مرتبطة بـ`X`، ومثالها الهيموفيليا وعمى الألوان. والجينات التي تتحكّم في صفات الجسم وتقع على الكروموسوم `Y` تُسمّى جينات مرتبطة بـ`Y`، والطُّرُز التي تتحكّم فيها صفات مرتبطة بـ`Y`، ووراثتها وراثة مرتبطة بـ`Y`، ومثالها كثرة الشعر."
+   },
+   {
+    "en": "Write what the lecture says about colour vision deficiency.",
+    "ar": "اكتب ما تقوله المحاضرة عن قصور رؤية الألوان.",
+    "answer_en": "A colour blind individual cannot distinguish between red and green colour. Red blindness is called protonopia and green blindness is called deutronopia. Colour blindness is a recessive character caused by a gene located on the X chromosome, while a normal person contains the genes AA or Aa or A alone, male and female. Since it is X-linked, the male possesses only one gene, i.e. the male is a hemizygote for colour blindness.",
+    "answer_ar": "المصاب بعمى الألوان لا يستطيع التمييز بين الأحمر والأخضر. ويُسمّى عمى الأحمر `protonopia` وعمى الأخضر `deutronopia`. وعمى الألوان صفة متنحّية يسبّبها جين واقع على الكروموسوم `X`، أمّا الشخص الطبيعي فيحمل `AA` أو `Aa` أو `A` وحده، ذكرًا كان أو أنثى. ولأنّها مرتبطة بـ`X` فإنّ الذكر يملك جينًا واحدًا فقط، أي أنّه أحادي الزيجوت لعمى الألوان."
+   },
+   {
+    "en": "Write the genotype and phenotype table of colour blindness.",
+    "ar": "اكتب جدول الطُّرُز الوراثية والظاهرية في عمى الألوان.",
+    "answer_en": "X X: female with normal vision. Xᶜ X: carrier female with normal vision. Xᶜ Xᶜ: colour blind female. X Y: male with normal vision. Xᶜ Y: colour blind male.",
+    "answer_ar": "`X X`: أنثى سليمة البصر. `Xᶜ X`: أنثى حاملة سليمة البصر. `Xᶜ Xᶜ`: أنثى مصابة بعمى الألوان. `X Y`: ذكر سليم البصر. `Xᶜ Y`: ذكر مصاب بعمى الألوان."
+   },
+   {
+    "en": "Write what the lecture says about hemophilia.",
+    "ar": "اكتب ما تقوله المحاضرة عن الهيموفيليا.",
+    "answer_en": "It is known as Bleeder's disease due to delayed blood clotting, and the delay is because of the absence of antihemophilic globulin. In a normal healthy individual blood clots in 2 – 8 min, but in a hemophiliac individual it is delayed for 20 min to 24 h, resulting in continuous bleeding from the wound. It is a sex-linked recessive character caused by a recessive gene, and the normal condition is due to the dominant gene H. It is also X-linked, and therefore the male is a hemizygote and it follows criss-cross inheritance.",
+    "answer_ar": "تُعرف بداء النزّافين بسبب تأخّر تخثّر الدم، وتأخّر التخثّر سببه غياب الغلوبيولين المضادّ للهيموفيليا. ففي الشخص السليم يتخثّر الدم خلال `2 – 8` دقائق، أمّا في المصاب فيتأخّر من 20 دقيقة إلى 24 ساعة، فينتج نزف مستمرّ من الجرح. وهي صفة متنحّية مرتبطة بالجنس يسبّبها جين متنحٍّ، والحالة الطبيعية سببها الجين السائد `H`. وهي كذلك مرتبطة بـ`X`، ولذلك يكون الذكر أحادي الزيجوت وتتبع الوراثة المتصالبة."
+   },
+   {
+    "en": "A colour-blind man marries a normal vision woman. What are the F1 and the F2?",
+    "ar": "رجل مصاب بعمى الألوان تزوّج امرأة سليمة البصر. ما `F1` و`F2`؟",
+    "answer_en": "The man is Xᶜ Y and the woman X X, so in F1 the daughters are Xᶜ X, carriers with normal vision, and the sons are X Y, normal: every F1 individual has normal vision. When an F1 normal vision woman marries a normal vision male, the F2 is X X and Xᶜ X — two normal vision females — X Y, one normal vision male, and Xᶜ Y, one colour-blind male.",
+    "answer_ar": "الرجل `Xᶜ Y` والمرأة `X X`، ففي `F1` تكون البنات `Xᶜ X` حاملات سليمات البصر، والأبناء `X Y` سليمين: فكلّ أفراد `F1` سليمو البصر. وإذا تزوّجت امرأة سليمة البصر من `F1` رجلًا سليم البصر كان `F2`: `X X` و`Xᶜ X` — أنثيان سليمتا البصر — و`X Y` ذكرًا سليمًا، و`Xᶜ Y` ذكرًا مصابًا."
+   },
+   {
+    "en": "A red-eyed male Drosophila (XᴿY) is crossed with a white-eyed female (XʳXʳ). Give the genotypes and the phenotypic ratio.",
+    "ar": "هُجِّن ذكر ذبابة فاكهة أحمر العين (`XᴿY`) مع أنثى بيضاء العين (`XʳXʳ`). اذكر الطُّرُز والنسبة الظاهرية.",
+    "answer_en": "The father gives Xᴿ to the daughters and Y to the sons, and the mother gives Xʳ to all, so the genotypes are 1 XᴿXʳ : 1 XʳY — all the females XᴿXʳ and all the males XʳY. In the phenotype every female is red-eyed and every male is white-eyed, a ratio of 1 red-eyed female : 1 white-eyed male.",
+    "answer_ar": "الأب يُعطي `Xᴿ` للبنات و`Y` للأبناء، والأمّ تُعطي `Xʳ` للجميع، فالطُّرُز `1 XᴿXʳ` : `1 XʳY` — كلّ الإناث `XᴿXʳ` وكلّ الذكور `XʳY`. وفي الطراز الظاهري كلّ أنثى حمراء العين وكلّ ذكر أبيض العين، بنسبة `1` أنثى حمراء : `1` ذكر أبيض."
+   },
+   {
+    "en": "A normal woman whose father was colour blind marries a colour-blind man. Answer the four parts of the question.",
+    "ar": "امرأة سليمة كان أبوها مصابًا بعمى الألوان تزوّجت رجلًا مصابًا. أجب عن أجزاء السؤال الأربعة.",
+    "answer_en": "The woman is Xᶜ X and the man Xᶜ Y, so the children are Xᶜ Xᶜ, Xᶜ X, Xᶜ Y and X Y. (a) The mother of the colour-blind man gave him his Xᶜ, so she is Xᶜ X or Xᶜ Xᶜ. (b) The colour-blind boy Xᶜ Y is one of the four, so the chance is 1/4, 25%. (c) Of the two girls one is colour blind, so 50%. (d) Xᶜ X and X Y have normal vision, so 1/2 of all the children.",
+    "answer_ar": "المرأة `Xᶜ X` والرجل `Xᶜ Y`، فالأولاد `Xᶜ Xᶜ` و`Xᶜ X` و`Xᶜ Y` و`X Y`. (أ) أمّ الرجل المصاب أعطته `Xᶜ`، فهي `Xᶜ X` أو `Xᶜ Xᶜ`. (ب) الولد المصاب `Xᶜ Y` واحد من أربعة، فالاحتمال `1/4` أي `25%`. (ج) من البنتين واحدة مصابة، فـ`50%`. (د) `Xᶜ X` و`X Y` سليما البصر، فـ`1/2` من مجموع الأولاد."
+   }
+  ]
+ }
+}
