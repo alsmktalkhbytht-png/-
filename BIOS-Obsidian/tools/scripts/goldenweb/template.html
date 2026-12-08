@@ -277,6 +277,82 @@ main{padding-block:26px 64px}
 .foot{border-top:1px solid var(--line);margin-top:40px;padding-block:22px;color:var(--ink-3);font-size:12.5px;
   display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:var(--ff-m)}
 .foot b{color:var(--ink-2);font-weight:600}
+
+/* ───────────────────────── phone ───────────────────────── */
+.quick{display:none}
+.swipehint{display:none}
+.fbtn{display:none}
+.bottombar{display:none}
+@media (max-width:900px){
+  .top .tabs{display:none}
+  .top .inner{padding-block:9px}
+  .strip .inner{overflow-x:auto;flex-wrap:nowrap;gap:14px;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none}
+  .strip .inner::-webkit-scrollbar{display:none}
+  .strip .inner span{white-space:nowrap}
+
+  main{padding-block:18px calc(74px + env(safe-area-inset-bottom,0px))}
+  .board{gap:18px}
+
+  /* practice sets as a swipeable strip above the questions */
+  .quick{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scroll-snap-type:x proximity;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .quick::-webkit-scrollbar{display:none}
+  .quick button{scroll-snap-align:start;flex:none;display:flex;align-items:center;gap:7px;
+    padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);
+    font-size:13.5px;font-weight:500;white-space:nowrap;min-height:40px}
+  .quick button .cnt{font-family:var(--ff-m);font-size:11.5px;color:var(--accent);
+    background:var(--accent-soft);border-radius:999px;padding:1px 7px}
+  .quick button:disabled{opacity:.45}
+
+  /* filters fold away */
+  .tool{padding:12px 13px;gap:10px}
+  .fbtn{display:flex;align-items:center;gap:8px;align-self:flex-start;font-size:13px;font-weight:500;
+    color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:7px 13px;min-height:38px}
+  .fbtn .n{font-family:var(--ff-m);font-size:11px;background:var(--accent);color:var(--accent-ink);
+    border-radius:999px;padding:1px 7px}
+  .fbtn svg{transition:transform .15s}
+  .tool.open .fbtn svg{transform:rotate(180deg)}
+  .tool .chips{display:none}
+  .tool.open .chips{display:flex}
+  .search .k{display:none}
+
+  /* bigger targets */
+  .op{padding:13px 14px;min-height:50px;align-items:center}
+  .op .l{width:26px;height:26px;margin-top:0}
+  .op .mk{font-size:11px}
+  .q{gap:13px}
+  .starbtn{width:38px;height:38px}
+
+  /* quiz: the controls stay under the thumb */
+  .qnav{position:sticky;bottom:calc(58px + env(safe-area-inset-bottom,0px));z-index:5;
+    background:var(--bg);padding:10px 0;box-shadow:0 -14px 16px -14px rgba(0,0,0,.35)}
+  .qnav .btn{flex:1;min-width:0;min-height:46px}
+  .qbar{gap:9px}
+  .res{padding:20px 16px}
+  .res .pct{font-size:44px}
+  .rail{order:2}
+  .gh .gc{margin-left:0}
+  .keyhint{display:none}
+  .swipehint{display:flex}
+
+  /* the tab bar */
+  .bottombar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);
+    border-top:1px solid var(--line);
+    padding:6px max(10px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px))
+      max(10px,env(safe-area-inset-right,0px))}
+  .bottombar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+    padding:6px 4px;border-radius:10px;color:var(--ink-3);font-size:11px;font-weight:500;
+    letter-spacing:.02em;min-height:46px}
+  .bottombar button[aria-current="true"]{color:var(--accent);background:var(--accent-soft)}
+  .bottombar svg{width:19px;height:19px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:25px}
+  .stem{font-size:16.5px}
+  .tile{padding:13px 14px}
+  .tile .v{font-size:23px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -365,10 +441,16 @@ main{padding-block:26px 64px}
             <input id="q" type="text" placeholder="Search stems, options and notes…" autocomplete="off">
             <span class="k">/</span>
           </label>
+          <button class="fbtn" id="fbtn" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+            Filters<span class="n" id="fcount" hidden>1</span>
+          </button>
           <div class="chips" id="f-paper"><span class="cl">Paper</span></div>
           <div class="chips" id="f-topic"><span class="cl">Topic</span></div>
           <div class="chips" id="f-state"><span class="cl">Show</span></div>
         </div>
+        <div class="quick" id="quick"></div>
         <div class="qlist" id="list"></div>
       </div>
       <aside class="rail" id="rail-study"></aside>
@@ -385,6 +467,18 @@ main{padding-block:26px 64px}
     </footer>
   </div>
 </main>
+
+<nav class="bottombar" id="bbar" aria-label="Views">
+  <button data-view="home" aria-current="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+      ><path d="M4 10 12 4l8 6v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Overview</button>
+  <button data-view="study">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+      ><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Study</button>
+  <button data-view="quiz">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      ><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.2 3.1c-.6.2-.9.7-.9 1.3v.4"/><path d="M12 17.1h.01"/></svg>Quiz</button>
+</nav>
 
 <script id="qdata" type="application/json">__QUESTIONS_JSON__</script>
 <script>
@@ -541,6 +635,24 @@ function railBtn(label, count, fn, disabled, cls, altLabel){
   return b;
 }
 
+/* ── practice-set strip (phone) ────────────────────────── */
+function drawQuick(){
+  var host = document.getElementById("quick"); host.innerHTML = "";
+  var w = wrongIds(), st = starIds();
+  var un = QS.filter(function(q){ return state(q) === "unseen"; }).map(function(q){ return q.id; });
+  [["Retry wrong", w, "Wrong answers", false],
+   ["Starred", st, "Starred", false],
+   ["Not answered", un, "Unanswered", false],
+   ["Shuffle all", QS.map(function(q){ return q.id; }), "Shuffled", true]].forEach(function(x){
+    var b = el("button");
+    b.appendChild(el("span", null, x[0]));
+    if (!x[3]) b.appendChild(el("span", "cnt", String(x[1].length)));
+    if (!x[1].length) b.disabled = true;
+    else b.addEventListener("click", function(){ startQuiz(x[1], x[2], x[3]); });
+    host.appendChild(b);
+  });
+}
+
 /* ── filters ───────────────────────────────────────────── */
 var F = {paper:"all", topic:"all", state:"all", text:""};
 function buildChips(){
@@ -553,7 +665,7 @@ function buildChips(){
     var b = el("button", "chip");
     b.innerHTML = esc(label) + (count != null ? '<span class="n">' + count + "</span>" : "");
     b.setAttribute("aria-pressed", F[key] === val ? "true" : "false");
-    b.addEventListener("click", function(){ F[key] = val; buildChips(); drawList(); });
+    b.addEventListener("click", function(){ F[key] = val; buildChips(); drawList(); drawFcount(); });
     host.appendChild(b);
   }
   add(fp, "paper", "all", "All", QS.length);
@@ -574,7 +686,19 @@ function buildChips(){
   add(fs, "state", "star", "Starred", starIds().length);
   add(fs, "state", "note", "With a BIOS note", QS.filter(function(q){ return q.note; }).length);
   add(fs, "state", "printed", "As printed", QS.filter(function(q){ return q.asprinted; }).length);
+  drawFcount();
 }
+var fbtn = document.getElementById("fbtn"), tool = fbtn.closest(".tool");
+fbtn.addEventListener("click", function(){
+  var open = tool.classList.toggle("open");
+  fbtn.setAttribute("aria-expanded", open ? "true" : "false");
+});
+function drawFcount(){
+  var n = (F.paper !== "all" ? 1 : 0) + (F.topic !== "all" ? 1 : 0) + (F.state !== "all" ? 1 : 0);
+  var c = document.getElementById("fcount");
+  c.textContent = String(n); c.hidden = n === 0;
+}
+
 function match(q){
   if (F.paper !== "all" && F.paper !== q.paper && F.paper !== PBY[q.paper].part) return false;
   if (F.topic !== "all" && F.topic !== q.topic) return false;
@@ -686,7 +810,7 @@ function pick(q, letter){
   S.answers[q.id] = letter; save();
   var old = document.getElementById("card-" + q.id);
   if (old) old.replaceWith(card(q));
-  drawStrip(); railHTML(document.getElementById("rail-study")); buildChips();
+  drawStrip(); railHTML(document.getElementById("rail-study")); buildChips(); drawQuick();
 }
 
 /* ── study list ────────────────────────────────────────── */
@@ -765,7 +889,7 @@ function drawQuiz(){
     }
   }));
 
-  var nav = el("div", "row");
+  var nav = el("div", "row qnav");
   var prev = el("button", "btn sm", "← Previous");
   prev.disabled = Z.i === 0;
   prev.addEventListener("click", function(){ if (Z.i > 0) { Z.i--; drawQuiz(); } });
@@ -782,10 +906,11 @@ function drawQuiz(){
   nav.style.marginTop = "4px";
   host.appendChild(nav);
 
-  var h = el("div", "hint");
+  var h = el("div", "hint keyhint");
   h.innerHTML = 'Keys: <span class="kbd">A</span>–<span class="kbd">E</span> answer · ' +
     '<span class="kbd">→</span> next · <span class="kbd">←</span> back · <span class="kbd">S</span> star';
   host.appendChild(h);
+  host.appendChild(el("div", "hint swipehint", "Swipe left or right to move between questions."));
 }
 function startSet(kind){
   var ids = QS.filter(function(q){
@@ -879,22 +1004,43 @@ var VIEWS = ["home", "study", "quiz"];
 function go(v){
   if (VIEWS.indexOf(v) === -1) v = "home";
   VIEWS.forEach(function(x){ document.getElementById("v-" + x).hidden = x !== v; });
-  Array.prototype.forEach.call(document.getElementById("tabs").children, function(b){
-    b.setAttribute("aria-current", b.dataset.view === v ? "true" : "false"); });
+  ["tabs", "bbar"].forEach(function(id){
+    [].forEach.call(document.getElementById(id).children, function(b){
+      b.setAttribute("aria-current", b.dataset.view === v ? "true" : "false"); }); });
   if (location.hash.slice(1) !== v) history.replaceState(null, "", "#" + v);
-  if (v === "study") { buildChips(); drawList(); railHTML(document.getElementById("rail-study")); }
+  if (v === "study") { buildChips(); drawQuick(); drawList(); railHTML(document.getElementById("rail-study")); }
   if (v === "home") { drawPapers(); railHTML(document.getElementById("rail-home")); }
   if (v === "quiz") drawQuiz();
   drawStrip();
 }
 function redraw(){
   drawStrip(); buildChips();
-  if (!document.getElementById("v-study").hidden) { drawList(); railHTML(document.getElementById("rail-study")); }
+  if (!document.getElementById("v-study").hidden) { drawQuick(); drawList(); railHTML(document.getElementById("rail-study")); }
   if (!document.getElementById("v-home").hidden) { drawPapers(); railHTML(document.getElementById("rail-home")); }
   if (!document.getElementById("v-quiz").hidden) drawQuiz();
 }
-Array.prototype.forEach.call(document.getElementById("tabs").children, function(b){
+[].forEach.call(document.getElementById("tabs").children, function(b){
   b.addEventListener("click", function(){ go(b.dataset.view); }); });
+[].forEach.call(document.getElementById("bbar").children, function(b){
+  b.addEventListener("click", function(){ go(b.dataset.view); window.scrollTo({top:0}); }); });
+
+/* swipe between quiz questions on a touch screen */
+(function(){
+  var host = document.getElementById("v-quiz"), x0 = 0, y0 = 0, t0 = 0;
+  host.addEventListener("touchstart", function(e){
+    if (e.touches.length !== 1) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+  }, {passive:true});
+  host.addEventListener("touchend", function(e){
+    if (!Z || Z.done || !t0) return;
+    var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+    t0 = 0;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 2) return;
+    if (dx < 0) { if (Z.i < Z.ids.length - 1) { Z.i++; drawQuiz(); }
+                  else { Z.done = true; drawQuiz(); window.scrollTo({top:0}); } }
+    else if (Z.i > 0) { Z.i--; drawQuiz(); }
+  }, {passive:true});
+})();
 document.querySelectorAll("[data-start]").forEach(function(b){
   b.addEventListener("click", function(){ startSet(b.dataset.start); }); });
 document.querySelectorAll("[data-go]").forEach(function(b){
