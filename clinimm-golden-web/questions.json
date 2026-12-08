@@ -1,0 +1,2295 @@
+{
+ "papers": [
+  {
+   "id": "e1",
+   "part": "theory",
+   "title": "Exam 1",
+   "full": "Clinical immunology, 21 November 2023",
+   "note": "Dr. Abeer Maulan's own paper. 30 questions."
+  },
+  {
+   "id": "e2",
+   "part": "theory",
+   "title": "Exam 2",
+   "full": "First exam, clinical immunology, November 2023 (year 2023-2024)",
+   "note": "The same course, the earlier sitting. 30 questions; many repeat exam 1 with new wording."
+  },
+  {
+   "id": "e3",
+   "part": "practical",
+   "title": "Exam 3",
+   "full": "Practical immunology, 6 May 2024",
+   "note": "From Dr. Abeer's file, the questions that were not crossed out. Five options each."
+  },
+  {
+   "id": "qb",
+   "part": "practical",
+   "title": "Practical exam Q B",
+   "full": "Practical paper, form Q B (photographed exam paper)",
+   "note": "The ten practical questions with the answers circled on the paper. Form Q A carries the same ten in another order."
+  }
+ ],
+ "questions": [
+  {
+   "id": "A01",
+   "paper": "e1",
+   "n": 1,
+   "topic": "RA",
+   "stem": "About etiology of rheumatoid arthritis (RA) all of the following statement are true except:",
+   "options": [
+    [
+     "A",
+     "genetic factor HLA-DR15"
+    ],
+    [
+     "B",
+     "hormonal factor"
+    ],
+    [
+     "C",
+     "enviromental factor"
+    ],
+    [
+     "D",
+     "causes are unknown"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 1
+  },
+  {
+   "id": "A02",
+   "paper": "e1",
+   "n": 2,
+   "topic": "RA",
+   "stem": "one of these tests are not used in the diagnosis of rheumatoid arthritis:",
+   "options": [
+    [
+     "A",
+     "anti-ccp"
+    ],
+    [
+     "B",
+     "RF"
+    ],
+    [
+     "C",
+     "ESR"
+    ],
+    [
+     "D",
+     "anti-gliadin antibody"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 2
+  },
+  {
+   "id": "A03",
+   "paper": "e1",
+   "n": 3,
+   "topic": "RA",
+   "stem": "Morning stiffness,joint pain at both side of the body are symptoms of:",
+   "options": [
+    [
+     "A",
+     "RA"
+    ],
+    [
+     "B",
+     "SLE"
+    ],
+    [
+     "C",
+     "AS"
+    ],
+    [
+     "D",
+     "SS"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 3
+  },
+  {
+   "id": "A04",
+   "paper": "e1",
+   "n": 4,
+   "topic": "RA",
+   "stem": "which gene has a strong association with rheumatoid arthritis:",
+   "options": [
+    [
+     "A",
+     "HLA-DR4"
+    ],
+    [
+     "B",
+     "HLA-DR5"
+    ],
+    [
+     "C",
+     "HLA-DR6"
+    ],
+    [
+     "D",
+     "HLA-DR8"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 4
+  },
+  {
+   "id": "A05",
+   "paper": "e1",
+   "n": 5,
+   "topic": "RA",
+   "stem": "Rheumatic factor is",
+   "options": [
+    [
+     "A",
+     "IgG"
+    ],
+    [
+     "B",
+     "IgM"
+    ],
+    [
+     "C",
+     "IgM against fc portin of IgG"
+    ],
+    [
+     "D",
+     "IgE"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 5
+  },
+  {
+   "id": "A06",
+   "paper": "e1",
+   "n": 6,
+   "topic": "SLE",
+   "stem": "The most symptom associated with systemic lupus erythematosus:",
+   "options": [
+    [
+     "A",
+     "malar rash"
+    ],
+    [
+     "B",
+     "joints pain"
+    ],
+    [
+     "C",
+     "dry mouth"
+    ],
+    [
+     "D",
+     "eye burning"
+    ]
+   ],
+   "answer": "A",
+   "note": "The doctor's answer is malar rash — the most characteristic sign of SLE. Note that joint pain (arthralgia) is actually the most frequent symptom in many textbooks.",
+   "asprinted": false,
+   "seq": 6
+  },
+  {
+   "id": "A07",
+   "paper": "e1",
+   "n": 7,
+   "topic": "SLE",
+   "stem": "about SLE all of the following statements are true except:",
+   "options": [
+    [
+     "A",
+     "chronic systemic inflammatory disease"
+    ],
+    [
+     "B",
+     "caused by autoantibodies"
+    ],
+    [
+     "C",
+     "male more than female"
+    ],
+    [
+     "D",
+     "cause diverse clinical manifestations"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 7
+  },
+  {
+   "id": "A08",
+   "paper": "e1",
+   "n": 8,
+   "topic": "SLE",
+   "stem": "Pathogenesis of SLE all of the following are true except",
+   "options": [
+    [
+     "A",
+     "hyperactive B cell/T cell ratio"
+    ],
+    [
+     "B",
+     "autoantibodies"
+    ],
+    [
+     "C",
+     "impaired tolerance"
+    ],
+    [
+     "D",
+     "low ratio of CD4:CD8 T cell"
+    ]
+   ],
+   "answer": "D",
+   "note": "Doctor's answer: d. Note: many references actually report a LOW CD4:CD8 ratio in active SLE (CD4 lymphopenia), so this item is debatable — answer d in her exam.",
+   "asprinted": false,
+   "seq": 8
+  },
+  {
+   "id": "A09",
+   "paper": "e1",
+   "n": 9,
+   "topic": "SLE",
+   "stem": "Hallmark indicator of SLE is:",
+   "options": [
+    [
+     "A",
+     "platelet"
+    ],
+    [
+     "B",
+     "neutrophil"
+    ],
+    [
+     "C",
+     "autoantibodies"
+    ],
+    [
+     "D",
+     "T lymphocyte"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 9
+  },
+  {
+   "id": "A10",
+   "paper": "e1",
+   "n": 10,
+   "topic": "SLE",
+   "stem": "Test with high sensitivity and specificity for SLE diagnosis:",
+   "options": [
+    [
+     "A",
+     "anti-dsDNA"
+    ],
+    [
+     "B",
+     "anti-Ro"
+    ],
+    [
+     "C",
+     "anti-La"
+    ],
+    [
+     "D",
+     "anti Scl 70"
+    ]
+   ],
+   "answer": "A",
+   "note": "Correct among the options. Remember: ANA is the most sensitive test (screening); anti-dsDNA and anti-Sm are the most specific.",
+   "asprinted": false,
+   "seq": 10
+  },
+  {
+   "id": "A11",
+   "paper": "e1",
+   "n": 11,
+   "topic": "AS",
+   "stem": "Ankylosing spondylitis is a type of ___ that affects the ___",
+   "options": [
+    [
+     "A",
+     "Infection that affects the spine"
+    ],
+    [
+     "B",
+     "Arthritis that affects the knees"
+    ],
+    [
+     "C",
+     "Inflammation that affects the brain"
+    ],
+    [
+     "D",
+     "Arthritis that affects the spine"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 11
+  },
+  {
+   "id": "A12",
+   "paper": "e1",
+   "n": 12,
+   "topic": "AS",
+   "stem": "What is a serious complication of ankylosing spondylitis?",
+   "options": [
+    [
+     "A",
+     "Difficulty breathing"
+    ],
+    [
+     "B",
+     "Colorblindness"
+    ],
+    [
+     "C",
+     "Throat infections"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 12
+  },
+  {
+   "id": "A13",
+   "paper": "e1",
+   "n": 13,
+   "topic": "AS",
+   "stem": "Criteria of AS Classification include pain in lower spine characterised by the following except:",
+   "options": [
+    [
+     "A",
+     "Onset at age < 45 years"
+    ],
+    [
+     "B",
+     "Insidious onset"
+    ],
+    [
+     "C",
+     "Increased by exercise"
+    ],
+    [
+     "D",
+     "Associated with morning stiffness"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 13
+  },
+  {
+   "id": "A14",
+   "paper": "e1",
+   "n": 14,
+   "topic": "AS",
+   "stem": "nearly 90% of patients with Ankylosing Spondylitis are born with",
+   "options": [
+    [
+     "A",
+     "HLA-DR2"
+    ],
+    [
+     "B",
+     "HLA-DR4"
+    ],
+    [
+     "C",
+     "HLA-B27"
+    ],
+    [
+     "D",
+     "HLA-DQ1"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 14
+  },
+  {
+   "id": "A15",
+   "paper": "e1",
+   "n": 15,
+   "topic": "AS",
+   "stem": "Which of the following is the most frequent initial manifestation of ankylosing spondylitis?",
+   "options": [
+    [
+     "A",
+     "Acute iritis"
+    ],
+    [
+     "B",
+     "Hemoptysis"
+    ],
+    [
+     "C",
+     "Hip arthritis"
+    ],
+    [
+     "D",
+     "Inflammatory back pain"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 15
+  },
+  {
+   "id": "A16",
+   "paper": "e1",
+   "n": 16,
+   "topic": "Behcet",
+   "stem": "Inflammation of small blood vessels caused by",
+   "options": [
+    [
+     "A",
+     "rheumatoid arthritis"
+    ],
+    [
+     "B",
+     "ankylosing spondylitis"
+    ],
+    [
+     "C",
+     "behcet disease"
+    ],
+    [
+     "D",
+     "celiac disease"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 16
+  },
+  {
+   "id": "A17",
+   "paper": "e1",
+   "n": 17,
+   "topic": "Behcet",
+   "stem": "International Clinical Criteria for Behcet's Disease include recurrent oral ulcerations (apthous or herpetiform)",
+   "options": [
+    [
+     "A",
+     "one time at one year"
+    ],
+    [
+     "B",
+     "two times at one year"
+    ],
+    [
+     "C",
+     "three times at one year"
+    ],
+    [
+     "D",
+     "none time at one year"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 17
+  },
+  {
+   "id": "A18",
+   "paper": "e1",
+   "n": 18,
+   "topic": "PsA",
+   "stem": "What is psoriatic arthritis?",
+   "options": [
+    [
+     "A",
+     "type of arthritis seen in people with psoriasis"
+    ],
+    [
+     "B",
+     "Arthritis of the hands only"
+    ],
+    [
+     "C",
+     "Arthritis of the hands and feet"
+    ],
+    [
+     "D",
+     "Arthritis of the spine"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 18
+  },
+  {
+   "id": "A19",
+   "paper": "e1",
+   "n": 19,
+   "topic": "PsA",
+   "stem": "What are risk factors for developing psoriatic arthritis?",
+   "options": [
+    [
+     "A",
+     "Age"
+    ],
+    [
+     "B",
+     "Diet"
+    ],
+    [
+     "C",
+     "Genetics"
+    ],
+    [
+     "D",
+     "Hygiene"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 19
+  },
+  {
+   "id": "A20",
+   "paper": "e1",
+   "n": 20,
+   "topic": "PsA",
+   "stem": "What are common symptoms of psoriatic arthritis?",
+   "options": [
+    [
+     "A",
+     "Scales, itching skin, and joint pain"
+    ],
+    [
+     "B",
+     "Skin redness and joint swelling"
+    ],
+    [
+     "C",
+     "Thickening of the skin and reduced joint movement"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 20
+  },
+  {
+   "id": "A21",
+   "paper": "e1",
+   "n": 21,
+   "topic": "Sjogren",
+   "stem": "People with dry eyes (xerophthalmia) suffered from which of the following?",
+   "options": [
+    [
+     "A",
+     "Sjögren syndrome"
+    ],
+    [
+     "B",
+     "behcet disease"
+    ],
+    [
+     "C",
+     "psoriatic arthritis"
+    ],
+    [
+     "D",
+     "celiac disease"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 21
+  },
+  {
+   "id": "A22",
+   "paper": "e1",
+   "n": 22,
+   "topic": "Sjogren",
+   "stem": "Sjogren's syndrome affects",
+   "options": [
+    [
+     "A",
+     "Exocrine glands"
+    ],
+    [
+     "B",
+     "Paracrine glands"
+    ],
+    [
+     "C",
+     "Endocrine glands"
+    ],
+    [
+     "D",
+     "Autocrine glands"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 22
+  },
+  {
+   "id": "A23",
+   "paper": "e1",
+   "n": 23,
+   "topic": "Sjogren",
+   "stem": "Highest specific test for SS:",
+   "options": [
+    [
+     "A",
+     "Anti-SS-A (anti-Ro)"
+    ],
+    [
+     "B",
+     "anti-SS-B (anti-La)"
+    ],
+    [
+     "C",
+     "ANA"
+    ],
+    [
+     "D",
+     "RF"
+    ]
+   ],
+   "answer": "B",
+   "note": "",
+   "asprinted": false,
+   "seq": 23
+  },
+  {
+   "id": "A24",
+   "paper": "e1",
+   "n": 24,
+   "topic": "Celiac",
+   "stem": "Which of these is a symptom of celiac disease?",
+   "options": [
+    [
+     "A",
+     "Weight loss"
+    ],
+    [
+     "B",
+     "Excessive gas"
+    ],
+    [
+     "C",
+     "Diarrhea"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 24
+  },
+  {
+   "id": "A25",
+   "paper": "e1",
+   "n": 25,
+   "topic": "Celiac",
+   "stem": "How is celiac disease diagnosed?",
+   "options": [
+    [
+     "A",
+     "blood test that measures antibodies"
+    ],
+    [
+     "B",
+     "A bone scan"
+    ],
+    [
+     "C",
+     "A biopsy of the small intestine"
+    ],
+    [
+     "D",
+     "A and C"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 25
+  },
+  {
+   "id": "A26",
+   "paper": "e1",
+   "n": 26,
+   "topic": "Celiac",
+   "stem": "People with celiac disease can't eat which kind of food?",
+   "options": [
+    [
+     "A",
+     "Fruits, especially strawberries"
+    ],
+    [
+     "B",
+     "Dairy products, especially milk"
+    ],
+    [
+     "C",
+     "Peanuts and nuts"
+    ],
+    [
+     "D",
+     "Grains, especially wheat, rye, and barley"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 26
+  },
+  {
+   "id": "A27",
+   "paper": "e1",
+   "n": 27,
+   "topic": "Celiac",
+   "stem": "Which of the following diagnostic tests has a sensitivity and specificity > 90% for celiac disease?",
+   "options": [
+    [
+     "A",
+     "Anti-tissue transglutaminase antibody"
+    ],
+    [
+     "B",
+     "Small-bowel biopsy from the second portion of the duodenum"
+    ],
+    [
+     "C",
+     "Protein malabsorption suggested by hypoproteinemia and hypoalbuminemia"
+    ],
+    [
+     "D",
+     "Human leukocyte antigen (HLA) DQ2/DQ8 test"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 27
+  },
+  {
+   "id": "A28",
+   "paper": "e1",
+   "n": 28,
+   "topic": "Celiac",
+   "stem": "Which of the following accounts for the diarrhea and abdominal discomfort in patients with celiac disease?",
+   "options": [
+    [
+     "A",
+     "Intestinal pseudo-obstruction"
+    ],
+    [
+     "B",
+     "Incomplete digestion"
+    ],
+    [
+     "C",
+     "Malabsorption"
+    ],
+    [
+     "D",
+     "Irritable bowel"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 28
+  },
+  {
+   "id": "A29",
+   "paper": "e1",
+   "n": 29,
+   "topic": "Celiac",
+   "stem": "Celiac disease originates as the result of a combined action involving",
+   "options": [
+    [
+     "A",
+     "age and diet"
+    ],
+    [
+     "B",
+     "age and weight"
+    ],
+    [
+     "C",
+     "heredity and age"
+    ],
+    [
+     "D",
+     "adaptive and innate immunity"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 29
+  },
+  {
+   "id": "A30",
+   "paper": "e1",
+   "n": 30,
+   "topic": "Celiac",
+   "stem": "Which of the following antibodies commonly appear in patients with celiac disease?",
+   "options": [
+    [
+     "A",
+     "Antigliadin antibodies"
+    ],
+    [
+     "B",
+     "Antiendomysial antibodies"
+    ],
+    [
+     "C",
+     "Tissue transglutaminase (tTG)"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 30
+  },
+  {
+   "id": "A31",
+   "paper": "e2",
+   "n": 31,
+   "topic": "RA",
+   "stem": "About rhamatoid artritis(RA) all of the following statements are true except:",
+   "options": [
+    [
+     "A",
+     "chronic systemic inflammatory disease"
+    ],
+    [
+     "B",
+     "ivolving the synovial membrane of multiple joints"
+    ],
+    [
+     "C",
+     "male affected more than female"
+    ],
+    [
+     "D",
+     "progressive disease"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 31
+  },
+  {
+   "id": "A32",
+   "paper": "e2",
+   "n": 32,
+   "topic": "RA",
+   "stem": "About etiology of rheumatoid arthritis (RA) all of the following statement are true except:",
+   "options": [
+    [
+     "A",
+     "genetic factor HLA-DR8"
+    ],
+    [
+     "B",
+     "hormonal factor"
+    ],
+    [
+     "C",
+     "enviromental factor"
+    ],
+    [
+     "D",
+     "causes are unknown"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 32
+  },
+  {
+   "id": "A33",
+   "paper": "e2",
+   "n": 33,
+   "topic": "RA",
+   "stem": "Morning stiffness,joint pain at both side of the body are symptoms of:",
+   "options": [
+    [
+     "A",
+     "RA"
+    ],
+    [
+     "B",
+     "SLE"
+    ],
+    [
+     "C",
+     "AS"
+    ],
+    [
+     "D",
+     "SS"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 33
+  },
+  {
+   "id": "A34",
+   "paper": "e2",
+   "n": 34,
+   "topic": "RA",
+   "stem": "Specific diagnostic test for rheumatoid arthritis:",
+   "options": [
+    [
+     "A",
+     "ANA"
+    ],
+    [
+     "B",
+     "RF"
+    ],
+    [
+     "C",
+     "anti-CCP"
+    ],
+    [
+     "D",
+     "ESR"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 34
+  },
+  {
+   "id": "A35",
+   "paper": "e2",
+   "n": 35,
+   "topic": "RA",
+   "stem": "Rheumatic factor is",
+   "options": [
+    [
+     "A",
+     "IgG"
+    ],
+    [
+     "B",
+     "IgM"
+    ],
+    [
+     "C",
+     "IgM against fc portin of IgG"
+    ],
+    [
+     "D",
+     "IgE"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 35
+  },
+  {
+   "id": "A36",
+   "paper": "e2",
+   "n": 36,
+   "topic": "RA",
+   "stem": "The joint(s) most commonly affected in rheumatoid arthritis are",
+   "options": [
+    [
+     "A",
+     "The atlas"
+    ],
+    [
+     "B",
+     "The hands, feet and wrists"
+    ],
+    [
+     "C",
+     "The spine"
+    ],
+    [
+     "D",
+     "The patella"
+    ]
+   ],
+   "answer": "B",
+   "note": "",
+   "asprinted": false,
+   "seq": 36
+  },
+  {
+   "id": "A37",
+   "paper": "e2",
+   "n": 37,
+   "topic": "SLE",
+   "stem": "About systemic lupus erythematosis (SLE) all of the following statements are true except:",
+   "options": [
+    [
+     "A",
+     "chronic systemic inflammatory disease"
+    ],
+    [
+     "B",
+     "progressive disease"
+    ],
+    [
+     "C",
+     "female affected more than male"
+    ],
+    [
+     "D",
+     "caused by autoantibody against small blood vessels"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 37
+  },
+  {
+   "id": "A38",
+   "paper": "e2",
+   "n": 38,
+   "topic": "SLE",
+   "stem": "The most symptom associated with systemic lupus erythematosus:",
+   "options": [
+    [
+     "A",
+     "malar rash"
+    ],
+    [
+     "B",
+     "joints pain"
+    ],
+    [
+     "C",
+     "dry mouth"
+    ],
+    [
+     "D",
+     "eye burning"
+    ]
+   ],
+   "answer": "A",
+   "note": "The doctor's answer is malar rash — the most characteristic sign of SLE. Note that joint pain (arthralgia) is actually the most frequent symptom in many textbooks.",
+   "asprinted": false,
+   "seq": 38
+  },
+  {
+   "id": "A39",
+   "paper": "e2",
+   "n": 39,
+   "topic": "SLE",
+   "stem": "Genetic association with SLE:",
+   "options": [
+    [
+     "A",
+     "HLA-DR2,3"
+    ],
+    [
+     "B",
+     "HLA-DR4"
+    ],
+    [
+     "C",
+     "HLA-DR5"
+    ],
+    [
+     "D",
+     "HLA-DR8"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 39
+  },
+  {
+   "id": "A40",
+   "paper": "e2",
+   "n": 40,
+   "topic": "SLE",
+   "stem": "Pathogenesis of SLE all of the following are true except",
+   "options": [
+    [
+     "A",
+     "hyperactive B cell/T cell ratio"
+    ],
+    [
+     "B",
+     "autoantibodies"
+    ],
+    [
+     "C",
+     "impaired tolerance"
+    ],
+    [
+     "D",
+     "low ratio of CD4:CD8 T cell"
+    ]
+   ],
+   "answer": "D",
+   "note": "Doctor's answer: d. Note: many references actually report a LOW CD4:CD8 ratio in active SLE (CD4 lymphopenia), so this item is debatable — answer d in her exam.",
+   "asprinted": false,
+   "seq": 40
+  },
+  {
+   "id": "A41",
+   "paper": "e2",
+   "n": 41,
+   "topic": "SLE",
+   "stem": "Test with high sensitivity and specificity for SLE diagnosis:",
+   "options": [
+    [
+     "A",
+     "anti-dsDNA"
+    ],
+    [
+     "B",
+     "anti-Ro"
+    ],
+    [
+     "C",
+     "anti-La"
+    ],
+    [
+     "D",
+     "anti Scl 70"
+    ]
+   ],
+   "answer": "A",
+   "note": "Correct among the options. Remember: ANA is the most sensitive test (screening); anti-dsDNA and anti-Sm are the most specific.",
+   "asprinted": false,
+   "seq": 41
+  },
+  {
+   "id": "A42",
+   "paper": "e2",
+   "n": 42,
+   "topic": "AS",
+   "stem": "What group of individuals are most at risk for ankylosing spondylitis?",
+   "options": [
+    [
+     "A",
+     "men above 45 years of age"
+    ],
+    [
+     "B",
+     "women below 45 years of age"
+    ],
+    [
+     "C",
+     "men below 45 years of age"
+    ],
+    [
+     "D",
+     "women above 45 years of age"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 42
+  },
+  {
+   "id": "A43",
+   "paper": "e2",
+   "n": 43,
+   "topic": "AS",
+   "stem": "Ankylosing spondylitis is a type of ___ that affects the ___",
+   "options": [
+    [
+     "A",
+     "Infection that affects the spine"
+    ],
+    [
+     "B",
+     "Arthritis that affects the knees"
+    ],
+    [
+     "C",
+     "Inflammation that affects the brain"
+    ],
+    [
+     "D",
+     "Arthritis that affects the spine"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 43
+  },
+  {
+   "id": "A44",
+   "paper": "e2",
+   "n": 44,
+   "topic": "AS",
+   "stem": "Criteria of AS Classification include pain in lower spine characterised by the following except:",
+   "options": [
+    [
+     "A",
+     "Onset at age < 45 years"
+    ],
+    [
+     "B",
+     "Insidious onset"
+    ],
+    [
+     "C",
+     "Increased by exercise"
+    ],
+    [
+     "D",
+     "Associated with morning stiffness"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 44
+  },
+  {
+   "id": "A45",
+   "paper": "e2",
+   "n": 45,
+   "topic": "AS",
+   "stem": "nearly 90% of patients with Ankylosing Spondylitis are born with",
+   "options": [
+    [
+     "A",
+     "HLA-DR2"
+    ],
+    [
+     "B",
+     "HLA-DR4"
+    ],
+    [
+     "C",
+     "HLA-B27"
+    ],
+    [
+     "D",
+     "HLA-DQ1"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 45
+  },
+  {
+   "id": "A46",
+   "paper": "e2",
+   "n": 46,
+   "topic": "Behcet",
+   "stem": "Etiology of behcet disease;",
+   "options": [
+    [
+     "A",
+     "HLA B8"
+    ],
+    [
+     "B",
+     "HLA DR3"
+    ],
+    [
+     "C",
+     "HLA B27"
+    ],
+    [
+     "D",
+     "HLA B51"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 46
+  },
+  {
+   "id": "A47",
+   "paper": "e2",
+   "n": 47,
+   "topic": "AS",
+   "stem": "positve Schobers test indicate which of the following diseases?",
+   "options": [
+    [
+     "A",
+     "ankylosing spondylitis"
+    ],
+    [
+     "B",
+     "rhaumatoid arthritis"
+    ],
+    [
+     "C",
+     "SLE"
+    ],
+    [
+     "D",
+     "behcet disease"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 47
+  },
+  {
+   "id": "A48",
+   "paper": "e2",
+   "n": 48,
+   "topic": "PsA",
+   "stem": "Who is more at risk for psoriatic arthritis: men, or women?",
+   "options": [
+    [
+     "A",
+     "Men"
+    ],
+    [
+     "B",
+     "Women"
+    ],
+    [
+     "C",
+     "Both men and women are equally at risk"
+    ],
+    [
+     "D",
+     "Doctors are not sure"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 48
+  },
+  {
+   "id": "A49",
+   "paper": "e2",
+   "n": 49,
+   "topic": "PsA",
+   "stem": "What are common symptoms of psoriatic arthritis?",
+   "options": [
+    [
+     "A",
+     "Scales, itching skin, and joint pain"
+    ],
+    [
+     "B",
+     "Skin redness and joint swelling"
+    ],
+    [
+     "C",
+     "Thickening of the skin and reduced joint movement"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 49
+  },
+  {
+   "id": "A50",
+   "paper": "e2",
+   "n": 50,
+   "topic": "PsA",
+   "stem": "What is a health problem that also may occur with psoriasis?",
+   "options": [
+    [
+     "A",
+     "Hives"
+    ],
+    [
+     "B",
+     "Gingivitis"
+    ],
+    [
+     "C",
+     "Conjunctivitis"
+    ],
+    [
+     "D",
+     "Arthritis"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 50
+  },
+  {
+   "id": "A51",
+   "paper": "e2",
+   "n": 51,
+   "topic": "Sjogren",
+   "stem": "People with Sjögren syndrome often also have which of the following disorder",
+   "options": [
+    [
+     "A",
+     "Stomach ulcer"
+    ],
+    [
+     "B",
+     "Anemia"
+    ],
+    [
+     "C",
+     "Rheumatoid arthritis"
+    ],
+    [
+     "D",
+     "Acne"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 51
+  },
+  {
+   "id": "A52",
+   "paper": "e2",
+   "n": 52,
+   "topic": "Sjogren",
+   "stem": "Sjogren's syndrome affects",
+   "options": [
+    [
+     "A",
+     "Exocrine glands"
+    ],
+    [
+     "B",
+     "Paracrine glands"
+    ],
+    [
+     "C",
+     "Endocrine glands"
+    ],
+    [
+     "D",
+     "Autocrine glands"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 52
+  },
+  {
+   "id": "A53",
+   "paper": "e2",
+   "n": 53,
+   "topic": "Sjogren",
+   "stem": "Etiology of sjogren syndrome;",
+   "options": [
+    [
+     "A",
+     "HLA-B*8-DRB1*03 (B8 DR3)"
+    ],
+    [
+     "B",
+     "HLA B27"
+    ],
+    [
+     "C",
+     "HLA-DR3"
+    ],
+    [
+     "D",
+     "HLA-DR2"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 53
+  },
+  {
+   "id": "A54",
+   "paper": "e2",
+   "n": 54,
+   "topic": "Sjogren",
+   "stem": "Highest specific test for SS:",
+   "options": [
+    [
+     "A",
+     "Anti-SS-A (anti-Ro)"
+    ],
+    [
+     "B",
+     "anti-SS-B (anti-La)"
+    ],
+    [
+     "C",
+     "ANA"
+    ],
+    [
+     "D",
+     "RF"
+    ]
+   ],
+   "answer": "B",
+   "note": "",
+   "asprinted": false,
+   "seq": 54
+  },
+  {
+   "id": "A55",
+   "paper": "e2",
+   "n": 55,
+   "topic": "Celiac",
+   "stem": "People with celiac disease can't eat which kind of food?",
+   "options": [
+    [
+     "A",
+     "Fruits, especially strawberries"
+    ],
+    [
+     "B",
+     "Dairy products, especially milk"
+    ],
+    [
+     "C",
+     "Peanuts and nuts"
+    ],
+    [
+     "D",
+     "Grains, especially wheat, rye, and barley"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 55
+  },
+  {
+   "id": "A56",
+   "paper": "e2",
+   "n": 56,
+   "topic": "Celiac",
+   "stem": "Which of these is a symptom of celiac disease?",
+   "options": [
+    [
+     "A",
+     "Weight loss"
+    ],
+    [
+     "B",
+     "Excessive gas"
+    ],
+    [
+     "C",
+     "Diarrhea"
+    ],
+    [
+     "D",
+     "All of the above"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 56
+  },
+  {
+   "id": "A57",
+   "paper": "e2",
+   "n": 57,
+   "topic": "Celiac",
+   "stem": "How is celiac disease diagnosed?",
+   "options": [
+    [
+     "A",
+     "blood test that measures antibodies"
+    ],
+    [
+     "B",
+     "A bone scan"
+    ],
+    [
+     "C",
+     "A biopsy of the small intestine"
+    ],
+    [
+     "D",
+     "A and C"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 57
+  },
+  {
+   "id": "A58",
+   "paper": "e2",
+   "n": 58,
+   "topic": "Celiac",
+   "stem": "Which of the following diagnostic tests has a sensitivity and specificity > 90% for celiac disease?",
+   "options": [
+    [
+     "A",
+     "Anti-tissue transglutaminase antibody"
+    ],
+    [
+     "B",
+     "Small-bowel biopsy from the second portion of the duodenum"
+    ],
+    [
+     "C",
+     "Protein malabsorption suggested by hypoproteinemia and hypoalbuminemia"
+    ],
+    [
+     "D",
+     "Human leukocyte antigen (HLA) DQ2/DQ8 test"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 58
+  },
+  {
+   "id": "A59",
+   "paper": "e2",
+   "n": 59,
+   "topic": "Celiac",
+   "stem": "Which of the following accounts for the diarrhea and abdominal discomfort in patients with celiac disease?",
+   "options": [
+    [
+     "A",
+     "Intestinal pseudo-obstruction"
+    ],
+    [
+     "B",
+     "Incomplete digestion"
+    ],
+    [
+     "C",
+     "Malabsorption"
+    ],
+    [
+     "D",
+     "Irritable bowel"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 59
+  },
+  {
+   "id": "A60",
+   "paper": "e2",
+   "n": 60,
+   "topic": "Celiac",
+   "stem": "Celiac disease originates as the result of a combined action involving",
+   "options": [
+    [
+     "A",
+     "age and diet"
+    ],
+    [
+     "B",
+     "age and weight"
+    ],
+    [
+     "C",
+     "heredity and age"
+    ],
+    [
+     "D",
+     "adaptive and innate immunity"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 60
+  },
+  {
+   "id": "A61",
+   "paper": "e3",
+   "n": 61,
+   "topic": "SLE",
+   "stem": "Test with high sensitivity and specificity for SLE diagnosis:",
+   "options": [
+    [
+     "A",
+     "anti-dsDNA"
+    ],
+    [
+     "B",
+     "anti-Ro"
+    ],
+    [
+     "C",
+     "anti-La"
+    ],
+    [
+     "D",
+     "anti Scl 70"
+    ],
+    [
+     "E",
+     "anti-gliadin ab"
+    ]
+   ],
+   "answer": "A",
+   "note": "",
+   "asprinted": false,
+   "seq": 61
+  },
+  {
+   "id": "A62",
+   "paper": "e3",
+   "n": 62,
+   "topic": "RA",
+   "stem": "one of these tests are not used in the diagnosis of rheumatoid arthritis:",
+   "options": [
+    [
+     "A",
+     "anti-ccp"
+    ],
+    [
+     "B",
+     "RF"
+    ],
+    [
+     "C",
+     "ESR"
+    ],
+    [
+     "D",
+     "anti-gliadin antibody"
+    ],
+    [
+     "E",
+     "CRP"
+    ]
+   ],
+   "answer": "D",
+   "note": "",
+   "asprinted": false,
+   "seq": 62
+  },
+  {
+   "id": "A63",
+   "paper": "e3",
+   "n": 63,
+   "topic": "RA",
+   "stem": "Rheumatic factor is",
+   "options": [
+    [
+     "A",
+     "IgG"
+    ],
+    [
+     "B",
+     "IgM"
+    ],
+    [
+     "C",
+     "IgM against fc portin of IgG"
+    ],
+    [
+     "D",
+     "IgE"
+    ],
+    [
+     "E",
+     "IgA"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 63
+  },
+  {
+   "id": "A64",
+   "paper": "e3",
+   "n": 64,
+   "topic": "PsA",
+   "stem": "Which of the following cases may be attributed to the following RESULTS [Negative ANA, Negative RF, Negative ACCP with Dactylitis & Enthesitis] for a male blood sample?",
+   "options": [
+    [
+     "A",
+     "Ankylosing Spondylitis"
+    ],
+    [
+     "B",
+     "Behcet's disease"
+    ],
+    [
+     "C",
+     "Psoriatic Arthritis"
+    ],
+    [
+     "D",
+     "Rheumatoid Arthritis"
+    ],
+    [
+     "E",
+     "SLE"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 64
+  },
+  {
+   "id": "A65",
+   "paper": "e3",
+   "n": 65,
+   "topic": "Celiac",
+   "stem": "Marsh type 3 (marsh oberhuber classification) include:",
+   "options": [
+    [
+     "A",
+     "hypoplastic lesion"
+    ],
+    [
+     "B",
+     "hyperplastic lesion"
+    ],
+    [
+     "C",
+     "destructive lesion"
+    ],
+    [
+     "D",
+     "normal mucosal architecture"
+    ],
+    [
+     "E",
+     "infiltrative lesion"
+    ]
+   ],
+   "answer": "C",
+   "note": "",
+   "asprinted": false,
+   "seq": 65
+  },
+  {
+   "id": "A66",
+   "paper": "e3",
+   "n": 66,
+   "topic": "Celiac",
+   "stem": "Marsh type 1 (marsh oberhuber classification) include:",
+   "options": [
+    [
+     "A",
+     "hypoplastic lesion"
+    ],
+    [
+     "B",
+     "hyperplastic lesion"
+    ],
+    [
+     "C",
+     "destructive lesion"
+    ],
+    [
+     "D",
+     "normal mucosal architecture"
+    ],
+    [
+     "E",
+     "infiltrative lesion"
+    ]
+   ],
+   "answer": "E",
+   "note": "",
+   "asprinted": false,
+   "seq": 66
+  },
+  {
+   "id": "A67",
+   "paper": "e3",
+   "n": 67,
+   "topic": "Celiac",
+   "stem": "“Gold standard” for CD screening:",
+   "options": [
+    [
+     "A",
+     "AGA"
+    ],
+    [
+     "B",
+     "EMA"
+    ],
+    [
+     "C",
+     "anti tTG abs"
+    ],
+    [
+     "D",
+     "anti reticulin abs"
+    ],
+    [
+     "E",
+     "anti ccp"
+    ]
+   ],
+   "answer": "B",
+   "note": "Correct as the serological gold standard (EMA ≈ 100% specific). Note: anti-tTG IgA is the first-line screening test, and small-bowel biopsy is the gold standard for the final diagnosis. ‫‪Clinical Immunology‬‬ ‫)‪Clinical immunity — lecture MCQs (lectures 2 to 6‬‬ ‫· ‪INSTRUCTOR‬‬ ‫‪BIOS · Telegram @BIOS0t‬‬",
+   "asprinted": false,
+   "seq": 67
+  },
+  {
+   "id": "B01",
+   "paper": "qb",
+   "n": 1,
+   "topic": "Celiac",
+   "stem": "Marsh type 4(marsh oberhuber classification) include:",
+   "options": [
+    [
+     "A",
+     "hypoplastic lesion"
+    ],
+    [
+     "B",
+     "hyperplastic lesion"
+    ],
+    [
+     "C",
+     "destructive lesion"
+    ],
+    [
+     "D",
+     "normal mucosal architucture"
+    ]
+   ],
+   "answer": "A",
+   "note": "Marsh type 4 is the **hypoplastic** lesion: total villous atrophy with crypt hypoplasia, irreversible and unresponsive to gluten withdrawal — refractory celiac disease. The other three options name the other types: hyperplastic is type 2, destructive is type 3, and a normal mucosal architecture is type 0 (and type 1). The paper spells the last option “architucture” for **architecture**, in this question and the next.",
+   "asprinted": true,
+   "seq": 68
+  },
+  {
+   "id": "B02",
+   "paper": "qb",
+   "n": 2,
+   "topic": "Celiac",
+   "stem": "Marsh type 0 include:",
+   "options": [
+    [
+     "A",
+     "hypoplastic lesion"
+    ],
+    [
+     "B",
+     "hyperplastic lesion"
+    ],
+    [
+     "C",
+     "destructive lesion"
+    ],
+    [
+     "D",
+     "normal mucosal architucture"
+    ]
+   ],
+   "answer": "D",
+   "note": "Type 0 is the **normal stage** of the small-bowel mucosa, so the answer is the normal mucosal architecture. Note that type 1 (infiltrative) also has a **normal mucosal architecture**, but with the villous epithelium infiltrated by intraepithelial lymphocytes; since type 1 is not among the options and the other three name the lesions of types 2, 3 and 4, option **d** is the only possible one here.",
+   "asprinted": false,
+   "seq": 69
+  },
+  {
+   "id": "B03",
+   "paper": "qb",
+   "n": 3,
+   "topic": "Celiac",
+   "stem": "Gold standard” for CD screening",
+   "options": [
+    [
+     "A",
+     "AGA"
+    ],
+    [
+     "B",
+     "EMA"
+    ],
+    [
+     "C",
+     "anti tTG abs"
+    ],
+    [
+     "D",
+     "anti reticulin abs"
+    ]
+   ],
+   "answer": "B",
+   "note": "The lecture states it in these very words: **anti-endomysial antibodies (EMA)** are used as the “gold standard” for CD **screening**, because of their high sensitivity and specificity. Do not confuse it with the gold standard for **diagnosis**, which is the **small-bowel biopsy** (histology). The paper prints the words `Gold standard` with a closing quotation mark and no opening one.",
+   "asprinted": true,
+   "seq": 70
+  },
+  {
+   "id": "B04",
+   "paper": "qb",
+   "n": 4,
+   "topic": "SLE",
+   "stem": "Antinuclear antibodies test performed in the diagnosis of",
+   "options": [
+    [
+     "A",
+     "systemic lupus erythmatosus"
+    ],
+    [
+     "B",
+     "rhaumatoid arthritis"
+    ],
+    [
+     "C",
+     "acute leukemia"
+    ],
+    [
+     "D",
+     "thyroid disease"
+    ]
+   ],
+   "answer": "A",
+   "note": "The antinuclear antibody test is the **screening test of systemic lupus erythematosus**, in which it is positive in almost every patient. It can also be positive in rheumatoid arthritis and in Sjögren's syndrome, but it is not the test by which either of them is diagnosed — those have anti-CCP and anti-Ro/La. The paper spells “**erythmatosus**” for *erythematosus* and “**rhaumatoid**” for *rheumatoid*.",
+   "asprinted": true,
+   "seq": 71
+  },
+  {
+   "id": "B05",
+   "paper": "qb",
+   "n": 5,
+   "topic": "Sjogren",
+   "stem": "Schirmer’s test to quantify the amount of tear production in screening of",
+   "options": [
+    [
+     "A",
+     "behcet disease"
+    ],
+    [
+     "B",
+     "sjogren syndrome"
+    ],
+    [
+     "C",
+     "SLE"
+    ],
+    [
+     "D",
+     "RA"
+    ]
+   ],
+   "answer": "B",
+   "note": "The lecture gives it as the **first** of the diagnostic tests of Sjögren's syndrome: lachrymal function is assessed by Schirmer's test to quantify the amount of tear production, with a slip of sterile filter paper placed in the lower eyelid. The question itself quotes that sentence word for word.",
+   "asprinted": false,
+   "seq": 72
+  },
+  {
+   "id": "B06",
+   "paper": "qb",
+   "n": 6,
+   "topic": "RA",
+   "stem": "Anti-CCP specific test for diagnoses of",
+   "options": [
+    [
+     "A",
+     "rheumatoid arthritis"
+    ],
+    [
+     "B",
+     "SLE"
+    ],
+    [
+     "C",
+     "behcet disease"
+    ],
+    [
+     "D",
+     "celiac disease"
+    ]
+   ],
+   "answer": "A",
+   "note": "Antibodies to **cyclic citrullinated peptide** are the specific marker of **rheumatoid arthritis**: their specificity is far higher than that of the rheumatoid factor, and they may appear years before the joint disease. The paper writes “diagnoses of” where it means **diagnosis of**.",
+   "asprinted": true,
+   "seq": 73
+  },
+  {
+   "id": "B07",
+   "paper": "qb",
+   "n": 7,
+   "topic": "SLE",
+   "stem": "specific test for diagnosis of SLE",
+   "options": [
+    [
+     "A",
+     "anti Sm"
+    ],
+    [
+     "B",
+     "anti Ro"
+    ],
+    [
+     "C",
+     "anti La"
+    ],
+    [
+     "D",
+     "anti Scl 70"
+    ]
+   ],
+   "answer": "A",
+   "note": "**Anti-Sm** (anti-Smith) is the antibody specific for systemic lupus erythematosus — present in a minority of patients but almost never in anything else. Anti-Ro (SS-A) and anti-La (SS-B) are the antibodies of **Sjögren's syndrome**, and anti-Scl-70 belongs to **systemic sclerosis**.",
+   "asprinted": false,
+   "seq": 74
+  },
+  {
+   "id": "B08",
+   "paper": "qb",
+   "n": 8,
+   "topic": "Celiac",
+   "stem": "In celiac disease screen the test used in children below 2 years of age",
+   "options": [
+    [
+     "A",
+     "anti endomyseal antibodies EMA"
+    ],
+    [
+     "B",
+     "anti gliadin antibodies AGA"
+    ],
+    [
+     "C",
+     "anti tissue transglutaminase tTG"
+    ],
+    [
+     "D",
+     "anti reticuline antibodies"
+    ]
+   ],
+   "answer": "B",
+   "note": "The lecture says that anti-gliadin antibodies are **not specific** for celiac disease, since they are also found in healthy people and in other gastrointestinal diseases — “**except in children younger than 2 years of age, in whom AGA measure is more sensitive test**”. EMA, by contrast, gives **false negatives in young children** and in IgA deficiency, which is exactly why it is not the one used below two years. The paper spells “endomyseal” for *endomysial* and “reticuline” for *reticulin*.",
+   "asprinted": true,
+   "seq": 75
+  },
+  {
+   "id": "B09",
+   "paper": "qb",
+   "n": 9,
+   "topic": "Sjogren",
+   "stem": "Indirect immunofluroescence test pattern in Sjogren syndrome",
+   "options": [
+    [
+     "A",
+     "homogenous"
+    ],
+    [
+     "B",
+     "speckled"
+    ],
+    [
+     "C",
+     "nucleolar"
+    ],
+    [
+     "D",
+     "peripheral"
+    ]
+   ],
+   "answer": "B",
+   "note": "The lecture states that antinuclear antibodies of the **speckled type** are present in most cases of primary Sjögren's syndrome. The homogeneous pattern points to SLE and drug-induced lupus, the nucleolar pattern to systemic sclerosis, and the peripheral (rim) pattern to anti-dsDNA in SLE. The paper spells “immuno**fluro**escence” for *immunofluorescence* and “homogenous” for *homogeneous*.",
+   "asprinted": true,
+   "seq": 76
+  },
+  {
+   "id": "B10",
+   "paper": "qb",
+   "n": 10,
+   "topic": "Technique",
+   "stem": "ELISA is",
+   "options": [
+    [
+     "A",
+     "enzyme linked immunosorbent assay"
+    ],
+    [
+     "B",
+     "indirect immunofluorescence test"
+    ],
+    [
+     "C",
+     "direct immunofluorescence test"
+    ],
+    [
+     "D",
+     "western blot test"
+    ]
+   ],
+   "answer": "A",
+   "note": "`ELISA` is simply the initials of **E**nzyme **L**inked **I**mmuno**S**orbent **A**ssay; the lecture names it the **most used method** today for the celiac serological tests. The other three options are other techniques, each with its own name.",
+   "asprinted": false,
+   "seq": 77
+  }
+ ]
+}
