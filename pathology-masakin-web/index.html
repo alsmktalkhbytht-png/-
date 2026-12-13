@@ -1,0 +1,1169 @@
+<title>صمونة المساكين</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:wght@500;600&display=swap">
+
+<style>
+/* Layout: an Arabic right-to-left console — header, a column of English question
+   cards reading left-to-right inside it, and a progress rail beside them. */
+:root{
+  --band:#3d1b26; --band-ink:#f7f1ee; --band-dim:#c9b4a5;
+  --bg:#f4ece7; --surface:#fff; --surface-2:#faf4f1; --sunken:#efe4de;
+  --ink:#2e1a20; --ink-2:#6d555d; --ink-3:#9a8188;
+  --line:#e3d4ca; --line-2:#d2bdb1;
+  --accent:#8c3a4e; --accent-ink:#fff; --accent-soft:#f6e6e8;
+  --ok:#1a6a4e; --ok-soft:#e4f1ea; --ok-line:#a8d4bf;
+  --no:#a62f2a; --no-soft:#fae6e3; --no-line:#e8b3ad;
+  --star:#9a6b16; --star-soft:#f7edd9;
+  --ff-ar:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ff-en:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ff-d:"Spectral",Georgia,"Times New Roman",serif;
+  --ff-m:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --qsize:18px; --osize:14.5px;
+  --r:10px; --r-l:16px;
+  --shadow:0 1px 2px rgba(46,26,32,.05), 0 8px 24px -16px rgba(46,26,32,.3);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --band:#120b0e; --band-ink:#f1e5e0; --band-dim:#a98f85;
+    --bg:#150e11; --surface:#1e1518; --surface-2:#251a1e; --sunken:#120c0e;
+    --ink:#f3e8e4; --ink-2:#bda69e; --ink-3:#8d746d;
+    --line:#352429; --line-2:#4a3339;
+    --accent:#e3a0ad; --accent-ink:#2a1017; --accent-soft:#33202a;
+    --ok:#6fcfa4; --ok-soft:#14302a; --ok-line:#2d6a53;
+    --no:#f0897f; --no-soft:#361b1b; --no-line:#7a3a35;
+    --star:#e2b55f; --star-soft:#322714;
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 30px -18px rgba(0,0,0,.9);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --band:#120b0e; --band-ink:#f1e5e0; --band-dim:#a98f85;
+  --bg:#150e11; --surface:#1e1518; --surface-2:#251a1e; --sunken:#120c0e;
+  --ink:#f3e8e4; --ink-2:#bda69e; --ink-3:#8d746d;
+  --line:#352429; --line-2:#4a3339;
+  --accent:#e3a0ad; --accent-ink:#2a1017; --accent-soft:#33202a;
+  --ok:#6fcfa4; --ok-soft:#14302a; --ok-line:#2d6a53;
+  --no:#f0897f; --no-soft:#361b1b; --no-line:#7a3a35;
+  --star:#e2b55f; --star-soft:#322714;
+  --shadow:0 1px 2px rgba(0,0,0,.35), 0 10px 30px -18px rgba(0,0,0,.9);
+  color-scheme:dark;
+}
+:root[data-size="s"]{--qsize:16px;--osize:13.5px}
+:root[data-size="l"]{--qsize:21px;--osize:16.5px}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--ff-ar);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;
+  background:var(--band)}
+h1,h2,h3{font-weight:600;text-wrap:balance;margin:0;line-height:1.4}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.inner{max-width:1180px;margin:0 auto}
+.en{font-family:var(--ff-en);direction:ltr;text-align:left}
+.mono{font-family:var(--ff-m)}
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ───────── header ───────── */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--band);color:var(--band-ink)}
+.top .inner{display:flex;align-items:center;gap:13px;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-left:auto;min-width:0}
+.brand .bios{font-family:var(--ff-m);font-weight:600;font-size:12px;letter-spacing:.18em;
+  border:1px solid var(--band-dim);color:var(--band-dim);padding:2px 7px;border-radius:5px}
+.brand .nm{font-size:19px;font-weight:700;white-space:nowrap}
+.brand .sub{font-size:12px;color:var(--band-dim);white-space:nowrap}
+@media (max-width:620px){.brand .sub{display:none}}
+.tabs{display:flex;gap:2px;background:rgba(255,255,255,.08);padding:3px;border-radius:9px}
+.tabs button{padding:6px 15px;border-radius:7px;font-size:14px;font-weight:500;color:var(--band-dim);
+  white-space:nowrap}
+.tabs button[aria-current="true"]{background:var(--band-ink);color:var(--band)}
+.ic{width:34px;height:34px;display:grid;place-items:center;border-radius:8px;
+  border:1px solid rgba(255,255,255,.16);color:var(--band-dim)}
+.ic:hover{color:var(--band-ink);border-color:var(--band-dim)}
+.ic.txt{width:auto;padding:0 10px;font-size:12.5px;gap:5px}
+.strip{border-top:1px solid rgba(255,255,255,.1)}
+.strip .inner{display:flex;gap:18px;align-items:center;padding-block:7px;font-size:12.5px;
+  color:var(--band-dim);flex-wrap:wrap}
+.strip b{color:var(--band-ink);font-weight:600;font-family:var(--ff-m)}
+
+/* ───────── shell ───────── */
+main{padding-block:24px 60px}
+.board{display:grid;gap:24px;grid-template-columns:1fr;align-items:start}
+@media (min-width:1040px){.board{grid-template-columns:minmax(0,1fr) 288px}}
+.col{min-width:0;display:flex;flex-direction:column;gap:18px}
+
+/* ───────── hero ───────── */
+.hero{background:var(--band);color:var(--band-ink);border-radius:var(--r-l);overflow:hidden;
+  box-shadow:var(--shadow)}
+.hero .pad{padding:28px 26px 24px}
+@media (max-width:520px){.hero .pad{padding:22px 18px 18px}}
+.eyebrow{font-size:12.5px;color:var(--band-dim)}
+.hero h1{font-size:clamp(26px,5.4vw,38px);line-height:1.25;margin-top:8px;color:var(--band-ink)}
+.hero .lede{margin-top:10px;max-width:60ch;color:var(--band-dim);font-size:15px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.hero .meta span{font-size:12.5px;border:1px solid rgba(255,255,255,.2);border-radius:999px;
+  padding:3px 12px;color:var(--band-dim)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.14)}
+@media (max-width:620px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{padding:14px 18px;border-right:1px solid rgba(255,255,255,.14)}
+.tile:first-child{border-right:none}
+@media (max-width:620px){.tile:nth-child(3){border-right:none;border-top:1px solid rgba(255,255,255,.14)}
+  .tile:nth-child(4){border-top:1px solid rgba(255,255,255,.14)}}
+.tile .v{font-family:var(--ff-m);font-size:25px;font-weight:600;line-height:1;color:var(--band-ink)}
+.tile .k{font-size:12px;color:var(--band-dim);margin-top:6px}
+
+/* ───────── cards ───────── */
+.note{background:var(--surface);border:1px solid var(--line);border-right:4px solid var(--accent);
+  border-radius:var(--r);padding:16px 19px;display:flex;flex-direction:column;gap:9px}
+.note h2{font-size:17px}
+.note .lab{font-size:12px;color:var(--accent);font-weight:600}
+.note ul{margin:0;padding-right:19px;padding-left:0;display:flex;flex-direction:column;gap:6px;
+  color:var(--ink-2);font-size:14.5px}
+.note li strong{color:var(--ink);font-weight:600}
+
+.sect-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:2px}
+.sect-h h2{font-size:20px}
+.sect-h .c{font-size:13px;color:var(--ink-3)}
+
+.lecs{display:grid;gap:10px}
+.lec{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:13px 16px;
+  text-align:right;width:100%}
+.lec:hover{border-color:var(--line-2);background:var(--surface-2)}
+.lec .ln{font-family:var(--ff-m);font-size:12.5px;font-weight:600;background:var(--accent-soft);
+  color:var(--accent);border-radius:7px;padding:6px 10px;white-space:nowrap}
+.lec .lt{font-size:16px;font-weight:600;display:block}
+.lec .ld{font-size:13px;color:var(--ink-2);display:block;font-family:var(--ff-en);direction:ltr;
+  text-align:right}
+.lec .lp{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:96px}
+.lec .lbar{width:96px;height:6px;border-radius:999px;background:var(--sunken);overflow:hidden;display:block}
+.lec .lfill{display:block;height:100%;border-radius:999px;background:var(--ok)}
+.lec .lnum{font-family:var(--ff-m);font-size:11.5px;color:var(--ink-3)}
+@media (max-width:560px){.lec{grid-template-columns:auto 1fr}.lec .lp{grid-column:1/-1;flex-direction:row;
+  align-items:center;gap:9px}.lec .lbar{flex:1;width:auto}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;
+  border-radius:9px;font-weight:600;font-size:14.5px;border:1px solid var(--line-2);
+  background:var(--surface);color:var(--ink)}
+.btn:hover:not(:disabled){background:var(--surface-2);border-color:var(--ink-3)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.pri:hover:not(:disabled){filter:brightness(1.07)}
+.btn.sm{padding:7px 14px;font-size:13.5px;font-weight:500}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ───────── toolbar ───────── */
+.tool{display:flex;flex-direction:column;gap:11px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r-l);padding:14px 16px}
+.search{display:flex;align-items:center;gap:9px;background:var(--sunken);border:1px solid var(--line);
+  border-radius:9px;padding:0 12px}
+.search input{flex:1;min-width:0;background:none;border:none;outline:none;color:inherit;font:inherit;
+  padding:9px 0}
+.search input::placeholder{color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chips .cl{font-size:12.5px;color:var(--ink-3);margin-left:4px;font-weight:500}
+.chip{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.chip:hover{border-color:var(--line-2);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);
+  font-weight:500}
+.chip .n{font-family:var(--ff-m);opacity:.65;margin-right:5px;font-size:11px}
+.switches{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:2px;
+  border-top:1px solid var(--line)}
+.sw{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-2);border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;background:var(--surface-2)}
+.sw[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);
+  font-weight:500}
+.sizer{display:flex;gap:1px;border:1px solid var(--line);border-radius:999px;overflow:hidden;
+  background:var(--surface-2)}
+.sizer button{padding:5px 11px;font-size:13px;color:var(--ink-2)}
+.sizer button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+
+/* ───────── question ───────── */
+.qlist{display:flex;flex-direction:column;gap:13px}
+.gh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:12px 2px 0;
+  border-top:1px solid var(--line)}
+.gh:first-child{border-top:none;padding-top:0}
+.gh h3{font-size:17px}
+.gh .gd{font-size:13px;color:var(--ink-2);font-family:var(--ff-en);direction:ltr}
+.gh .gc{font-family:var(--ff-m);font-size:11.5px;color:var(--ink-3);margin-right:auto}
+
+.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:17px 19px;
+  display:flex;flex-direction:column;gap:13px;scroll-margin-top:120px}
+@media (max-width:520px){.q{padding:15px 14px}}
+.q.solved{border-color:var(--ok-line)}
+.q.missed{border-color:var(--no-line)}
+.qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qn{font-family:var(--ff-m);font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+  border-radius:6px;padding:3px 9px}
+.tag{font-size:12px;color:var(--ink-3);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+.starbtn{margin-right:auto;width:32px;height:32px;display:grid;place-items:center;border-radius:7px;
+  color:var(--ink-3)}
+.starbtn:hover{color:var(--star);background:var(--surface-2)}
+.starbtn[aria-pressed="true"]{color:var(--star)}
+.stem{font-family:var(--ff-d);font-size:var(--qsize);line-height:1.5;font-weight:500;
+  direction:ltr;text-align:left}
+
+.opts{display:flex;flex-direction:column;gap:7px}
+.op{display:grid;grid-template-columns:auto 1fr auto;gap:11px;align-items:start;text-align:left;
+  width:100%;direction:ltr;padding:10px 13px;border:1px solid var(--line);border-radius:9px;
+  background:var(--surface-2);font-family:var(--ff-en);font-size:var(--osize);line-height:1.5;
+  transition:background .12s,border-color .12s}
+.op:hover:not(:disabled){border-color:var(--line-2);background:var(--sunken)}
+.op .l{font-family:var(--ff-m);font-weight:600;font-size:12.5px;color:var(--ink-2);background:var(--surface);
+  border:1px solid var(--line);border-radius:5px;width:22px;height:22px;display:grid;place-items:center;
+  margin-top:1px;flex:none}
+.op .mk{font-family:var(--ff-ar);font-size:12.5px;font-weight:600;align-self:center;white-space:nowrap;
+  direction:rtl}
+.op.key{background:var(--ok-soft);border-color:var(--ok-line)}
+.op.key .l{background:var(--ok);border-color:var(--ok);color:#fff}
+.op.key .mk{color:var(--ok)}
+.op.bad{background:var(--no-soft);border-color:var(--no-line)}
+.op.bad .l{background:var(--no);border-color:var(--no);color:#fff}
+.op.bad .mk{color:var(--no)}
+.op.bad .tx{text-decoration:line-through;text-decoration-color:var(--no-line);text-decoration-thickness:1px}
+.op.dim{opacity:.55}
+.op:disabled{cursor:default}
+
+.reveal{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.verdict{font-size:13.5px;font-weight:600}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--no)}
+.ans{font-size:13.5px;color:var(--ink-2)}
+.ans b{color:var(--ink);font-family:var(--ff-en);direction:ltr;display:inline-block}
+
+/* ───────── rail ───────── */
+.rail{display:flex;flex-direction:column;gap:13px}
+@media (min-width:1040px){.rail{position:sticky;top:calc(env(safe-area-inset-top,0px) + 96px)}}
+.rcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:15px}
+.rcard h3{font-size:13px;color:var(--ink-3);font-weight:600;margin-bottom:11px}
+.gauge{display:flex;align-items:center;gap:14px}
+.ring{width:72px;height:72px;flex:none}
+.ring circle{fill:none;stroke-width:8}
+.ring .bgc{stroke:var(--sunken)}
+.ring .fgc{stroke:var(--accent);stroke-linecap:round}
+.gauge .g1{font-family:var(--ff-m);font-size:24px;font-weight:600;line-height:1}
+.gauge .g2{font-size:12.5px;color:var(--ink-2);margin-top:5px}
+.bars{display:flex;flex-direction:column;gap:9px}
+.bar{display:grid;grid-template-columns:62px 1fr auto;gap:9px;align-items:center;font-size:12.5px}
+.bar .bn{font-family:var(--ff-m);font-size:11px;color:var(--ink-2);white-space:nowrap}
+.bar .bt{display:block;height:7px;border-radius:999px;background:var(--sunken);overflow:hidden}
+.bar .bf{display:block;height:100%;border-radius:999px;background:var(--ok);min-width:3px}
+.bar .bf.warn{background:var(--star)} .bar .bf.low{background:var(--no)}
+.bar .bv{font-family:var(--ff-m);font-size:11px;color:var(--ink-3);white-space:nowrap}
+.rlist{display:flex;flex-direction:column;gap:7px}
+.rbtn{display:flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid var(--line);
+  border-radius:9px;background:var(--surface-2);font-size:13.5px;text-align:right;width:100%}
+.rbtn:hover:not(:disabled){border-color:var(--line-2);background:var(--sunken)}
+.rbtn .cnt{margin-right:auto;font-family:var(--ff-m);font-size:12px;color:var(--ink-3)}
+.rbtn.danger{color:var(--no);border-color:var(--no-line)}
+.rbtn:disabled{opacity:.45;cursor:not-allowed}
+
+/* ───────── quiz ───────── */
+.quiz{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:15px;width:100%}
+.setup{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:22px;
+  display:flex;flex-direction:column;gap:20px}
+@media (max-width:520px){.setup{padding:17px 15px}}
+.setup h2{font-size:21px}
+.fld{display:flex;flex-direction:column;gap:9px}
+.fld .lbl{font-size:13.5px;color:var(--ink-3);font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{padding:8px 15px;border-radius:9px;border:1px solid var(--line);background:var(--surface-2);
+  font-size:13.5px;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);
+  color:var(--accent-ink);font-weight:600}
+.seg button:disabled{opacity:.4;cursor:not-allowed}
+.hintline{font-size:13px;color:var(--ink-3)}
+
+.qbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ink-2)}
+.qbar .title{font-weight:600;font-size:14.5px;color:var(--ink);margin-left:auto}
+.qbar .num{font-family:var(--ff-m)}
+.clock{font-family:var(--ff-m);font-size:13px;padding:3px 10px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface-2)}
+.clock.warn{color:var(--no);border-color:var(--no-line);background:var(--no-soft)}
+.track{height:5px;border-radius:999px;background:var(--sunken);overflow:hidden}
+.track .fill{height:100%;background:var(--accent);border-radius:999px;transition:width .25s}
+.sc{display:flex;gap:7px}
+.sc span{font-family:var(--ff-m);font-size:12.5px;padding:3px 10px;border-radius:999px;
+  border:1px solid var(--line)}
+.sc .g{color:var(--ok);border-color:var(--ok-line);background:var(--ok-soft)}
+.sc .b{color:var(--no);border-color:var(--no-line);background:var(--no-soft)}
+.dots{display:flex;flex-wrap:wrap;gap:4px}
+.dots button{width:26px;height:26px;border-radius:7px;border:1px solid var(--line);
+  background:var(--surface-2);font-family:var(--ff-m);font-size:11px;color:var(--ink-3)}
+.dots button.done{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.dots button.good{background:var(--ok-soft);border-color:var(--ok-line);color:var(--ok)}
+.dots button.bad{background:var(--no-soft);border-color:var(--no-line);color:var(--no)}
+.dots button.now{outline:2px solid var(--accent);outline-offset:1px}
+
+.res{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:24px;
+  display:flex;flex-direction:column;gap:18px}
+@media (max-width:520px){.res{padding:18px 15px}}
+.res .big{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.res .pct{font-family:var(--ff-m);font-size:50px;font-weight:600;line-height:1}
+.res h2{font-size:21px}
+.res .sum{color:var(--ink-2);font-size:14px;margin-top:4px}
+.kbd{font-family:var(--ff-m);font-size:11px;border:1px solid var(--line-2);border-radius:4px;
+  padding:1px 5px;color:var(--ink-3);background:var(--surface-2)}
+.hint{font-size:13px;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.empty{text-align:center;color:var(--ink-3);padding:38px 20px;font-size:14.5px}
+
+.foot{border-top:1px solid var(--line);margin-top:36px;padding-block:20px;color:var(--ink-3);
+  font-size:13px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.foot b{color:var(--ink-2);font-weight:600;font-family:var(--ff-m)}
+
+/* ───────── phone ───────── */
+.quick{display:none}
+.fbtn{display:none}
+.swipehint{display:none}
+.bottombar{display:none}
+@media (max-width:900px){
+  .top .tabs{display:none}
+  .strip .inner{overflow-x:auto;flex-wrap:nowrap;gap:15px;scrollbar-width:none}
+  .strip .inner::-webkit-scrollbar{display:none}
+  .strip .inner span{white-space:nowrap}
+  main{padding-block:16px calc(74px + env(safe-area-inset-bottom,0px))}
+  .board{gap:16px}
+  .quick{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .quick::-webkit-scrollbar{display:none}
+  .quick button{flex:none;display:flex;align-items:center;gap:7px;padding:9px 15px;
+    border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13.5px;
+    font-weight:500;white-space:nowrap;min-height:40px}
+  .quick button .cnt{font-family:var(--ff-m);font-size:11.5px;color:var(--accent);
+    background:var(--accent-soft);border-radius:999px;padding:1px 7px}
+  .quick button:disabled{opacity:.45}
+  .fbtn{display:flex;align-items:center;gap:8px;align-self:flex-start;font-size:13.5px;font-weight:500;
+    color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;min-height:38px}
+  .fbtn .n{font-family:var(--ff-m);font-size:11px;background:var(--accent);color:var(--accent-ink);
+    border-radius:999px;padding:1px 7px}
+  .fbtn svg{transition:transform .15s}
+  .tool.open .fbtn svg{transform:rotate(180deg)}
+  .tool .chips,.tool .switches{display:none}
+  .tool.open .chips{display:flex}
+  .tool.open .switches{display:flex}
+  .op{padding:13px 14px;min-height:50px;align-items:center}
+  .op .l{width:26px;height:26px;margin-top:0}
+  .starbtn{width:38px;height:38px}
+  .qnav{position:sticky;bottom:calc(58px + env(safe-area-inset-bottom,0px));z-index:5;
+    background:var(--bg);padding:10px 0;box-shadow:0 -14px 16px -14px rgba(0,0,0,.35)}
+  .qnav .btn{flex:1;min-width:0;min-height:46px}
+  .rail{order:2}
+  .gh .gc{margin-right:0}
+  .keyhint{display:none}
+  .swipehint{display:flex}
+  .bottombar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);
+    border-top:1px solid var(--line);
+    padding:6px max(10px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px))
+      max(10px,env(safe-area-inset-left,0px))}
+  .bottombar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;
+    border-radius:10px;color:var(--ink-3);font-size:11.5px;font-weight:500;min-height:46px}
+  .bottombar button[aria-current="true"]{color:var(--accent);background:var(--accent-soft)}
+  .bottombar svg{width:19px;height:19px}
+}
+@media (max-width:420px){.hero h1{font-size:23px}.tile{padding:12px 14px}.tile .v{font-size:22px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div id="app" dir="rtl">
+<header class="top">
+  <div class="inner gut">
+    <div class="brand">
+      <span class="bios">BIOS</span>
+      <span class="nm">صمونة المساكين</span>
+      <span class="sub">علم الأمراض · المحاضرات 1–5</span>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="الأقسام">
+      <button data-view="home" aria-current="true">الرئيسية</button>
+      <button data-view="study">مذاكرة</button>
+      <button data-view="quiz">امتحان</button>
+    </nav>
+    <button class="ic" id="theme" title="تبديل الثيم" aria-label="تبديل الثيم">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+  <div class="strip"><div class="inner gut" id="strip"></div></div>
+</header>
+
+<main class="gut">
+  <div class="inner">
+
+    <!-- ══════ الرئيسية ══════ -->
+    <section id="v-home" class="board">
+      <div class="col">
+        <div class="hero">
+          <div class="pad">
+            <div class="eyebrow">المرحلة الرابعة · د. حامد خليل التميمي</div>
+            <h1>216 سؤال اختيار على محاضرات علم الأمراض الخمس</h1>
+            <p class="lede">بنك أسئلة شامل مبني على المحاضرات نفسها، كل سؤال بأربعة خيارات
+              وجواب واحد صحيح. ذاكر على مهلك أو جرّب نفسك بامتحان تضبط إعداداته مثل ما تريد.</p>
+            <div class="meta"><span>الأسئلة بالإنكليزي</span><span>الواجهة بالعربي</span>
+              <span>تقدّمك ينحفظ تلقائيًا</span></div>
+          </div>
+          <div class="tiles">
+            <div class="tile"><div class="v tnum">216</div><div class="k">سؤال</div></div>
+            <div class="tile"><div class="v tnum">5</div><div class="k">محاضرات</div></div>
+            <div class="tile"><div class="v tnum">4</div><div class="k">خيارات لكل سؤال</div></div>
+            <div class="tile"><div class="v tnum" id="t-done">0</div><div class="k">جاوبتها</div></div>
+          </div>
+        </div>
+
+        <div class="note">
+          <span class="lab">اقرأها قبل ما تبدي</span>
+          <h2>شلون تستعمل الموقع</h2>
+          <ul>
+            <li><strong>مذاكرة:</strong> كل الأسئلة معروضة، تضغط على الخيار يبيّن لك صح لو غلط فورًا،
+              وتكدر تخلي الأجوبة كلها ظاهرة من زر «إظهار الأجوبة».</li>
+            <li><strong>امتحان:</strong> تختار المحاضرات وعدد الأسئلة والترتيب، وإذا تريد مؤقّت،
+              وإذا تريد التصحيح فوري لو بالنهاية مثل الامتحان الحقيقي.</li>
+            <li><strong>إعادة الأخطاء:</strong> كل سؤال تغلط بيه ينحفظ، وبزر واحد تعيد الأسئلة
+              الخاطئة بس.</li>
+            <li><strong>الأسئلة والخيارات بالإنكليزي</strong> مثل ما تجي بالامتحان، والواجهة والأزرار
+              بالعربي.</li>
+            <li><strong>تقدّمك محفوظ</strong> بهذا المتصفح: تكدر تطلع وترجع ويبقى محفوظ.</li>
+          </ul>
+        </div>
+
+        <div class="sect-h"><h2>المحاضرات</h2><span class="c">اضغط على المحاضرة حتى تمتحن بيها</span></div>
+        <div class="lecs" id="lecs"></div>
+
+        <div class="row">
+          <button class="btn pri" data-start="setup">ابدأ امتحان جديد</button>
+          <button class="btn" data-go="study">افتح وضع المذاكرة</button>
+          <button class="btn" id="btn-resume" hidden>كمّل من وين وقفت</button>
+        </div>
+      </div>
+      <aside class="rail" id="rail-home"></aside>
+    </section>
+
+    <!-- ══════ مذاكرة ══════ -->
+    <section id="v-study" class="board" hidden>
+      <div class="col">
+        <div class="tool" id="tool">
+          <label class="search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/></svg>
+            <input id="q" type="text" placeholder="دوّر بالأسئلة والخيارات…" autocomplete="off">
+          </label>
+          <button class="fbtn" id="fbtn" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+            خيارات العرض<span class="n" id="fcount" hidden>1</span>
+          </button>
+          <div class="chips" id="f-lec"><span class="cl">المحاضرة</span></div>
+          <div class="chips" id="f-state"><span class="cl">اعرض</span></div>
+          <div class="switches" id="f-sw"></div>
+        </div>
+        <div class="quick" id="quick"></div>
+        <div class="qlist" id="list"></div>
+      </div>
+      <aside class="rail" id="rail-study"></aside>
+    </section>
+
+    <!-- ══════ امتحان ══════ -->
+    <section id="v-quiz" hidden><div class="quiz" id="quiz"></div></section>
+
+    <footer class="foot">
+      <b>BIOS</b><span>Telegram @BIOS0t</span><span>علم الأمراض · المرحلة الرابعة</span>
+      <span>د. حامد خليل التميمي</span>
+    </footer>
+  </div>
+</main>
+
+<nav class="bottombar" id="bbar" aria-label="الأقسام">
+  <button data-view="home" aria-current="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+      ><path d="M4 10 12 4l8 6v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>الرئيسية</button>
+  <button data-view="study">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+      ><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>مذاكرة</button>
+  <button data-view="quiz">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      ><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.2 3.1c-.6.2-.9.7-.9 1.3v.4"/>
+      <path d="M12 17.1h.01"/></svg>امتحان</button>
+</nav>
+</div>
+
+<script id="qdata" type="application/json">{"lectures":[{"id":"L1","title_en":"Lecture 1","name_en":"Lung Structure & Atelectasis (Collapse)","name_ar":"المحاضرة الأولى — تركيب الرئة والانخماص","first":1,"last":30,"count":30},{"id":"L2","title_en":"Lecture 2","name_en":"Acute Lung Injury, ARDS & Emphysema","name_ar":"المحاضرة الثانية — إصابة الرئة الحادة ومتلازمة الضائقة والنفاخ","first":31,"last":62,"count":32},{"id":"L3","title_en":"Lecture 3","name_en":"Chronic Bronchitis & Asthma","name_ar":"المحاضرة الثالثة — التهاب القصبات المزمن والربو","first":63,"last":112,"count":50},{"id":"L4","title_en":"Lecture 4","name_en":"Lung Cancer","name_ar":"المحاضرة الرابعة — سرطان الرئة","first":113,"last":162,"count":50},{"id":"L5","title_en":"Lecture 5","name_en":"Glomerular Diseases","name_ar":"المحاضرة الخامسة — أمراض الكبيبات","first":163,"last":216,"count":54}],"questions":[{"id":"P001","n":1,"lecture":"L1","stem":"The major function of the lung is to:","options":[["A","Synthesize surfactant only"],["B","Filter bacteria from the blood"],["C","Replenish oxygen and excrete carbon dioxide from blood"],["D","Store blood for the systemic circulation"]],"answer":"C","note":"","asprinted":false,"seq":1},{"id":"P002","n":2,"lecture":"L1","stem":"The right lung bud eventually divides into:","options":[["A","Two main bronchi"],["B","Four main bronchi"],["C","Three main bronchi"],["D","Five main bronchi"]],"answer":"C","note":"","asprinted":false,"seq":2},{"id":"P003","n":3,"lecture":"L1","stem":"The number of lobes in the right and left lungs is:","options":[["A","Two on the right and three on the left"],["B","Three on each side"],["C","Three on the right and two on the left"],["D","Two on each side"]],"answer":"C","note":"","asprinted":false,"seq":3},{"id":"P004","n":4,"lecture":"L1","stem":"Proceeding from blood to air, the first component of the alveolar wall is:","options":[["A","Capillary endothelium and basement membrane"],["B","Alveolar epithelium"],["C","Pulmonary interstitium"],["D","Alveolar macrophages"]],"answer":"A","note":"","asprinted":false,"seq":4},{"id":"P005","n":5,"lecture":"L1","stem":"All of the following are components of the pulmonary interstitium EXCEPT:","options":[["A","Fine elastic fibers"],["B","Small bundles of collagen"],["C","Mast cells"],["D","Type I pneumocytes"]],"answer":"D","note":"","asprinted":false,"seq":5},{"id":"P006","n":6,"lecture":"L1","stem":"The pulmonary interstitium is most prominent in:","options":[["A","Thinner portions of the alveolar septum"],["B","The terminal bronchioles"],["C","The pleural cavity"],["D","Thicker portions of the alveolar septum"]],"answer":"D","note":"","asprinted":false,"seq":6},{"id":"P007","n":7,"lecture":"L1","stem":"Type I pneumocytes cover approximately what percentage of the alveolar surface?","options":[["A","5%"],["B","50%"],["C","75%"],["D","95%"]],"answer":"D","note":"","asprinted":false,"seq":7},{"id":"P008","n":8,"lecture":"L1","stem":"Type I pneumocytes are described as:","options":[["A","Rounded cells"],["B","Flattened, platelike cells"],["C","Ciliated columnar cells"],["D","Free cells within the alveolar space"]],"answer":"B","note":"","asprinted":false,"seq":8},{"id":"P009","n":9,"lecture":"L1","stem":"Pulmonary surfactant is synthesized by:","options":[["A","Type I pneumocytes"],["B","Alveolar macrophages"],["C","Type II pneumocytes"],["D","Capillary endothelium"]],"answer":"C","note":"","asprinted":false,"seq":9},{"id":"P010","n":10,"lecture":"L1","stem":"The main cell type involved in repair of alveolar epithelium after damage to type I pneumocytes is:","options":[["A","Fibroblast-like cells"],["B","Type II pneumocytes"],["C","Mast cells"],["D","Alveolar macrophages"]],"answer":"B","note":"","asprinted":false,"seq":10},{"id":"P011","n":11,"lecture":"L1","stem":"The pores of Kohn permit the passage of all of the following between adjacent alveoli EXCEPT:","options":[["A","Air"],["B","Bacteria"],["C","Red blood cells from capillaries"],["D","Exudates"]],"answer":"C","note":"","asprinted":false,"seq":11},{"id":"P012","n":12,"lecture":"L1","stem":"In the adult, alveolar macrophages often contain phagocytosed:","options":[["A","Carbon particles"],["B","Surfactant granules"],["C","Hemosiderin only"],["D","Collagen fibers"]],"answer":"A","note":"","asprinted":false,"seq":12},{"id":"P013","n":13,"lecture":"L1","stem":"Primary lung diseases are broadly divided into those affecting all of the following EXCEPT:","options":[["A","The airways"],["B","The interstitium"],["C","The pleural cavity"],["D","The pulmonary vascular system"]],"answer":"C","note":"","asprinted":false,"seq":13},{"id":"P014","n":14,"lecture":"L1","stem":"Atelectasis is defined as:","options":[["A","Permanent enlargement of air spaces distal to terminal bronchioles"],["B","Accumulation of fluid within the alveoli"],["C","Loss of lung volume caused by inadequate expansion of air spaces"],["D","Fibrosis of the pulmonary interstitium"]],"answer":"C","note":"","asprinted":false,"seq":14},{"id":"P015","n":15,"lecture":"L1","stem":"Atelectasis leads to hypoxia because of:","options":[["A","Ventilation-perfusion imbalance due to shunting of inadequately oxygenated blood"],["B","Increased surfactant production"],["C","Excess carbon dioxide excretion"],["D","Destruction of alveolar walls without fibrosis"]],"answer":"A","note":"","asprinted":false,"seq":15},{"id":"P016","n":16,"lecture":"L1","stem":"Atelectasis is classified into three forms on the basis of:","options":[["A","The age of the patient"],["B","The type of pneumocyte involved"],["C","The underlying mechanism or the distribution of alveolar collapse"],["D","The radiological appearance only"]],"answer":"C","note":"","asprinted":false,"seq":16},{"id":"P017","n":17,"lecture":"L1","stem":"Resorption atelectasis occurs when:","options":[["A","Fluid accumulates in the pleural cavity"],["B","Fibrotic changes hamper lung expansion"],["C","An obstruction prevents air from reaching distal airways"],["D","The diaphragm is elevated"]],"answer":"C","note":"","asprinted":false,"seq":17},{"id":"P018","n":18,"lecture":"L1","stem":"The most common cause of resorption collapse is:","options":[["A","Obstruction of a bronchus by a mucous or mucopurulent plug"],["B","Pleural effusion"],["C","Pneumothorax"],["D","Pulmonary fibrosis"]],"answer":"A","note":"","asprinted":false,"seq":18},{"id":"P019","n":19,"lecture":"L1","stem":"Resorption atelectasis due to foreign body aspiration occurs particularly in:","options":[["A","Elderly patients"],["B","Bedridden patients"],["C","Patients with ascites"],["D","Children"]],"answer":"D","note":"","asprinted":false,"seq":19},{"id":"P020","n":20,"lecture":"L1","stem":"In resorption atelectasis, the extent of lung involvement depends on:","options":[["A","The level of airway obstruction"],["B","The amount of pleural fluid"],["C","The degree of fibrosis"],["D","The position of the diaphragm"]],"answer":"A","note":"","asprinted":false,"seq":20},{"id":"P021","n":21,"lecture":"L1","stem":"Compression atelectasis is also called:","options":[["A","Passive or relaxation atelectasis"],["B","Cicatrization atelectasis"],["C","Obstructive atelectasis"],["D","Contraction atelectasis"]],"answer":"A","note":"","asprinted":false,"seq":21},{"id":"P022","n":22,"lecture":"L1","stem":"Compression atelectasis is usually associated with accumulation within the pleural cavity of all of the following EXCEPT:","options":[["A","Fluid"],["B","Mucopurulent plug"],["C","Blood"],["D","Air"]],"answer":"B","note":"","asprinted":false,"seq":22},{"id":"P023","n":23,"lecture":"L1","stem":"The most common cause of pleural effusion leading to compression atelectasis is:","options":[["A","Congestive heart failure (CHF)"],["B","Bronchial asthma"],["C","Chronic bronchitis"],["D","Foreign body aspiration"]],"answer":"A","note":"","asprinted":false,"seq":23},{"id":"P024","n":24,"lecture":"L1","stem":"Leakage of air into the pleural cavity (pneumothorax) leads to:","options":[["A","Resorption atelectasis"],["B","Contraction atelectasis"],["C","Emphysema"],["D","Compression atelectasis"]],"answer":"D","note":"","asprinted":false,"seq":24},{"id":"P025","n":25,"lecture":"L1","stem":"Basal atelectasis resulting from the elevated position of the diaphragm commonly occurs in all of the following EXCEPT:","options":[["A","Children with foreign body aspiration"],["B","Bedridden patients"],["C","Patients with ascites"],["D","During and after surgery"]],"answer":"A","note":"","asprinted":false,"seq":25},{"id":"P026","n":26,"lecture":"L1","stem":"Contraction atelectasis is also known as:","options":[["A","Relaxation atelectasis"],["B","Cicatrization atelectasis"],["C","Passive atelectasis"],["D","Resorption atelectasis"]],"answer":"B","note":"","asprinted":false,"seq":26},{"id":"P027","n":27,"lecture":"L1","stem":"Contraction atelectasis occurs when:","options":[["A","A bronchus is obstructed by a mucous plug"],["B","Air leaks into the pleural cavity"],["C","Surfactant is deficient"],["D","Local or generalized fibrotic changes in the lung or pleura hamper expansion"]],"answer":"D","note":"","asprinted":false,"seq":27},{"id":"P028","n":28,"lecture":"L1","stem":"Which form of atelectasis is NOT potentially reversible?","options":[["A","Resorption atelectasis"],["B","Compression atelectasis"],["C","Contraction atelectasis"],["D","Basal atelectasis"]],"answer":"C","note":"","asprinted":false,"seq":28},{"id":"P029","n":29,"lecture":"L1","stem":"Atelectasis should be treated promptly in order to prevent:","options":[["A","Emphysema and fibrosis"],["B","Pleural effusion and ascites"],["C","Weight loss and malignancy"],["D","Hypoxemia and superimposed infection of the collapsed lung"]],"answer":"D","note":"","asprinted":false,"seq":29},{"id":"P030","n":30,"lecture":"L1","stem":"Resorption atelectasis frequently occurs:","options":[["A","Only in neonates"],["B","Only with pneumothorax"],["C","Postoperatively"],["D","Only with congestive heart failure"]],"answer":"C","note":"","asprinted":false,"seq":30},{"id":"P031","n":31,"lecture":"L2","stem":"Acute lung injury encompasses a spectrum of:","options":[["A","Bilateral pulmonary damage (endothelial and epithelial)"],["B","Unilateral pulmonary damage"],["C","Bronchial damage only"],["D","Pleural damage only"]],"answer":"A","note":"","asprinted":false,"seq":31},{"id":"P032","n":32,"lecture":"L2","stem":"Clinically, acute lung injury manifests as all of the following EXCEPT:","options":[["A","Clinical evidence of primary left-sided heart failure"],["B","Acute onset of dyspnea"],["C","Decreased arterial oxygen pressure (hypoxemia)"],["D","Bilateral pulmonary infiltrates on chest radiograph"]],"answer":"A","note":"","asprinted":false,"seq":32},{"id":"P033","n":33,"lecture":"L2","stem":"The pulmonary infiltrates in acute lung injury are usually caused by:","options":[["A","Left-sided heart failure"],["B","Bronchial obstruction"],["C","Pleural effusion"],["D","Damage to the alveolar capillary membrane"]],"answer":"D","note":"","asprinted":false,"seq":33},{"id":"P034","n":34,"lecture":"L2","stem":"The fluid accumulation in acute lung injury is an example of:","options":[["A","Cardiogenic pulmonary edema"],["B","Non-cardiogenic pulmonary edema"],["C","Pleural effusion"],["D","Compression atelectasis"]],"answer":"B","note":"","asprinted":false,"seq":34},{"id":"P035","n":35,"lecture":"L2","stem":"Acute lung injury can progress to the more severe:","options":[["A","Emphysema"],["B","Contraction atelectasis"],["C","Acute respiratory distress syndrome (ARDS)"],["D","Chronic bronchitis"]],"answer":"C","note":"","asprinted":false,"seq":35},{"id":"P036","n":36,"lecture":"L2","stem":"ARDS is a clinical syndrome caused by:","options":[["A","Obstruction of a main bronchus"],["B","Primary deficiency of surfactant"],["C","Diffuse alveolar capillary and epithelial damage"],["D","Permanent enlargement of air spaces"]],"answer":"C","note":"","asprinted":false,"seq":36},{"id":"P037","n":37,"lecture":"L2","stem":"The usual course of ARDS is characterized by all of the following EXCEPT:","options":[["A","Rapid onset of life-threatening respiratory insufficiency"],["B","Rapid response to oxygen therapy"],["C","Cyanosis"],["D","Severe arterial hypoxemia refractory to oxygen therapy"]],"answer":"B","note":"","asprinted":false,"seq":37},{"id":"P038","n":38,"lecture":"L2","stem":"The arterial hypoxemia in ARDS may progress to:","options":[["A","Emphysema"],["B","Pneumothorax"],["C","Bronchiectasis"],["D","Multisystem organ failure"]],"answer":"D","note":"","asprinted":false,"seq":38},{"id":"P039","n":39,"lecture":"L2","stem":"The histologic manifestation of ARDS in the lungs is known as:","options":[["A","Centriacinar emphysema"],["B","Resorption collapse"],["C","Interstitial fibrosis"],["D","Diffuse alveolar damage (DAD)"]],"answer":"D","note":"","asprinted":false,"seq":39},{"id":"P040","n":40,"lecture":"L2","stem":"ARDS is associated with:","options":[["A","Direct injury to the lung only"],["B","Either direct injury to the lung or indirect injury in the setting of a systemic process"],["C","Indirect injury in a systemic process only"],["D","Primary surfactant deficiency only"]],"answer":"B","note":"","asprinted":false,"seq":40},{"id":"P041","n":41,"lecture":"L2","stem":"Respiratory distress syndrome of the newborn is caused by:","options":[["A","Diffuse alveolar damage"],["B","Bronchial obstruction"],["C","Sepsis"],["D","Primary deficiency of surfactant"]],"answer":"D","note":"","asprinted":false,"seq":41},{"id":"P042","n":42,"lecture":"L2","stem":"Approximately what percentage of patients develop acute lung injury or ARDS within 72 hours of the initiating insult?","options":[["A","40%"],["B","85%"],["C","60%"],["D","95%"]],"answer":"B","note":"","asprinted":false,"seq":42},{"id":"P043","n":43,"lecture":"L2","stem":"Most patients develop the clinical syndrome of acute lung injury or ARDS within:","options":[["A","72 hours of the initiating insult"],["B","24 hours of the initiating insult"],["C","2 weeks of the initiating insult"],["D","6 months of the initiating insult"]],"answer":"A","note":"","asprinted":false,"seq":43},{"id":"P044","n":44,"lecture":"L2","stem":"With improvements in supportive therapy, the mortality rate of ARDS has decreased:","options":[["A","From 85% to 60%"],["B","From 40% to 20%"],["C","From 95% to 85%"],["D","From 60% to 40%"]],"answer":"D","note":"","asprinted":false,"seq":44},{"id":"P045","n":45,"lecture":"L2","stem":"All of the following are predictors of poor prognosis in ARDS EXCEPT:","options":[["A","Advanced age"],["B","Underlying bacteremia (sepsis)"],["C","Young age"],["D","Development of multisystem failure"]],"answer":"C","note":"","asprinted":false,"seq":45},{"id":"P046","n":46,"lecture":"L2","stem":"Multisystem failure that predicts poor prognosis in ARDS especially involves:","options":[["A","Skin, bone, or muscle failure"],["B","Splenic or thyroid failure"],["C","Cardiac, renal, or hepatic failure"],["D","Gastric or intestinal failure"]],"answer":"C","note":"","asprinted":false,"seq":46},{"id":"P047","n":47,"lecture":"L2","stem":"In most patients who survive the acute insult of ARDS, normal respiratory function returns within:","options":[["A","6 to 12 months"],["B","1 to 2 weeks"],["C","1 to 3 months"],["D","2 to 3 years"]],"answer":"A","note":"","asprinted":false,"seq":47},{"id":"P048","n":48,"lecture":"L2","stem":"Emphysema is characterized by abnormal permanent enlargement of the air spaces:","options":[["A","Proximal to the main bronchi"],["B","Within the pleural cavity"],["C","Within the pulmonary interstitium"],["D","Distal to the terminal bronchioles"]],"answer":"D","note":"","asprinted":false,"seq":48},{"id":"P049","n":49,"lecture":"L2","stem":"In emphysema, enlargement of air spaces is accompanied by destruction of their wall:","options":[["A","With marked fibrosis"],["B","Without significant fibrosis"],["C","With hyaline membrane formation"],["D","With surfactant deficiency"]],"answer":"B","note":"","asprinted":false,"seq":49},{"id":"P050","n":50,"lecture":"L2","stem":"Emphysema is classified according to:","options":[["A","The patient's age"],["B","Its anatomic distribution within the lobule"],["C","The type of pneumocyte affected"],["D","The level of bronchial obstruction"]],"answer":"B","note":"","asprinted":false,"seq":50},{"id":"P051","n":51,"lecture":"L2","stem":"The acinus is defined as:","options":[["A","A cluster of three to five lobules"],["B","The main bronchus and its branches"],["C","The space between visceral and parietal pleura"],["D","The structure distal to terminal bronchioles"]],"answer":"D","note":"","asprinted":false,"seq":51},{"id":"P052","n":52,"lecture":"L2","stem":"A cluster of three to five acini is called a:","options":[["A","Lobule"],["B","Lobe"],["C","Segment"],["D","Bronchiole"]],"answer":"A","note":"","asprinted":false,"seq":52},{"id":"P053","n":53,"lecture":"L2","stem":"All of the following are major types of emphysema EXCEPT:","options":[["A","Centriacinar"],["B","Panacinar"],["C","Distal acinar"],["D","Proximal lobar"]],"answer":"D","note":"","asprinted":false,"seq":53},{"id":"P054","n":54,"lecture":"L2","stem":"Which types of emphysema cause clinically significant airway obstruction?","options":[["A","Centriacinar and panacinar"],["B","Distal acinar and irregular"],["C","Panacinar and irregular"],["D","Centriacinar and distal acinar"]],"answer":"A","note":"","asprinted":false,"seq":54},{"id":"P055","n":55,"lecture":"L2","stem":"Compared with panacinar disease, centriacinar emphysema is:","options":[["A","About 20 times less common"],["B","About 20 times more common"],["C","Equally common"],["D","About 2 times more common"]],"answer":"B","note":"","asprinted":false,"seq":55},{"id":"P056","n":56,"lecture":"L2","stem":"The first symptom of emphysema is usually:","options":[["A","Cough"],["B","Weight loss"],["C","Dyspnea"],["D","Cyanosis"]],"answer":"C","note":"","asprinted":false,"seq":56},{"id":"P057","n":57,"lecture":"L2","stem":"Dyspnea in emphysema typically:","options":[["A","Begins suddenly and resolves quickly"],["B","Occurs only at night"],["C","Begins insidiously but is steadily progressive"],["D","Appears only after weight loss"]],"answer":"C","note":"","asprinted":false,"seq":57},{"id":"P058","n":58,"lecture":"L2","stem":"In emphysema patients with underlying chronic bronchitis or chronic asthmatic bronchitis, the initial complaints may be:","options":[["A","Weight loss and fever"],["B","Cough and wheezing"],["C","Chest pain and hemoptysis"],["D","Cyanosis and edema"]],"answer":"B","note":"","asprinted":false,"seq":58},{"id":"P059","n":59,"lecture":"L2","stem":"Weight loss in emphysema may be so severe as to suggest:","options":[["A","Congestive heart failure"],["B","Acute lung injury"],["C","Pneumothorax"],["D","A hidden malignant tumor"]],"answer":"D","note":"","asprinted":false,"seq":59},{"id":"P060","n":60,"lecture":"L2","stem":"Pulmonary function tests in emphysema reveal:","options":[["A","Normal FEV1 with reduced FVC"],["B","Reduced FEV1 with normal or near-normal FVC"],["C","Increased FEV1 and FVC"],["D","Reduced FVC with increased FEV1/FVC ratio"]],"answer":"B","note":"","asprinted":false,"seq":60},{"id":"P061","n":61,"lecture":"L2","stem":"In emphysema, the ratio of FEV1 to FVC is:","options":[["A","Increased"],["B","Normal"],["C","Not measurable"],["D","Reduced"]],"answer":"D","note":"","asprinted":false,"seq":61},{"id":"P062","n":62,"lecture":"L2","stem":"FEV1 stands for:","options":[["A","Forced Vital Capacity"],["B","Functional Expiratory Value"],["C","Final Expiratory Volume"],["D","Forced Expiratory Volume in 1 second"]],"answer":"D","note":"","asprinted":false,"seq":62},{"id":"P063","n":63,"lecture":"L3","stem":"Chronic bronchitis is common among:","options":[["A","Cigarette smokers and urban dwellers in smog-ridden cities"],["B","Children in rural areas"],["C","Premature newborns"],["D","Patients with congestive heart failure only"]],"answer":"A","note":"","asprinted":false,"seq":63},{"id":"P064","n":64,"lecture":"L3","stem":"Some studies indicate that the percentage of men aged 40 to 65 years who have chronic bronchitis is:","options":[["A","5% to 10%"],["B","10% to 15%"],["C","20% to 25%"],["D","40% to 50%"]],"answer":"C","note":"","asprinted":false,"seq":64},{"id":"P065","n":65,"lecture":"L3","stem":"The distinctive feature of chronic bronchitis is:","options":[["A","Hypersecretion of mucus, beginning in the large airways"],["B","Destruction of alveolar walls"],["C","Eosinophilic inflammation"],["D","Primary deficiency of surfactant"]],"answer":"A","note":"","asprinted":false,"seq":65},{"id":"P066","n":66,"lecture":"L3","stem":"The single most important cause of chronic bronchitis is:","options":[["A","Sulfur dioxide"],["B","Cigarette smoking"],["C","Nitrogen dioxide"],["D","Viral infection"]],"answer":"B","note":"","asprinted":false,"seq":66},{"id":"P067","n":67,"lecture":"L3","stem":"Air pollutants that may contribute to chronic bronchitis include:","options":[["A","Carbon monoxide and ozone only"],["B","Asbestos and silica"],["C","Sulfur dioxide and nitrogen dioxide"],["D","Pollen and dust mites"]],"answer":"C","note":"","asprinted":false,"seq":67},{"id":"P068","n":68,"lecture":"L3","stem":"Environmental irritants in chronic bronchitis induce hypertrophy of mucous glands in:","options":[["A","The alveoli"],["B","The trachea and main bronchi"],["C","The terminal bronchioles only"],["D","The pleura"]],"answer":"B","note":"","asprinted":false,"seq":68},{"id":"P069","n":69,"lecture":"L3","stem":"In chronic bronchitis, there is a marked increase in mucin-secreting goblet cells in the surface epithelium of:","options":[["A","The trachea only"],["B","Alveolar sacs"],["C","Smaller bronchi and bronchioles"],["D","The larynx"]],"answer":"C","note":"","asprinted":false,"seq":69},{"id":"P070","n":70,"lecture":"L3","stem":"The inflammation caused by irritants in chronic bronchitis involves infiltration of all of the following EXCEPT:","options":[["A","CD8+ lymphocytes"],["B","Macrophages"],["C","Type II pneumocytes"],["D","Neutrophils"]],"answer":"C","note":"","asprinted":false,"seq":70},{"id":"P071","n":71,"lecture":"L3","stem":"The defining feature of chronic bronchitis (mucus hypersecretion) is primarily a reflection of:","options":[["A","Small airway involvement"],["B","Alveolar involvement"],["C","Pleural involvement"],["D","Large bronchial involvement"]],"answer":"D","note":"","asprinted":false,"seq":71},{"id":"P072","n":72,"lecture":"L3","stem":"The morphologic basis of airflow obstruction in chronic bronchitis results from:","options":[["A","Large airway mucus hypersecretion only"],["B","Small airway disease and coexistent emphysema"],["C","Pleural effusion"],["D","Surfactant deficiency"]],"answer":"B","note":"","asprinted":false,"seq":72},{"id":"P073","n":73,"lecture":"L3","stem":"Small airway disease in chronic bronchitis is induced by all of the following EXCEPT:","options":[["A","Goblet cell metaplasia with mucous plugging of the bronchiolar lumen"],["B","Pneumothorax"],["C","Inflammation"],["D","Bronchiolar wall fibrosis"]],"answer":"B","note":"","asprinted":false,"seq":73},{"id":"P074","n":74,"lecture":"L3","stem":"Inflammatory cells in the bronchial mucosa in chronic bronchitis are largely:","options":[["A","Mononuclear, sometimes admixed with neutrophils"],["B","Eosinophils"],["C","Plasma cells only"],["D","Basophils"]],"answer":"A","note":"","asprinted":false,"seq":74},{"id":"P075","n":75,"lecture":"L3","stem":"Chronic bronchiolitis (small airway disease) is characterized by all of the following EXCEPT:","options":[["A","Hyaline membrane formation"],["B","Goblet cell metaplasia"],["C","Mucous plugging"],["D","Inflammation and fibrosis"]],"answer":"A","note":"","asprinted":false,"seq":75},{"id":"P076","n":76,"lecture":"L3","stem":"In the most severe cases of chronic bronchitis, complete obliteration of the lumen as a consequence of fibrosis is called:","options":[["A","Bronchiectasis"],["B","Bronchiolitis obliterans"],["C","Contraction atelectasis"],["D","Diffuse alveolar damage"]],"answer":"B","note":"","asprinted":false,"seq":76},{"id":"P077","n":77,"lecture":"L3","stem":"In chronic bronchitis, luminal narrowing and airway obstruction are caused by:","options":[["A","Mucous gland hypertrophy alone"],["B","Submucosal fibrosis"],["C","Alveolar wall destruction"],["D","Bronchial smooth muscle atrophy"]],"answer":"B","note":"","asprinted":false,"seq":77},{"id":"P078","n":78,"lecture":"L3","stem":"Grossly, the mucosal lining of the larger airways in chronic bronchitis usually is:","options":[["A","Pale and atrophic"],["B","Hyperemic and swollen by edema fluid"],["C","Ulcerated and hemorrhagic"],["D","Calcified"]],"answer":"B","note":"","asprinted":false,"seq":78},{"id":"P079","n":79,"lecture":"L3","stem":"The diagnostic histologic feature of chronic bronchitis in the trachea and larger bronchi is:","options":[["A","Eosinophilic infiltration"],["B","Destruction of alveolar walls"],["C","Enlargement of the mucus-secreting glands"],["D","Smooth muscle hypertrophy"]],"answer":"C","note":"","asprinted":false,"seq":79},{"id":"P080","n":80,"lecture":"L3","stem":"The Reid index is the ratio of:","options":[["A","FEV1 to FVC"],["B","Thickness of the submucosal gland layer to that of the bronchial wall"],["C","Goblet cells to ciliated cells"],["D","Bronchial lumen to bronchial wall"]],"answer":"B","note":"","asprinted":false,"seq":80},{"id":"P081","n":81,"lecture":"L3","stem":"The normal value of the Reid index is:","options":[["A","0.1"],["B","0.7"],["C","1.0"],["D","0.4"]],"answer":"D","note":"","asprinted":false,"seq":81},{"id":"P082","n":82,"lecture":"L3","stem":"The diagnosis of chronic bronchitis is made on:","options":[["A","Clinical grounds"],["B","Histological grounds only"],["C","Radiological grounds only"],["D","Genetic testing"]],"answer":"A","note":"","asprinted":false,"seq":82},{"id":"P083","n":83,"lecture":"L3","stem":"Chronic bronchitis is diagnosed by the presence of persistent productive cough for:","options":[["A","At least 1 month in 1 year"],["B","At least 3 consecutive months in at least 2 consecutive years"],["C","At least 6 consecutive months in 1 year"],["D","At least 2 consecutive months in 3 consecutive years"]],"answer":"B","note":"","asprinted":false,"seq":83},{"id":"P084","n":84,"lecture":"L3","stem":"In early stages of chronic bronchitis:","options":[["A","Airflow is severely obstructed"],["B","Cyanosis is always present"],["C","The productive cough raises mucoid sputum, but airflow is not obstructed"],["D","There is no cough"]],"answer":"C","note":"","asprinted":false,"seq":84},{"id":"P085","n":85,"lecture":"L3","stem":"A subset of bronchitic patients who develop chronic outflow obstruction, usually with associated emphysema, are especially:","options":[["A","Children"],["B","Non-smokers"],["C","Heavy smokers"],["D","Patients with allergic rhinitis"]],"answer":"C","note":"","asprinted":false,"seq":85},{"id":"P086","n":86,"lecture":"L3","stem":"Patients with chronic bronchitis and hypercapnia, hypoxemia, and cyanosis are termed:","options":[["A","Pink puffers"],["B","Atopic patients"],["C","Hyper-responders"],["D","Blue bloaters"]],"answer":"D","note":"","asprinted":false,"seq":86},{"id":"P087","n":87,"lecture":"L3","stem":"Constant threats in chronic bronchitis include:","options":[["A","Pneumothorax and pleural effusion"],["B","Weight gain and hypertension"],["C","Recurrent infections and respiratory failure"],["D","Allergic rhinitis and eczema"]],"answer":"C","note":"","asprinted":false,"seq":87},{"id":"P088","n":88,"lecture":"L3","stem":"Asthma is defined as:","options":[["A","Permanent enlargement of air spaces distal to terminal bronchioles"],["B","Loss of lung volume due to inadequate expansion"],["C","Diffuse alveolar capillary and epithelial damage"],["D","A chronic inflammatory disorder of the airways causing recurrent episodes of wheezing, breathlessness, chest tightness, and cough"]],"answer":"D","note":"","asprinted":false,"seq":88},{"id":"P089","n":89,"lecture":"L3","stem":"Symptoms of asthma occur particularly:","options":[["A","At midday"],["B","At night and/or early in the morning"],["C","After meals only"],["D","Only after exercise"]],"answer":"B","note":"","asprinted":false,"seq":89},{"id":"P090","n":90,"lecture":"L3","stem":"All of the following are hallmarks of asthma EXCEPT:","options":[["A","Intermittent and reversible airway obstruction"],["B","Chronic bronchial inflammation with eosinophils"],["C","Permanent and irreversible airway obstruction"],["D","Bronchial smooth muscle cell hypertrophy"]],"answer":"C","note":"","asprinted":false,"seq":90},{"id":"P091","n":91,"lecture":"L3","stem":"The chronic bronchial inflammation in asthma is characterized by:","options":[["A","Eosinophils"],["B","Neutrophils only"],["C","CD8+ lymphocytes only"],["D","Plasma cells"]],"answer":"A","note":"","asprinted":false,"seq":91},{"id":"P092","n":92,"lecture":"L3","stem":"All of the following cells play a role in the inflammatory response of asthma EXCEPT:","options":[["A","Eosinophils"],["B","Type I pneumocytes"],["C","Mast cells"],["D","Epithelial cells"]],"answer":"B","note":"","asprinted":false,"seq":92},{"id":"P093","n":93,"lecture":"L3","stem":"The \"hygiene hypothesis\" states that:","options":[["A","Poor hygiene causes asthma"],["B","Smoking is the main cause of asthma"],["C","Eradication of infections may alter immune homeostasis and promote allergic and harmful immune responses"],["D","Asthma is caused by a primary deficiency of surfactant"]],"answer":"C","note":"","asprinted":false,"seq":93},{"id":"P094","n":94,"lecture":"L3","stem":"The hygiene hypothesis arose from the observation of:","options":[["A","A significant increase in the incidence of asthma in the Western world over the past four decades"],["B","A decrease in asthma in the Western world"],["C","High rates of asthma in rural areas"],["D","Asthma occurring only in smokers"]],"answer":"A","note":"","asprinted":false,"seq":94},{"id":"P095","n":95,"lecture":"L3","stem":"Atopic asthma is characterized by:","options":[["A","Evidence of allergen sensitization, often with a history of allergic rhinitis and eczema"],["B","No evidence of allergen sensitization"],["C","Neutrophilic inflammation only"],["D","Onset only after the age of 60"]],"answer":"A","note":"","asprinted":false,"seq":95},{"id":"P096","n":96,"lecture":"L3","stem":"In both atopic and nonatopic asthma, episodes of bronchospasm can be triggered by all of the following EXCEPT:","options":[["A","Surfactant deficiency"],["B","Respiratory infections (especially viral)"],["C","Cold air"],["D","Stress and exercise"]],"answer":"A","note":"","asprinted":false,"seq":96},{"id":"P097","n":97,"lecture":"L3","stem":"All of the following are emerging patterns of inflammation in asthma EXCEPT:","options":[["A","Eosinophilic"],["B","Neutrophilic"],["C","Granulomatous"],["D","Pauci-granulocytic"]],"answer":"C","note":"","asprinted":false,"seq":97},{"id":"P098","n":98,"lecture":"L3","stem":"All of the following are major etiologic factors of asthma EXCEPT:","options":[["A","Genetic predisposition to type I hypersensitivity (atopy)"],["B","Acute and chronic airway inflammation"],["C","Bronchial hyper-responsiveness to a variety of stimuli"],["D","Primary deficiency of surfactant"]],"answer":"D","note":"","asprinted":false,"seq":98},{"id":"P099","n":99,"lecture":"L3","stem":"Genetic predisposition to type I hypersensitivity is called:","options":[["A","Atopy"],["B","Anergy"],["C","Autoimmunity"],["D","Tolerance"]],"answer":"A","note":"","asprinted":false,"seq":99},{"id":"P100","n":100,"lecture":"L3","stem":"The cells whose role may be critical to the pathogenesis of asthma are:","options":[["A","CD8+ cytotoxic T cells"],["B","Natural killer cells"],["C","Type 2 helper T (TH2) cells"],["D","Type 1 helper T (TH1) cells"]],"answer":"C","note":"","asprinted":false,"seq":100},{"id":"P101","n":101,"lecture":"L3","stem":"The classic atopic form of asthma is associated with:","options":[["A","An excessive TH2 reaction against environmental antigens"],["B","An excessive TH1 reaction"],["C","A deficiency of TH2 cells"],["D","A neutrophil deficiency"]],"answer":"A","note":"","asprinted":false,"seq":101},{"id":"P102","n":102,"lecture":"L3","stem":"In asthma, the cytokine that stimulates IgE production is:","options":[["A","IL-4"],["B","IL-5"],["C","IL-1"],["D","IL-8"]],"answer":"A","note":"","asprinted":false,"seq":102},{"id":"P103","n":103,"lecture":"L3","stem":"In asthma, the cytokine that activates eosinophils is:","options":[["A","IL-4"],["B","IL-5"],["C","IL-13"],["D","TNF"]],"answer":"B","note":"","asprinted":false,"seq":103},{"id":"P104","n":104,"lecture":"L3","stem":"IL-13 in asthma:","options":[["A","Activates eosinophils only"],["B","Inhibits mast cells"],["C","Causes bronchodilation"],["D","Stimulates mucus production and also promotes IgE production by B cells"]],"answer":"D","note":"","asprinted":false,"seq":104},{"id":"P105","n":105,"lecture":"L3","stem":"In asthma, IgE coats:","options":[["A","Submucosal mast cells"],["B","Type I pneumocytes"],["C","Red blood cells"],["D","Alveolar macrophages"]],"answer":"A","note":"","asprinted":false,"seq":105},{"id":"P106","n":106,"lecture":"L3","stem":"On exposure to allergen, IgE-coated mast cells release granule contents inducing:","options":[["A","One wave of reaction"],["B","Three waves of reaction"],["C","No reaction"],["D","Two waves: an early (immediate) phase and a late phase"]],"answer":"D","note":"","asprinted":false,"seq":106},{"id":"P107","n":107,"lecture":"L3","stem":"The early (immediate) phase reaction of asthma is dominated by all of the following EXCEPT:","options":[["A","Bronchial wall fibrosis"],["B","Bronchoconstriction"],["C","Increased mucus production"],["D","Variable vasodilation"]],"answer":"A","note":"","asprinted":false,"seq":107},{"id":"P108","n":108,"lecture":"L3","stem":"Bronchoconstriction in asthma is triggered by:","options":[["A","Destruction of alveolar walls"],["B","Direct stimulation of sub-epithelial vagal receptors"],["C","Pleural effusion"],["D","Surfactant deficiency"]],"answer":"B","note":"","asprinted":false,"seq":108},{"id":"P109","n":109,"lecture":"L3","stem":"Asthma is described genetically as:","options":[["A","A complex genetic disorder in which multiple susceptibility genes interact with environmental factors"],["B","A single-gene disorder"],["C","A mitochondrial disorder"],["D","A purely environmental disease with no genetic basis"]],"answer":"A","note":"","asprinted":false,"seq":109},{"id":"P110","n":110,"lecture":"L3","stem":"One of the susceptibility loci for asthma is located on:","options":[["A","The short arm of chromosome 5 (5p)"],["B","The long arm of chromosome 7 (7q)"],["C","The X chromosome"],["D","The long arm of chromosome 5 (5q)"]],"answer":"D","note":"","asprinted":false,"seq":110},{"id":"P111","n":111,"lecture":"L3","stem":"The genes mapped to the asthma susceptibility locus on 5q are involved in:","options":[["A","Regulation of IgE synthesis and mast cell and eosinophil growth and differentiation"],["B","Surfactant synthesis"],["C","Collagen synthesis"],["D","Alpha-1 antitrypsin production"]],"answer":"A","note":"","asprinted":false,"seq":111},{"id":"P112","n":112,"lecture":"L3","stem":"Asthma may also be classified according to:","options":[["A","The agents or events that trigger bronchoconstriction"],["B","The Reid index"],["C","The FEV1 only"],["D","The anatomic distribution within the lobule"]],"answer":"A","note":"","asprinted":false,"seq":112},{"id":"P113","n":113,"lecture":"L4","stem":"Roughly what percentage of primary lung tumors are carcinomas?","options":[["A","50%"],["B","95%"],["C","75%"],["D","85%"]],"answer":"B","note":"","asprinted":false,"seq":113},{"id":"P114","n":114,"lecture":"L4","stem":"The remaining 5% of primary lung tumors include all of the following EXCEPT:","options":[["A","Carcinoids"],["B","Lymphomas"],["C","Squamous cell carcinomas"],["D","Mesenchymal malignancies such as fibrosarcomas"]],"answer":"C","note":"","asprinted":false,"seq":114},{"id":"P115","n":115,"lecture":"L4","stem":"The most common benign tumor of the lung is:","options":[["A","Carcinoid"],["B","Hamartoma"],["C","Fibrosarcoma"],["D","Lymphoma"]],"answer":"B","note":"","asprinted":false,"seq":115},{"id":"P116","n":116,"lecture":"L4","stem":"The pulmonary hamartoma is typically:","options":[["A","Spherical, small (3 to 4 cm), and discrete"],["B","Large (over 10 cm) and irregular"],["C","Diffuse and bilateral"],["D","Cystic and hemorrhagic"]],"answer":"A","note":"","asprinted":false,"seq":116},{"id":"P117","n":117,"lecture":"L4","stem":"On chest radiographs, a hamartoma often shows up as a so-called:","options":[["A","Ground-glass opacity"],["B","Honeycomb lung"],["C","Pleural effusion"],["D","Coin lesion"]],"answer":"D","note":"","asprinted":false,"seq":117},{"id":"P118","n":118,"lecture":"L4","stem":"A pulmonary hamartoma consists mainly of:","options":[["A","Mature cartilage"],["B","Smooth muscle"],["C","Lymphoid tissue"],["D","Squamous epithelium"]],"answer":"A","note":"","asprinted":false,"seq":118},{"id":"P119","n":119,"lecture":"L4","stem":"The mature cartilage of a hamartoma is often admixed with all of the following EXCEPT:","options":[["A","Fat"],["B","Malignant epithelial cells"],["C","Fibrous tissue"],["D","Blood vessels"]],"answer":"B","note":"","asprinted":false,"seq":119},{"id":"P120","n":120,"lecture":"L4","stem":"The diagnosis of hamartoma is also confirmed by:","options":[["A","TP53 mutations"],["B","KRAS activation"],["C","Elevated IgE"],["D","Clonal cytogenetic abnormalities"]],"answer":"D","note":"","asprinted":false,"seq":120},{"id":"P121","n":121,"lecture":"L4","stem":"Carcinoma of the lung is the single most important cause of:","options":[["A","Benign lung lesions"],["B","Pleural effusion"],["C","Respiratory distress in newborns"],["D","Cancer-related deaths in industrialized countries"]],"answer":"D","note":"","asprinted":false,"seq":121},{"id":"P122","n":122,"lecture":"L4","stem":"In the United States, lung cancer accounts for about what fraction of cancer deaths in men?","options":[["A","One tenth"],["B","One quarter"],["C","One half"],["D","One third"]],"answer":"D","note":"","asprinted":false,"seq":122},{"id":"P123","n":123,"lecture":"L4","stem":"American Cancer Society estimates for 2011 included approximately:","options":[["A","156,900 new cases and 221,100 deaths"],["B","190,000 new cases and 85,000 deaths"],["C","221,100 new cases and 156,900 deaths"],["D","100,000 new cases and 60,000 deaths"]],"answer":"C","note":"","asprinted":false,"seq":123},{"id":"P124","n":124,"lecture":"L4","stem":"Regarding the incidence of lung cancer:","options":[["A","It is increasing among males and decreasing among females"],["B","It is decreasing in both sexes"],["C","It is stable in both sexes"],["D","It is gradually decreasing among males but continues to increase among females"]],"answer":"D","note":"","asprinted":false,"seq":124},{"id":"P125","n":125,"lecture":"L4","stem":"Since 1987, more women die each year from lung cancer than from:","options":[["A","Breast cancer"],["B","Cervical cancer"],["C","Colon cancer"],["D","Ovarian cancer"]],"answer":"A","note":"","asprinted":false,"seq":125},{"id":"P126","n":126,"lecture":"L4","stem":"The statistics of lung cancer undoubtedly reflect the causal relationship with:","options":[["A","Cigarette smoking"],["B","Asbestos exposure"],["C","Air pollution"],["D","Viral infection"]],"answer":"A","note":"","asprinted":false,"seq":126},{"id":"P127","n":127,"lecture":"L4","stem":"The peak incidence of lung cancer is in persons in their:","options":[["A","20s and 30s"],["B","30s and 40s"],["C","80s and 90s"],["D","50s and 60s"]],"answer":"D","note":"","asprinted":false,"seq":127},{"id":"P128","n":128,"lecture":"L4","stem":"All of the following are major histologic types of lung carcinoma EXCEPT:","options":[["A","Hamartoma"],["B","Adenocarcinoma"],["C","Squamous cell carcinoma"],["D","Small cell carcinoma"]],"answer":"A","note":"","asprinted":false,"seq":128},{"id":"P129","n":129,"lecture":"L4","stem":"Non–small cell lung cancer (NSCLC) includes all of the following EXCEPT:","options":[["A","Adenocarcinoma"],["B","Squamous cell carcinoma"],["C","Small cell carcinoma"],["D","Large cell carcinoma"]],"answer":"C","note":"","asprinted":false,"seq":129},{"id":"P130","n":130,"lecture":"L4","stem":"The key reason for the historical distinction between SCLC and NSCLC is that:","options":[["A","SCLCs are always benign"],["B","Virtually all SCLCs have metastasized by the time of diagnosis and are not curable by surgery"],["C","NSCLCs respond best to chemotherapy"],["D","SCLCs are not related to smoking"]],"answer":"B","note":"","asprinted":false,"seq":130},{"id":"P131","n":131,"lecture":"L4","stem":"Small cell lung cancer (SCLC) is best treated by:","options":[["A","Surgery alone"],["B","Chemotherapy, with or without radiation therapy"],["C","Observation only"],["D","Antibiotics"]],"answer":"B","note":"","asprinted":false,"seq":131},{"id":"P132","n":132,"lecture":"L4","stem":"Compared with SCLC, NSCLCs were:","options":[["A","Less likely to be resectable and responded well to chemotherapy"],["B","Never resectable"],["C","Always metastatic at diagnosis"],["D","More likely to be resectable and usually responded poorly to chemotherapy"]],"answer":"D","note":"","asprinted":false,"seq":132},{"id":"P133","n":133,"lecture":"L4","stem":"Therapies that target specific mutated gene products in NSCLC are mainly available for:","options":[["A","Hamartomas"],["B","Adenocarcinomas"],["C","Small cell carcinomas"],["D","Carcinoids"]],"answer":"B","note":"","asprinted":false,"seq":133},{"id":"P134","n":134,"lecture":"L4","stem":"Because of targeted therapies, NSCLC must now be subclassified into:","options":[["A","Benign and malignant types"],["B","Central and peripheral types only"],["C","Atopic and nonatopic types"],["D","Histologic and molecular subtypes"]],"answer":"D","note":"","asprinted":false,"seq":134},{"id":"P135","n":135,"lecture":"L4","stem":"Small cell lung cancer (SCLC) constitutes approximately what percentage of lung cancers?","options":[["A","~5%"],["B","~50%"],["C","~15%"],["D","~85%"]],"answer":"C","note":"","asprinted":false,"seq":135},{"id":"P136","n":136,"lecture":"L4","stem":"Small cell lung cancer originates from:","options":[["A","Alveolar type II epithelial cells"],["B","Neuroendocrine cells"],["C","Basal epithelial cells"],["D","Mast cells"]],"answer":"B","note":"","asprinted":false,"seq":136},{"id":"P137","n":137,"lecture":"L4","stem":"Lung adenocarcinoma (LUAD) originates from:","options":[["A","Neuroendocrine cells"],["B","Basal epithelial cells"],["C","Alveolar type II epithelial cells"],["D","Alveolar macrophages"]],"answer":"C","note":"","asprinted":false,"seq":137},{"id":"P138","n":138,"lecture":"L4","stem":"Lung squamous cell carcinoma (LUSC) originates from:","options":[["A","Neuroendocrine cells"],["B","Alveolar type I cells"],["C","Mature cartilage"],["D","Basal epithelial cells"]],"answer":"D","note":"","asprinted":false,"seq":138},{"id":"P139","n":139,"lecture":"L4","stem":"Smoking-related carcinomas of the lung arise by:","options":[["A","A single genetic mutation"],["B","Viral integration only"],["C","A stepwise accumulation of a multitude of genetic abnormalities"],["D","Random non-genetic changes"]],"answer":"C","note":"","asprinted":false,"seq":139},{"id":"P140","n":140,"lecture":"L4","stem":"The number of genetic abnormalities in small cell carcinoma is estimated to be in the:","options":[["A","Tens"],["B","Thousands"],["C","Hundreds"],["D","Millions"]],"answer":"B","note":"","asprinted":false,"seq":140},{"id":"P141","n":141,"lecture":"L4","stem":"The sequence of molecular changes in lung carcinogenesis:","options":[["A","Is completely random"],["B","Occurs all at once"],["C","Follows a predictable sequence that parallels the histologic progression toward cancer"],["D","Has no relation to histology"]],"answer":"C","note":"","asprinted":false,"seq":141},{"id":"P142","n":142,"lecture":"L4","stem":"A very early event in lung carcinogenesis is inactivation of putative tumor suppressor genes located on:","options":[["A","The long arm of chromosome 5 (5q)"],["B","The long arm of chromosome 17 (17q)"],["C","The short arm of chromosome 3 (3p)"],["D","The X chromosome"]],"answer":"C","note":"","asprinted":false,"seq":142},{"id":"P143","n":143,"lecture":"L4","stem":"Which of the following occur relatively late in lung carcinogenesis?","options":[["A","Inactivation of tumor suppressor genes on 3p"],["B","TP53 mutations or activation of the KRAS oncogene"],["C","Basal cell hyperplasia"],["D","Squamous metaplasia"]],"answer":"B","note":"","asprinted":false,"seq":143},{"id":"P144","n":144,"lecture":"L4","stem":"About what percentage of lung cancers occur in active smokers or those who stopped recently?","options":[["A","50%"],["B","70%"],["C","90%"],["D","100%"]],"answer":"C","note":"","asprinted":false,"seq":144},{"id":"P145","n":145,"lecture":"L4","stem":"The correlation between the frequency of lung cancer and pack-years of cigarette smoking is:","options":[["A","Inverse"],["B","Absent"],["C","Exponential only in women"],["D","Nearly linear"]],"answer":"D","note":"","asprinted":false,"seq":145},{"id":"P146","n":146,"lecture":"L4","stem":"The risk of lung cancer among habitual heavy smokers (two packs a day for 20 years) compared to non-smokers is:","options":[["A","2 times greater"],["B","5 times greater"],["C","10 times greater"],["D","60 times greater"]],"answer":"D","note":"","asprinted":false,"seq":146},{"id":"P147","n":147,"lecture":"L4","stem":"Regarding susceptibility to carcinogens in tobacco:","options":[["A","Men have higher susceptibility than women"],["B","Both sexes are equally susceptible"],["C","Women have higher susceptibility than men"],["D","Only children are susceptible"]],"answer":"C","note":"","asprinted":false,"seq":147},{"id":"P148","n":148,"lecture":"L4","stem":"After cessation of smoking, the risk of developing lung cancer:","options":[["A","Immediately returns to baseline"],["B","Increases further"],["C","Remains unchanged"],["D","Decreases over time but may never return to baseline levels"]],"answer":"D","note":"","asprinted":false,"seq":148},{"id":"P149","n":149,"lecture":"L4","stem":"Genetic changes that predate lung cancer can persist for many years in:","options":[["A","The bronchial epithelium of former smokers"],["B","The alveolar macrophages of non-smokers"],["C","The pleura of children"],["D","The peripheral blood of non-smokers"]],"answer":"A","note":"","asprinted":false,"seq":149},{"id":"P150","n":150,"lecture":"L4","stem":"Passive smoking increases the risk of developing lung cancer to approximately:","options":[["A","Five times that of non-smokers"],["B","Ten times that of non-smokers"],["C","Twice that of non-smokers"],["D","Sixty times that of non-smokers"]],"answer":"C","note":"","asprinted":false,"seq":150},{"id":"P151","n":151,"lecture":"L4","stem":"The smoking of pipes and cigars:","options":[["A","Does not increase the risk of lung cancer"],["B","Increases the risk more than cigarettes"],["C","Decreases the risk of lung cancer"],["D","Increases the risk, but only modestly"]],"answer":"D","note":"","asprinted":false,"seq":151},{"id":"P152","n":152,"lecture":"L4","stem":"Workers at increased risk of lung cancer include those exposed to dusts containing all of the following EXCEPT:","options":[["A","Arsenic"],["B","Calcium"],["C","Chromium"],["D","Uranium"]],"answer":"B","note":"","asprinted":false,"seq":152},{"id":"P153","n":153,"lecture":"L4","stem":"Exposure to asbestos increases the risk of lung cancer in non-smokers:","options":[["A","Twofold"],["B","Tenfold"],["C","Fivefold"],["D","Sixtyfold"]],"answer":"C","note":"","asprinted":false,"seq":153},{"id":"P154","n":154,"lecture":"L4","stem":"Many chemicals (procarcinogens) require metabolic activation into ultimate carcinogens via: Alpha-1 antitrypsin","options":[["A","alpha-1 antitrypsin"],["B","Surfactant"],["C","The P-450 monooxygenase enzyme system"],["D","IgE"]],"answer":"C","note":"","asprinted":false,"seq":154},{"id":"P155","n":155,"lecture":"L4","stem":"Persons with specific genetic polymorphisms involving the P-450 genes:","options":[["A","Are protected from lung cancer"],["B","Cannot metabolize any carcinogens"],["C","Develop only benign tumors"],["D","Have an increased capacity to metabolize procarcinogens from cigarette smoke and incur the greatest risk"]],"answer":"D","note":"","asprinted":false,"seq":155},{"id":"P156","n":156,"lecture":"L4","stem":"Persons whose peripheral blood lymphocytes undergo chromosomal breakages after exposure to tobacco-related carcinogens are said to have:","options":[["A","Atopy"],["B","Hygiene hypothesis"],["C","Mutagen sensitivity genotype"],["D","P-450 deficiency"]],"answer":"C","note":"","asprinted":false,"seq":156},{"id":"P157","n":157,"lecture":"L4","stem":"Persons with the mutagen sensitivity genotype have a risk of developing lung cancer that is:","options":[["A","Greater than 10-fold that of control subjects"],["B","Equal to control subjects"],["C","Twice that of control subjects"],["D","Lower than control subjects"]],"answer":"A","note":"","asprinted":false,"seq":157},{"id":"P158","n":158,"lecture":"L4","stem":"The sequential changes leading to lung cancer have been best documented for:","options":[["A","Adenocarcinomas"],["B","Squamous cell carcinomas"],["C","Small cell carcinomas"],["D","Large cell carcinomas"]],"answer":"B","note":"","asprinted":false,"seq":158},{"id":"P159","n":159,"lecture":"L4","stem":"The earliest, rather innocuous epithelial changes related to cigarette smoke exposure are:","options":[["A","Carcinoma in situ and invasive cancer"],["B","Squamous dysplasia"],["C","Basal cell hyperplasia and squamous metaplasia"],["D","Metastasis"]],"answer":"C","note":"","asprinted":false,"seq":159},{"id":"P160","n":160,"lecture":"L4","stem":"The correct sequence of epithelial changes leading to squamous cell carcinoma is:","options":[["A","Squamous dysplasia, basal cell hyperplasia, carcinoma in situ, invasive cancer"],["B","Basal cell hyperplasia and squamous metaplasia, squamous dysplasia, carcinoma in situ, invasive cancer"],["C","Carcinoma in situ, squamous metaplasia, dysplasia, invasive cancer"],["D","Invasive cancer, carcinoma in situ, dysplasia, metaplasia"]],"answer":"B","note":"","asprinted":false,"seq":160},{"id":"P161","n":161,"lecture":"L4","stem":"Among the major histologic subtypes of lung cancer, the strongest association with tobacco exposure is shown by:","options":[["A","Adenocarcinoma and large cell carcinoma"],["B","Hamartoma and carcinoid"],["C","Lymphoma and fibrosarcoma"],["D","Squamous and small cell carcinomas"]],"answer":"D","note":"","asprinted":false,"seq":161},{"id":"P162","n":162,"lecture":"L4","stem":"The relation between the intensity of exposure to cigarette smoke and the appearance of worrisome epithelial changes is:","options":[["A","No correlation"],["B","Inverse correlation"],["C","Present only in non-smokers"],["D","Linear correlation"]],"answer":"D","note":"","asprinted":false,"seq":162},{"id":"P163","n":163,"lecture":"L5","stem":"All of the following are functions of the kidney EXCEPT:","options":[["A","Excreting waste products"],["B","Regulating body fluid and solute balance"],["C","Synthesizing surfactant"],["D","Regulating blood pressure"]],"answer":"C","note":"","asprinted":false,"seq":163},{"id":"P164","n":164,"lecture":"L5","stem":"Secreting hormones and regulating blood pressure are:","options":[["A","Functions of the kidney"],["B","Functions of the lung only"],["C","Features of nephrotic syndrome"],["D","Causes of glomerular disease"]],"answer":"A","note":"","asprinted":false,"seq":164},{"id":"P165","n":165,"lecture":"L5","stem":"The functional renal unit is the:","options":[["A","Nephron"],["B","Glomerulus"],["C","Collecting duct"],["D","Renal papilla"]],"answer":"A","note":"","asprinted":false,"seq":165},{"id":"P166","n":166,"lecture":"L5","stem":"The renal corpuscle is composed of:","options":[["A","Proximal and distal convoluted tubules"],["B","Loop of Henle and collecting duct"],["C","Renal cortex and medulla"],["D","Glomerulus and Bowman capsule"]],"answer":"D","note":"","asprinted":false,"seq":166},{"id":"P167","n":167,"lecture":"L5","stem":"The proximal convoluted tubules (PCT) are located in:","options":[["A","The renal cortex"],["B","The renal medulla"],["C","The renal papilla"],["D","The renal pelvis"]],"answer":"A","note":"","asprinted":false,"seq":167},{"id":"P168","n":168,"lecture":"L5","stem":"The ascending convoluted tubule limb resides in:","options":[["A","The renal cortex"],["B","The renal medulla"],["C","Bowman capsule"],["D","The renal papilla"]],"answer":"B","note":"","asprinted":false,"seq":168},{"id":"P169","n":169,"lecture":"L5","stem":"The collecting duct opens into:","options":[["A","The renal cortex"],["B","Bowman capsule"],["C","The renal papilla"],["D","The proximal convoluted tubule"]],"answer":"C","note":"","asprinted":false,"seq":169},{"id":"P170","n":170,"lecture":"L5","stem":"All of the following are components of the nephron EXCEPT:","options":[["A","Renal corpuscle"],["B","Ureter"],["C","Descending loop of Henle"],["D","Distal convoluted tubule"]],"answer":"B","note":"","asprinted":false,"seq":170},{"id":"P171","n":171,"lecture":"L5","stem":"Glomerular diseases are typically caused by:","options":[["A","Disturbances of structure"],["B","Cigarette smoking only"],["C","Surfactant deficiency"],["D","Bronchial obstruction"]],"answer":"A","note":"","asprinted":false,"seq":171},{"id":"P172","n":172,"lecture":"L5","stem":"How many significant components of the glomerulus may be damaged?","options":[["A","Four"],["B","Two"],["C","Three"],["D","Six"]],"answer":"A","note":"","asprinted":false,"seq":172},{"id":"P173","n":173,"lecture":"L5","stem":"All of the following are glomerular components that may be damaged EXCEPT:","options":[["A","Collecting duct epithelium"],["B","Endothelial cells lining the capillary"],["C","Glomerular basement membrane"],["D","Mesangium"]],"answer":"A","note":"","asprinted":false,"seq":173},{"id":"P174","n":174,"lecture":"L5","stem":"The glomerular epithelial cells that form an outer coating to the capillary are called:","options":[["A","Mesangial cells"],["B","Podocytes"],["C","Endothelial cells"],["D","Pneumocytes"]],"answer":"B","note":"","asprinted":false,"seq":174},{"id":"P175","n":175,"lecture":"L5","stem":"Podocytes are in contact with the outer surface of the basement membrane via a series of:","options":[["A","Microvilli"],["B","Foot processes"],["C","Cilia"],["D","Pores of Kohn"]],"answer":"B","note":"","asprinted":false,"seq":175},{"id":"P176","n":176,"lecture":"L5","stem":"The majority of glomerular diseases are:","options":[["A","Secondary to systemic disease"],["B","Hereditary"],["C","Drug-induced"],["D","Primary (idiopathic)"]],"answer":"D","note":"","asprinted":false,"seq":176},{"id":"P177","n":177,"lecture":"L5","stem":"Secondary glomerular disease means the disease process is:","options":[["A","Of unknown cause"],["B","Secondary to systemic disease"],["C","Inherited"],["D","Confined to the renal medulla"]],"answer":"B","note":"","asprinted":false,"seq":177},{"id":"P178","n":178,"lecture":"L5","stem":"All of the following are examples of hereditary glomerular diseases EXCEPT:","options":[["A","Alport's syndrome"],["B","Fabry's syndrome"],["C","Congenital nephrotic syndrome"],["D","Diabetic nephropathy"]],"answer":"D","note":"","asprinted":false,"seq":178},{"id":"P179","n":179,"lecture":"L5","stem":"Glomerulonephritis (GN) is also known as:","options":[["A","Berger disease"],["B","Goodpasture's syndrome"],["C","Alport's syndrome"],["D","Bright's disease"]],"answer":"D","note":"","asprinted":false,"seq":179},{"id":"P180","n":180,"lecture":"L5","stem":"Glomerulonephritis (Bright's disease) is the term used for diseases that primarily involve:","options":[["A","The renal tubules"],["B","The renal interstitium"],["C","The renal glomeruli"],["D","The urinary bladder"]],"answer":"C","note":"","asprinted":false,"seq":180},{"id":"P181","n":181,"lecture":"L5","stem":"Glomerular diseases are conveniently classified into:","options":[["A","Two broad groups"],["B","Four broad groups"],["C","Three broad groups"],["D","Six broad groups"]],"answer":"C","note":"","asprinted":false,"seq":181},{"id":"P182","n":182,"lecture":"L5","stem":"The two types of acute GN are:","options":[["A","Membranous and membranoproliferative"],["B","Focal and diffuse"],["C","Primary and hereditary"],["D","Post-streptococcal and non-streptococcal"]],"answer":"D","note":"","asprinted":false,"seq":182},{"id":"P183","n":183,"lecture":"L5","stem":"All of the following are primary glomerulonephritis EXCEPT:","options":[["A","Rapidly progressive GN"],["B","Minimal change disease"],["C","Lupus nephritis"],["D","IgA nephropathy"]],"answer":"C","note":"","asprinted":false,"seq":183},{"id":"P184","n":184,"lecture":"L5","stem":"All of the following are secondary systemic glomerular diseases EXCEPT:","options":[["A","Membranous GN"],["B","Lupus nephritis (SLE)"],["C","Diabetic nephropathy"],["D","Amyloidosis"]],"answer":"A","note":"","asprinted":false,"seq":184},{"id":"P185","n":185,"lecture":"L5","stem":"Goodpasture's syndrome is characterized by:","options":[["A","Antibodies that attack the kidneys"],["B","IgA vasculitis"],["C","Deposition of amyloid"],["D","Congenital absence of podocytes"]],"answer":"A","note":"","asprinted":false,"seq":185},{"id":"P186","n":186,"lecture":"L5","stem":"Henoch-Schönlein purpura is also known as:","options":[["A","IgG vasculitis"],["B","IgA vasculitis"],["C","Wegener's granulomatosis"],["D","Polyarteritis nodosa"]],"answer":"B","note":"","asprinted":false,"seq":186},{"id":"P187","n":187,"lecture":"L5","stem":"An example of a bacterial systemic infectious disease causing secondary glomerular disease is:","options":[["A","HBV"],["B","Bacterial endocarditis"],["C","Falciparum malaria"],["D","Filariasis"]],"answer":"B","note":"","asprinted":false,"seq":187},{"id":"P188","n":188,"lecture":"L5","stem":"Viral infections that may cause secondary glomerular disease include:","options":[["A","Syphilis and leprosy"],["B","Malaria and filariasis"],["C","Streptococcus only"],["D","HBV, HCV, and HIV"]],"answer":"D","note":"","asprinted":false,"seq":188},{"id":"P189","n":189,"lecture":"L5","stem":"Parasitic causes of secondary glomerular disease include:","options":[["A","Syphilis and leprosy"],["B","Falciparum malaria and filariasis"],["C","HBV and HCV"],["D","Bacterial endocarditis"]],"answer":"B","note":"","asprinted":false,"seq":189},{"id":"P190","n":190,"lecture":"L5","stem":"All of the following are hereditary nephritis EXCEPT:","options":[["A","Goodpasture's syndrome"],["B","Alport's syndrome"],["C","Fabry's disease"],["D","Nail-patella syndrome"]],"answer":"A","note":"","asprinted":false,"seq":190},{"id":"P191","n":191,"lecture":"L5","stem":"In general, the clinical presentation of glomerular disease includes how many features in varying combinations?","options":[["A","Four"],["B","Two"],["C","Three"],["D","Six"]],"answer":"A","note":"","asprinted":false,"seq":191},{"id":"P192","n":192,"lecture":"L5","stem":"All of the following are general clinical features of glomerular disease EXCEPT:","options":[["A","Proteinuria"],["B","Haematuria"],["C","Hypertension"],["D","Hypoglycemia"]],"answer":"D","note":"","asprinted":false,"seq":192},{"id":"P193","n":193,"lecture":"L5","stem":"A firm diagnosis of glomerular disease can be established by:","options":[["A","Chest radiograph"],["B","Examination of renal biopsy under light, electron, and immunofluorescence microscopy"],["C","Urine culture only"],["D","Pulmonary function tests"]],"answer":"B","note":"","asprinted":false,"seq":193},{"id":"P194","n":194,"lecture":"L5","stem":"IgA nephropathy is also known as:","options":[["A","Bright's disease"],["B","Alport's syndrome"],["C","Lipoid nephrosis"],["D","Berger disease"]],"answer":"D","note":"","asprinted":false,"seq":194},{"id":"P195","n":195,"lecture":"L5","stem":"Regarding the pathogenesis of IgA nephropathy:","options":[["A","The mechanism is well known"],["B","The mechanism is unknown, with possible entrapment of circulating immune complexes and activation of the alternate complement pathway"],["C","It is caused by antibodies against surfactant"],["D","It is caused by cigarette smoking"]],"answer":"B","note":"","asprinted":false,"seq":195},{"id":"P196","n":196,"lecture":"L5","stem":"In IgA nephropathy, the complement pathway activated is:","options":[["A","The alternate pathway"],["B","The classical pathway"],["C","The lectin pathway"],["D","No complement is involved"]],"answer":"A","note":"","asprinted":false,"seq":196},{"id":"P197","n":197,"lecture":"L5","stem":"The most common cause of glomerulonephritis in the world is:","options":[["A","Membranous GN"],["B","IgA nephropathy"],["C","Minimal change disease"],["D","Post-streptococcal GN"]],"answer":"B","note":"","asprinted":false,"seq":197},{"id":"P198","n":198,"lecture":"L5","stem":"How many major glomerular syndromes are commonly found in different glomerular diseases?","options":[["A","Three"],["B","Six"],["C","Four"],["D","Nine"]],"answer":"B","note":"","asprinted":false,"seq":198},{"id":"P199","n":199,"lecture":"L5","stem":"Acute nephritic syndrome is characterized by acute onset of all of the following EXCEPT:","options":[["A","Massive proteinuria"],["B","Microscopic haematuria"],["C","Mild proteinuria"],["D","Hypertension, oedema, and oliguria"]],"answer":"A","note":"","asprinted":false,"seq":199},{"id":"P200","n":200,"lecture":"L5","stem":"The proteinuria in acute nephritic syndrome is:","options":[["A","Massive"],["B","Absent"],["C","Orthostatic only"],["D","Mild"]],"answer":"D","note":"","asprinted":false,"seq":200},{"id":"P201","n":201,"lecture":"L5","stem":"Classical primary glomerular causes of acute nephritic syndrome are:","options":[["A","Membranous GN and minimal change disease"],["B","Amyloidosis and diabetes"],["C","Acute glomerulonephritis and rapidly progressive glomerulonephritis"],["D","Alport's and Fabry's syndromes"]],"answer":"C","note":"","asprinted":false,"seq":201},{"id":"P202","n":202,"lecture":"L5","stem":"All of the following are findings of nephrotic syndrome EXCEPT:","options":[["A","Massive proteinuria"],["B","Hypoalbuminaemia"],["C","Oliguria with mild proteinuria"],["D","Hyperlipidaemia and lipiduria"]],"answer":"C","note":"","asprinted":false,"seq":202},{"id":"P203","n":203,"lecture":"L5","stem":"Hypercoagulability is a feature of:","options":[["A","Acute nephritic syndrome"],["B","Asymptomatic haematuria"],["C","Asymptomatic proteinuria"],["D","Nephrotic syndrome"]],"answer":"D","note":"","asprinted":false,"seq":203},{"id":"P204","n":204,"lecture":"L5","stem":"In children, the majority of cases of nephrotic syndrome are caused by:","options":[["A","Systemic diseases"],["B","Primary glomerulonephritis"],["C","Hereditary nephritis"],["D","Amyloidosis"]],"answer":"B","note":"","asprinted":false,"seq":204},{"id":"P205","n":205,"lecture":"L5","stem":"The most frequent cause of nephrotic syndrome in children (65%) is:","options":[["A","Membranous GN"],["B","Lipoid nephrosis"],["C","IgA nephropathy"],["D","Diabetic nephropathy"]],"answer":"B","note":"","asprinted":false,"seq":205},{"id":"P206","n":206,"lecture":"L5","stem":"In adults, more frequent causes of nephrotic syndrome are systemic diseases such as:","options":[["A","Alport's and Fabry's syndromes"],["B","Diabetes, amyloidosis, and SLE"],["C","Asthma and emphysema"],["D","Post-streptococcal infection"]],"answer":"B","note":"","asprinted":false,"seq":206},{"id":"P207","n":207,"lecture":"L5","stem":"The most common primary glomerular disease in adults (40%) is:","options":[["A","Lipoid nephrosis"],["B","IgA nephropathy"],["C","Membranous glomerulonephritis"],["D","Rapidly progressive GN"]],"answer":"C","note":"","asprinted":false,"seq":207},{"id":"P208","n":208,"lecture":"L5","stem":"Acute renal failure (ARF) is characterized by:","options":[["A","Renal impairment progressing over years"],["B","Rapid decline in renal function"],["C","Asymptomatic proteinuria"],["D","Small contracted kidneys"]],"answer":"B","note":"","asprinted":false,"seq":208},{"id":"P209","n":209,"lecture":"L5","stem":"The glomerular diseases that principally cause acute renal failure are:","options":[["A","Rapidly progressive GN and acute diffuse proliferative GN"],["B","Membranous GN and minimal change disease"],["C","IgA nephropathy and lipoid nephrosis"],["D","Alport's syndrome and nail-patella syndrome"]],"answer":"A","note":"","asprinted":false,"seq":209},{"id":"P210","n":210,"lecture":"L5","stem":"Chronic renal failure is detected by all of the following EXCEPT:","options":[["A","Rapid decline in renal function within days"],["B","Significant proteinuria"],["C","Haematuria"],["D","Hypertension and azotaemia"]],"answer":"A","note":"","asprinted":false,"seq":210},{"id":"P211","n":211,"lecture":"L5","stem":"Patients with chronic renal failure due to chronic glomerulonephritis generally have:","options":[["A","Large swollen kidneys"],["B","Normal-sized kidneys"],["C","Small contracted kidneys"],["D","Cystic kidneys"]],"answer":"C","note":"","asprinted":false,"seq":211},{"id":"P212","n":212,"lecture":"L5","stem":"Asymptomatic proteinuria unrelated to renal disease may be caused by all of the following EXCEPT:","options":[["A","Exercise-induced proteinuria"],["B","Extreme lordosis"],["C","Orthostatic proteinuria"],["D","Mild glomerulonephritis"]],"answer":"D","note":"","asprinted":false,"seq":212},{"id":"P213","n":213,"lecture":"L5","stem":"Unexpected asymptomatic proteinuria may indicate an underlying:","options":[["A","Mild glomerulonephritis"],["B","Severe acute renal failure"],["C","Hereditary nephritis only"],["D","Neoplasia only"]],"answer":"A","note":"","asprinted":false,"seq":213},{"id":"P214","n":214,"lecture":"L5","stem":"Asymptomatic microscopic haematuria is common in:","options":[["A","Children and young adolescents"],["B","The elderly"],["C","Pregnant women only"],["D","Heavy smokers"]],"answer":"A","note":"","asprinted":false,"seq":214},{"id":"P215","n":215,"lecture":"L5","stem":"All of the following are causes of asymptomatic haematuria EXCEPT:","options":[["A","Diseases of the glomerulus and renal interstitium"],["B","Congenital abnormalities of the kidneys"],["C","Neoplasia"],["D","Orthostatic posture"]],"answer":"D","note":"","asprinted":false,"seq":215},{"id":"P216","n":216,"lecture":"L5","stem":"An underlying bleeding disorder may present as:","options":[["A","Nephrotic syndrome"],["B","Chronic renal failure"],["C","Asymptomatic haematuria"],["D","Asymptomatic proteinuria"]],"answer":"C","note":"","asprinted":false,"seq":216}]}</script>
+<script>
+(function(){
+"use strict";
+var DATA = JSON.parse(document.getElementById("qdata").textContent);
+var QS = DATA.questions, LECS = DATA.lectures;
+var LBY = {}; LECS.forEach(function(l){ LBY[l.id] = l; });
+var QBY = {}; QS.forEach(function(q){ QBY[q.id] = q; });
+var AR_L = {L1:"المحاضرة 1", L2:"المحاضرة 2", L3:"المحاضرة 3", L4:"المحاضرة 4", L5:"المحاضرة 5"};
+
+/* ── الحفظ ────────────────────────────────────────────── */
+var KEY = "bios.masakin.v1";
+var S = {answers:{}, starred:{}, theme:null, size:"m", showAll:false, cfg:null};
+try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw);
+  S.answers = p.answers || {}; S.starred = p.starred || {}; S.theme = p.theme || null;
+  S.size = p.size || "m"; S.showAll = !!p.showAll; S.cfg = p.cfg || null; } } catch(e){}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+
+function applyTheme(){ var r = document.documentElement;
+  if (S.theme) r.setAttribute("data-theme", S.theme); else r.removeAttribute("data-theme");
+  r.setAttribute("data-size", S.size); }
+applyTheme();
+document.getElementById("theme").addEventListener("click", function(){
+  var dark = S.theme ? S.theme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+  S.theme = dark ? "light" : "dark"; applyTheme(); save();
+});
+
+/* ── أدوات ────────────────────────────────────────────── */
+function el(t, c, x){ var n = document.createElement(t); if (c) n.className = c;
+  if (x != null) n.textContent = x; return n; }
+function esc(s){ return String(s).replace(/[&<>]/g, function(c){
+  return c === "&" ? "&amp;" : c === "<" ? "&lt;" : "&gt;"; }); }
+function state(q){ var a = S.answers[q.id];
+  return a == null ? "unseen" : (a === q.answer ? "right" : "wrong"); }
+function stats(ids){ var r = 0, w = 0;
+  (ids || QS.map(function(q){ return q.id; })).forEach(function(id){
+    var s = state(QBY[id]); if (s === "right") r++; else if (s === "wrong") w++; });
+  return {right:r, wrong:w, done:r + w}; }
+function idsOf(f){ return QS.filter(f).map(function(q){ return q.id; }); }
+function wrongIds(){ return idsOf(function(q){ return state(q) === "wrong"; }); }
+function starIds(){ return idsOf(function(q){ return S.starred[q.id]; }); }
+function unseenIds(){ return idsOf(function(q){ return state(q) === "unseen"; }); }
+function shuffled(a){ a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+function drawStrip(){
+  var st = stats(), acc = st.done ? Math.round(st.right / st.done * 100) : 0;
+  var s = document.getElementById("strip"); s.innerHTML = "";
+  function bit(k, v){ var d = el("span"); d.innerHTML = k + " <b>" + v + "</b>"; s.appendChild(d); }
+  bit("جاوبت", st.done + " / " + QS.length);
+  bit("الدقّة", st.done ? acc + "%" : "—");
+  bit("أخطاء", String(st.wrong));
+  bit("منجّمة", String(starIds().length));
+  document.getElementById("t-done").textContent = String(st.done);
+}
+
+/* ── المحاضرات ───────────────────────────────────────── */
+function drawLecs(){
+  var box = document.getElementById("lecs"); box.innerHTML = "";
+  LECS.forEach(function(l){
+    var ids = idsOf(function(q){ return q.lecture === l.id; });
+    var st = stats(ids), pct = Math.round(st.done / ids.length * 100);
+    var acc = st.done ? Math.round(st.right / st.done * 100) : 0;
+    var b = el("button", "lec");
+    b.appendChild(el("span", "ln", AR_L[l.id]));
+    var mid = el("span");
+    mid.appendChild(el("span", "lt", l.name_ar.split("—")[1] ? l.name_ar.split("—")[1].trim() : l.name_ar));
+    mid.appendChild(el("span", "ld", l.name_en));
+    b.appendChild(mid);
+    var pr = el("span", "lp");
+    var bar = el("span", "lbar"), fl = el("span", "lfill");
+    fl.style.width = pct + "%";
+    fl.style.background = !st.done ? "var(--sunken)" : acc >= 75 ? "var(--ok)"
+      : acc >= 50 ? "var(--star)" : "var(--no)";
+    bar.appendChild(fl); pr.appendChild(bar);
+    pr.appendChild(el("span", "lnum", st.done + "/" + ids.length +
+      (st.done ? " · " + acc + "%" : "")));
+    b.appendChild(pr);
+    b.addEventListener("click", function(){ openSetup([l.id]); });
+    box.appendChild(b);
+  });
+}
+
+/* ── الشريط الجانبي ──────────────────────────────────── */
+var clearArmed = false;
+function railBtn(label, count, fn, disabled, cls){
+  var b = el("button", "rbtn" + (cls ? " " + cls : ""));
+  b.appendChild(el("span", null, label));
+  if (count != null) b.appendChild(el("span", "cnt", String(count)));
+  if (disabled) b.disabled = true; else b.addEventListener("click", fn);
+  return b;
+}
+function railHTML(host){
+  host.innerHTML = "";
+  var st = stats(), acc = st.done ? Math.round(st.right / st.done * 100) : 0;
+  var pct = Math.round(st.done / QS.length * 100), C = 2 * Math.PI * 30;
+
+  var c1 = el("div", "rcard"); c1.appendChild(el("h3", null, "تقدّمك"));
+  var g = el("div", "gauge");
+  g.innerHTML = '<svg class="ring" viewBox="0 0 72 72" aria-hidden="true">' +
+    '<circle class="bgc" cx="36" cy="36" r="30"></circle>' +
+    (pct > 0 ? '<circle class="fgc" cx="36" cy="36" r="30" transform="rotate(-90 36 36)" ' +
+      'stroke-dasharray="' + (C * pct / 100).toFixed(1) + ' ' + C.toFixed(1) + '"></circle>' : '') +
+    '</svg><div><div class="g1 tnum">' + (st.done ? acc + "%" : "—") + '</div>' +
+    '<div class="g2">' + st.right + " صح · " + st.wrong + " غلط<br>جاوبت " + st.done +
+    " من " + QS.length + "</div></div>";
+  c1.appendChild(g); host.appendChild(c1);
+
+  var c2 = el("div", "rcard"); c2.appendChild(el("h3", null, "تمارين سريعة"));
+  var list = el("div", "rlist"), w = wrongIds(), s2 = starIds(), un = unseenIds();
+  list.appendChild(railBtn("أعد الأسئلة الخاطئة", w.length,
+    function(){ startQuiz(w, "الأسئلة الخاطئة"); }, !w.length));
+  list.appendChild(railBtn("الأسئلة المنجّمة", s2.length,
+    function(){ startQuiz(s2, "المنجّمة"); }, !s2.length));
+  list.appendChild(railBtn("اللي ما جاوبتها", un.length,
+    function(){ startQuiz(un, "ما جاوبتها"); }, !un.length));
+  list.appendChild(railBtn("خلط الـ216 كلها", null,
+    function(){ startQuiz(shuffled(QS.map(function(q){ return q.id; })), "خلط الكل"); }, false));
+  list.appendChild(railBtn("امتحان بإعدادات", null, function(){ openSetup(null); }, false));
+  c2.appendChild(list); host.appendChild(c2);
+
+  var c3 = el("div", "rcard"); c3.appendChild(el("h3", null, "الدقّة حسب المحاضرة"));
+  var bars = el("div", "bars"), any = false;
+  LECS.forEach(function(l){
+    var ids = idsOf(function(q){ return q.lecture === l.id; });
+    var ts = stats(ids), a = ts.done ? Math.round(ts.right / ts.done * 100) : 0;
+    if (ts.done) any = true;
+    var b = el("div", "bar");
+    b.appendChild(el("span", "bn", AR_L[l.id]));
+    var tr = el("span", "bt"), fl = el("span", "bf" + (a < 50 ? " low" : a < 75 ? " warn" : ""));
+    fl.style.width = (ts.done ? a : 0) + "%"; if (!ts.done || !a) fl.style.minWidth = "0";
+    tr.appendChild(fl); b.appendChild(tr);
+    b.appendChild(el("span", "bv", ts.done ? a + "% · " + ts.done + "/" + ids.length : "—"));
+    bars.appendChild(b);
+  });
+  c3.appendChild(bars);
+  if (!any) c3.appendChild(el("div", "hint", "جاوب شوية أسئلة وراح تبيّن لك نقاط ضعفك هنا."));
+  host.appendChild(c3);
+
+  var c4 = el("div", "rcard"); c4.appendChild(el("h3", null, "إدارة"));
+  var l2 = el("div", "rlist");
+  l2.appendChild(railBtn(clearArmed ? "متأكد؟ اضغط مرة ثانية" : "امسح كل التقدّم", null, function(){
+    if (clearArmed) { S.answers = {}; S.starred = {}; clearArmed = false; save(); redraw(); }
+    else { clearArmed = true; redraw();
+      setTimeout(function(){ if (clearArmed) { clearArmed = false; redraw(); } }, 4000); }
+  }, false, clearArmed ? "danger" : null));
+  c4.appendChild(l2); host.appendChild(c4);
+}
+
+/* ── شريط التمارين (موبايل) ──────────────────────────── */
+function drawQuick(){
+  var host = document.getElementById("quick"); host.innerHTML = "";
+  [["أعد الخاطئة", wrongIds(), "الأسئلة الخاطئة"],
+   ["المنجّمة", starIds(), "المنجّمة"],
+   ["ما جاوبتها", unseenIds(), "ما جاوبتها"]].forEach(function(x){
+    var b = el("button");
+    b.appendChild(el("span", null, x[0]));
+    b.appendChild(el("span", "cnt", String(x[1].length)));
+    if (!x[1].length) b.disabled = true;
+    else b.addEventListener("click", function(){ startQuiz(x[1], x[2]); });
+    host.appendChild(b);
+  });
+  var b2 = el("button"); b2.appendChild(el("span", null, "امتحان بإعدادات"));
+  b2.addEventListener("click", function(){ openSetup(null); }); host.appendChild(b2);
+}
+
+/* ── الفلاتر ─────────────────────────────────────────── */
+var F = {lec:"all", state:"all", text:""};
+var fbtn = document.getElementById("fbtn"), tool = document.getElementById("tool");
+fbtn.addEventListener("click", function(){
+  var open = tool.classList.toggle("open");
+  fbtn.setAttribute("aria-expanded", open ? "true" : "false");
+});
+function drawFcount(){
+  var n = (F.lec !== "all" ? 1 : 0) + (F.state !== "all" ? 1 : 0);
+  var c = document.getElementById("fcount"); c.textContent = String(n); c.hidden = n === 0;
+}
+function buildChips(){
+  var fl = document.getElementById("f-lec"), fs = document.getElementById("f-state");
+  var sw = document.getElementById("f-sw");
+  [fl, fs].forEach(function(n){ while (n.children.length > 1) n.removeChild(n.lastChild); });
+  sw.innerHTML = "";
+  function add(host, key, val, label, count){
+    var b = el("button", "chip");
+    b.innerHTML = esc(label) + (count != null ? '<span class="n">' + count + "</span>" : "");
+    b.setAttribute("aria-pressed", F[key] === val ? "true" : "false");
+    b.addEventListener("click", function(){ F[key] = val; buildChips(); drawList(); drawFcount(); });
+    host.appendChild(b);
+  }
+  add(fl, "lec", "all", "الكل", QS.length);
+  LECS.forEach(function(l){ add(fl, "lec", l.id, AR_L[l.id], l.count); });
+  add(fs, "state", "all", "كل الأسئلة", null);
+  add(fs, "state", "wrong", "غلطت بيها", wrongIds().length);
+  add(fs, "state", "right", "صحّيتها", idsOf(function(q){ return state(q) === "right"; }).length);
+  add(fs, "state", "unseen", "ما جاوبتها", unseenIds().length);
+  add(fs, "state", "star", "منجّمة", starIds().length);
+
+  var a = el("button", "sw", "إظهار الأجوبة");
+  a.setAttribute("aria-pressed", S.showAll ? "true" : "false");
+  a.addEventListener("click", function(){ S.showAll = !S.showAll; save(); buildChips(); drawList(); });
+  sw.appendChild(a);
+  var lab = el("span", "cl", "حجم الخط"); sw.appendChild(lab);
+  var sz = el("div", "sizer");
+  [["s", "صغير"], ["m", "عادي"], ["l", "كبير"]].forEach(function(x){
+    var b = el("button", null, x[1]);
+    b.setAttribute("aria-pressed", S.size === x[0] ? "true" : "false");
+    b.addEventListener("click", function(){ S.size = x[0]; applyTheme(); save(); buildChips(); });
+    sz.appendChild(b);
+  });
+  sw.appendChild(sz);
+  drawFcount();
+}
+function match(q){
+  if (F.lec !== "all" && F.lec !== q.lecture) return false;
+  if (F.state === "wrong" && state(q) !== "wrong") return false;
+  if (F.state === "right" && state(q) !== "right") return false;
+  if (F.state === "unseen" && state(q) !== "unseen") return false;
+  if (F.state === "star" && !S.starred[q.id]) return false;
+  if (F.text) {
+    var hay = (q.stem + " " + q.options.map(function(o){ return o[1]; }).join(" ")).toLowerCase();
+    if (hay.indexOf(F.text) === -1) return false;
+  }
+  return true;
+}
+
+/* ── بطاقة السؤال ────────────────────────────────────── */
+function keyText(q){
+  for (var i = 0; i < q.options.length; i++) if (q.options[i][0] === q.answer) return q.options[i][1];
+  return "";
+}
+function card(q, opts){
+  opts = opts || {};
+  var picked = opts.picked !== undefined ? opts.picked : S.answers[q.id];
+  var order = opts.order || q.options;
+  var shown = opts.forceShow || (picked != null && opts.hideKey !== true);
+  var n = el("div", "q" + (shown && picked != null ? (picked === q.answer ? " solved" : " missed") : ""));
+  n.id = "card-" + q.id;
+
+  var h = el("div", "qh");
+  h.appendChild(el("span", "qn", opts.label || ("Q" + q.n)));
+  h.appendChild(el("span", "tag", AR_L[q.lecture]));
+  var sb = el("button", "starbtn");
+  sb.setAttribute("aria-pressed", S.starred[q.id] ? "true" : "false");
+  sb.setAttribute("aria-label", "نجّم السؤال");
+  sb.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="' +
+    (S.starred[q.id] ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="1.8" ' +
+    'stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z"/></svg>';
+  sb.addEventListener("click", function(ev){ ev.stopPropagation();
+    if (S.starred[q.id]) delete S.starred[q.id]; else S.starred[q.id] = 1;
+    save(); redraw(); });
+  h.appendChild(sb);
+  n.appendChild(h);
+  n.appendChild(el("div", "stem", q.stem));
+
+  var ob = el("div", "opts");
+  order.forEach(function(o){
+    var b = el("button", "op"), isKey = o[0] === q.answer, isPick = picked === o[0];
+    if (picked != null) {
+      b.disabled = true;
+      if (shown) b.className = isKey ? "op key" : (isPick ? "op bad" : "op dim");
+      else b.className = isPick ? "op key" : "op dim";
+    }
+    b.appendChild(el("span", "l", o[0]));
+    b.appendChild(el("span", "tx", o[1]));
+    var mk = el("span", "mk");
+    if (shown && isKey) mk.textContent = isPick ? "✓ جوابك" : "✓ الجواب";
+    else if (shown && isPick) mk.textContent = "✕ اخترتها";
+    else if (!shown && isPick) mk.textContent = "اخترتها";
+    b.appendChild(mk);
+    if (picked == null) b.addEventListener("click", function(){
+      opts.onPick ? opts.onPick(o[0]) : pick(q, o[0]); });
+    ob.appendChild(b);
+  });
+  n.appendChild(ob);
+
+  if (picked == null && !opts.forceShow) {
+    var r = el("div", "reveal");
+    var rb = el("button", "btn sm", "بيّن الجواب");
+    rb.addEventListener("click", function(){
+      n.replaceWith(card(q, {forceShow:true, picked:null, label:opts.label, order:order})); });
+    r.appendChild(rb);
+    r.appendChild(el("span", "hint", "أربعة خيارات · جواب واحد صحيح"));
+    n.appendChild(r);
+  } else if (shown) {
+    var rv = el("div", "reveal");
+    if (picked != null)
+      rv.appendChild(el("span", "verdict " + (picked === q.answer ? "ok" : "no"),
+        picked === q.answer ? "صحيحة" : "مو هذي"));
+    var a = el("span", "ans");
+    a.innerHTML = "الجواب: <b>" + esc(q.answer) + " — " + esc(keyText(q)) + "</b>";
+    rv.appendChild(a);
+    if (opts.allowRetry !== false) {
+      var ag = el("button", "btn sm", picked == null ? "خفّي الجواب" : "جرّبها مرة ثانية");
+      ag.addEventListener("click", function(){
+        if (picked != null) { delete S.answers[q.id]; save(); }
+        n.replaceWith(card(q, {picked:null, label:opts.label, order:order}));
+        drawStrip(); railHTML(document.getElementById("rail-study")); drawQuick();
+      });
+      rv.appendChild(ag);
+    }
+    n.appendChild(rv);
+  }
+  return n;
+}
+function pick(q, letter){
+  S.answers[q.id] = letter; save();
+  var old = document.getElementById("card-" + q.id);
+  if (old) old.replaceWith(card(q));
+  drawStrip(); railHTML(document.getElementById("rail-study")); buildChips(); drawQuick();
+}
+
+/* ── قائمة المذاكرة ──────────────────────────────────── */
+function drawList(){
+  var box = document.getElementById("list"); box.innerHTML = "";
+  var seen = {}, count = 0;
+  QS.forEach(function(q){
+    if (!match(q)) return;
+    count++;
+    if (!seen[q.lecture]) {
+      seen[q.lecture] = 1;
+      var l = LBY[q.lecture], g = el("div", "gh");
+      g.appendChild(el("h3", null, AR_L[l.id] + " — " +
+        (l.name_ar.split("—")[1] ? l.name_ar.split("—")[1].trim() : l.name_ar)));
+      g.appendChild(el("span", "gd", l.name_en));
+      g.appendChild(el("span", "gc", l.count + " سؤال"));
+      box.appendChild(g);
+    }
+    box.appendChild(card(q, S.showAll && S.answers[q.id] == null ? {forceShow:true} : {}));
+  });
+  if (!count) box.appendChild(el("div", "empty",
+    "ماكو سؤال يطابق هذي الفلاتر. امسح البحث أو اختر محاضرة ثانية."));
+}
+
+/* ── الامتحان ────────────────────────────────────────── */
+var Z = null, TICK = null;
+var CFG = S.cfg || {lecs:["L1","L2","L3","L4","L5"], count:25, order:"shuffle",
+                    shuffleOpts:false, feedback:"instant", minutes:0, pool:"all"};
+
+function openSetup(lecs){
+  if (lecs) CFG.lecs = lecs.slice();
+  go("quiz"); drawSetup();
+}
+function poolIds(){
+  var ids = idsOf(function(q){
+    if (CFG.lecs.indexOf(q.lecture) === -1) return false;
+    if (CFG.pool === "unseen" && state(q) !== "unseen") return false;
+    if (CFG.pool === "wrong" && state(q) !== "wrong") return false;
+    if (CFG.pool === "star" && !S.starred[q.id]) return false;
+    return true;
+  });
+  return ids;
+}
+function drawSetup(){
+  var host = document.getElementById("quiz"); host.innerHTML = "";
+  var box = el("div", "setup");
+  box.appendChild(el("h2", null, "اضبط امتحانك"));
+
+  function field(label, items, key, note){
+    var f = el("div", "fld");
+    f.appendChild(el("span", "lbl", label));
+    var seg = el("div", "seg");
+    items.forEach(function(x){
+      var b = el("button", null, x[1]);
+      var on = typeof key === "function" ? key(x[0]) : CFG[key] === x[0];
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      if (x[2]) b.disabled = true;
+      else b.addEventListener("click", function(){
+        if (typeof key === "function") key(x[0], true); else CFG[key] = x[0];
+        S.cfg = CFG; save(); drawSetup(); });
+      seg.appendChild(b);
+    });
+    f.appendChild(seg);
+    if (note) f.appendChild(el("span", "hintline", note));
+    box.appendChild(f);
+  }
+
+  field("المحاضرات", LECS.map(function(l){ return [l.id, AR_L[l.id] + " · " + l.count]; }),
+    function(id, set){
+      if (!set) return CFG.lecs.indexOf(id) !== -1;
+      var i = CFG.lecs.indexOf(id);
+      if (i === -1) CFG.lecs.push(id); else if (CFG.lecs.length > 1) CFG.lecs.splice(i, 1);
+    }, "تكدر تختار أكثر من محاضرة.");
+
+  field("من أي أسئلة؟", [["all", "كل الأسئلة"], ["unseen", "اللي ما جاوبتها"],
+    ["wrong", "اللي غلطت بيها"], ["star", "المنجّمة"]], "pool");
+
+  var avail = poolIds().length;
+  field("عدد الأسئلة", [[10, "10"], [25, "25"], [50, "50"], [100, "100"], [0, "الكل"]].map(
+    function(x){ return [x[0], x[1], x[0] !== 0 && x[0] > avail]; }), "count",
+    "المتوفّر الآن: " + avail + " سؤال.");
+
+  field("الترتيب", [["shuffle", "مخلوطة"], ["doc", "حسب ترتيب الملزمة"]], "order");
+  field("خيارات كل سؤال", [[false, "مثل الملزمة"], [true, "مخلوطة"]].map(function(x){ return x; }),
+    function(v, set){ if (!set) return CFG.shuffleOpts === v; CFG.shuffleOpts = v; });
+  field("التصحيح", [["instant", "فوري بعد كل سؤال"], ["end", "بالنهاية مثل الامتحان"]], "feedback");
+  field("المؤقّت", [[0, "بلا مؤقّت"], [10, "10 دقائق"], [20, "20 دقيقة"], [30, "30 دقيقة"],
+    [60, "ساعة"]], "minutes");
+
+  var row = el("div", "row");
+  var go1 = el("button", "btn pri", "ابدأ الامتحان");
+  go1.disabled = avail === 0;
+  go1.addEventListener("click", function(){
+    var ids = poolIds();
+    if (CFG.order === "shuffle") ids = shuffled(ids);
+    if (CFG.count && CFG.count < ids.length) ids = ids.slice(0, CFG.count);
+    var names = CFG.lecs.length === LECS.length ? "كل المحاضرات"
+      : CFG.lecs.map(function(x){ return AR_L[x]; }).join(" + ");
+    startQuiz(ids, names, {opts:CFG.shuffleOpts, feedback:CFG.feedback, minutes:CFG.minutes});
+  });
+  row.appendChild(go1);
+  if (avail === 0) row.appendChild(el("span", "hintline", "ماكو أسئلة بهذا الاختيار — غيّر الفلتر."));
+  var back = el("button", "btn", "رجوع");
+  back.addEventListener("click", function(){ go("home"); });
+  row.appendChild(back);
+  box.appendChild(row);
+  host.appendChild(box);
+}
+
+function startQuiz(ids, label, o){
+  if (!ids || !ids.length) return;
+  o = o || {};
+  Z = {ids:ids.slice(), i:0, picked:{}, label:label || "امتحان", t0:Date.now(), done:false,
+       feedback:o.feedback || "instant", minutes:o.minutes || 0, orders:{}};
+  if (o.opts) Z.ids.forEach(function(id){ Z.orders[id] = shuffled(QBY[id].options); });
+  if (Z.minutes) Z.deadline = Date.now() + Z.minutes * 60000;
+  go("quiz"); drawQuiz(); startTick();
+}
+function startTick(){
+  stopTick();
+  if (!Z || !Z.deadline) return;
+  TICK = setInterval(function(){
+    var c = document.getElementById("clock");
+    if (!Z || Z.done) { stopTick(); return; }
+    var left = Math.max(0, Z.deadline - Date.now());
+    if (c) {
+      var m = Math.floor(left / 60000), s = Math.floor(left % 60000 / 1000);
+      c.textContent = "⏱ " + m + ":" + (s < 10 ? "0" : "") + s;
+      c.className = "clock" + (left < 60000 ? " warn" : "");
+    }
+    if (left <= 0) { stopTick(); Z.done = true; Z.timeout = true; drawQuiz();
+      window.scrollTo({top:0, behavior:"smooth"}); }
+  }, 1000);
+}
+function stopTick(){ if (TICK) { clearInterval(TICK); TICK = null; } }
+
+function drawQuiz(){
+  var host = document.getElementById("quiz"); host.innerHTML = "";
+  if (!Z) { drawSetup(); return; }
+  if (Z.done) { stopTick(); drawResults(host); return; }
+
+  var id = Z.ids[Z.i], q = QBY[id], instant = Z.feedback === "instant";
+  var right = 0, wrong = 0, answered = 0;
+  Z.ids.forEach(function(x){ var p = Z.picked[x];
+    if (p != null) { answered++; if (p === QBY[x].answer) right++; else wrong++; } });
+
+  var bar = el("div", "qbar");
+  bar.appendChild(el("span", "title", Z.label));
+  if (instant) {
+    var sc = el("div", "sc");
+    sc.appendChild(el("span", "g", "✓ " + right)); sc.appendChild(el("span", "b", "✕ " + wrong));
+    bar.appendChild(sc);
+  }
+  if (Z.deadline) { var c = el("span", "clock"); c.id = "clock"; c.textContent = "⏱ --:--";
+    bar.appendChild(c); }
+  bar.appendChild(el("span", "num", (Z.i + 1) + " / " + Z.ids.length));
+  host.appendChild(bar);
+
+  var tr = el("div", "track"), fl = el("div", "fill");
+  fl.style.width = (answered / Z.ids.length * 100) + "%"; tr.appendChild(fl); host.appendChild(tr);
+
+  var picked = Z.picked[id];
+  host.appendChild(card(q, {
+    picked: picked === undefined ? null : picked,
+    order: Z.orders[id],
+    label: "Q" + (Z.i + 1),
+    allowRetry: false,
+    hideKey: !instant,
+    onPick: function(letter){
+      Z.picked[id] = letter; S.answers[id] = letter; save();
+      if (!instant && Z.i < Z.ids.length - 1) { Z.i++; drawQuiz(); }
+      else drawQuiz();
+      drawStrip();
+    }
+  }));
+
+  var nav = el("div", "row qnav");
+  var prev = el("button", "btn sm", "→ السابق");
+  prev.disabled = Z.i === 0;
+  prev.addEventListener("click", function(){ if (Z.i > 0) { Z.i--; drawQuiz(); } });
+  nav.appendChild(prev);
+  var last = Z.i === Z.ids.length - 1;
+  var next = el("button", "btn sm" + (picked != null ? " pri" : ""), last ? "شوف النتيجة" : "التالي ←");
+  next.addEventListener("click", function(){
+    if (last) { Z.done = true; drawQuiz(); window.scrollTo({top:0, behavior:"smooth"}); }
+    else { Z.i++; drawQuiz(); } });
+  nav.appendChild(next);
+  var fin = el("button", "btn sm", "إنهاء");
+  fin.addEventListener("click", function(){ Z.done = true; drawQuiz(); window.scrollTo({top:0}); });
+  nav.appendChild(fin);
+  host.appendChild(nav);
+
+  if (Z.ids.length <= 60) {
+    var dots = el("div", "dots");
+    Z.ids.forEach(function(x, k){
+      var p = Z.picked[x];
+      var cls = "";
+      if (p != null) cls = instant ? (p === QBY[x].answer ? "good" : "bad") : "done";
+      var b = el("button", cls + (k === Z.i ? " now" : ""), String(k + 1));
+      b.addEventListener("click", function(){ Z.i = k; drawQuiz(); });
+      dots.appendChild(b);
+    });
+    host.appendChild(dots);
+  }
+
+  var h = el("div", "hint keyhint");
+  h.innerHTML = 'اختصارات: <span class="kbd">A</span>–<span class="kbd">D</span> للإجابة · ' +
+    '<span class="kbd">←</span> التالي · <span class="kbd">→</span> السابق · ' +
+    '<span class="kbd">S</span> نجمة';
+  host.appendChild(h);
+  host.appendChild(el("div", "hint swipehint", "اسحب بإصبعك يمين أو يسار حتى تنتقل بين الأسئلة."));
+}
+
+function drawResults(host){
+  var right = [], wrong = [], skipped = [];
+  Z.ids.forEach(function(id){ var p = Z.picked[id];
+    if (p == null) skipped.push(id); else if (p === QBY[id].answer) right.push(id); else wrong.push(id); });
+  var graded = right.length + wrong.length;
+  var pct = graded ? Math.round(right.length / graded * 100) : 0;
+  var mins = Math.max(1, Math.round((Date.now() - Z.t0) / 60000));
+
+  var r = el("div", "res");
+  var big = el("div", "big");
+  var p = el("div", "pct tnum", pct + "%");
+  p.style.color = pct >= 75 ? "var(--ok)" : pct >= 50 ? "var(--star)" : "var(--no)";
+  big.appendChild(p);
+  var txt = el("div");
+  txt.appendChild(el("h2", null, Z.label + " — " + right.length + " من " + graded + " صح"));
+  txt.appendChild(el("p", "sum", (Z.timeout ? "خلص الوقت · " : "") + wrong.length + " غلط" +
+    (skipped.length ? " · " + skipped.length + " ما جاوبتها" : "") + " · بحدود " + mins + " دقيقة"));
+  big.appendChild(txt);
+  r.appendChild(big);
+
+  var tb = el("div", "bars"), byL = {};
+  Z.ids.forEach(function(id){ var q = QBY[id], pk = Z.picked[id];
+    if (pk == null) return;
+    byL[q.lecture] = byL[q.lecture] || {r:0, n:0};
+    byL[q.lecture].n++; if (pk === q.answer) byL[q.lecture].r++; });
+  LECS.forEach(function(l){
+    if (!byL[l.id]) return;
+    var a = Math.round(byL[l.id].r / byL[l.id].n * 100), b = el("div", "bar");
+    b.appendChild(el("span", "bn", AR_L[l.id]));
+    var tr = el("span", "bt"), fl = el("span", "bf" + (a < 50 ? " low" : a < 75 ? " warn" : ""));
+    fl.style.width = a + "%"; if (!a) fl.style.minWidth = "0";
+    tr.appendChild(fl); b.appendChild(tr);
+    b.appendChild(el("span", "bv", a + "% · " + byL[l.id].r + "/" + byL[l.id].n));
+    tb.appendChild(b);
+  });
+  if (tb.children.length) r.appendChild(tb);
+
+  var row = el("div", "row");
+  var rw = el("button", "btn pri", "أعد الـ" + wrong.length + " الغلط");
+  rw.disabled = !wrong.length;
+  rw.addEventListener("click", function(){
+    wrong.forEach(function(id){ delete S.answers[id]; }); save();
+    startQuiz(wrong, "الأسئلة الخاطئة"); window.scrollTo({top:0}); });
+  row.appendChild(rw);
+  if (skipped.length) {
+    var sk = el("button", "btn", "جاوب الـ" + skipped.length + " الفاضية");
+    sk.addEventListener("click", function(){ startQuiz(skipped, "اللي ما جاوبتها"); });
+    row.appendChild(sk);
+  }
+  var ag = el("button", "btn", "أعد نفس الامتحان");
+  ag.addEventListener("click", function(){
+    var ids = Z.ids.slice(), lb = Z.label, fb = Z.feedback, mn = Z.minutes;
+    ids.forEach(function(id){ delete S.answers[id]; }); save();
+    startQuiz(ids, lb, {feedback:fb, minutes:mn}); window.scrollTo({top:0}); });
+  row.appendChild(ag);
+  var nw = el("button", "btn", "امتحان جديد بإعدادات");
+  nw.addEventListener("click", function(){ Z = null; openSetup(null); window.scrollTo({top:0}); });
+  row.appendChild(nw);
+  var hm = el("button", "btn", "الرئيسية");
+  hm.addEventListener("click", function(){ Z = null; go("home"); });
+  row.appendChild(hm);
+  r.appendChild(row);
+  host.appendChild(r);
+
+  var showList = wrong.concat(skipped);
+  if (showList.length) {
+    var h = el("div", "sect-h");
+    h.appendChild(el("h2", null, "مراجعة اللي ضاع عليك"));
+    h.appendChild(el("span", "c", showList.length + " سؤال"));
+    host.appendChild(h);
+    var ql = el("div", "qlist");
+    showList.forEach(function(id){
+      ql.appendChild(card(QBY[id], {picked:Z.picked[id] == null ? null : Z.picked[id],
+        forceShow:true, allowRetry:false, order:Z.orders[id]})); });
+    host.appendChild(ql);
+  }
+}
+
+/* ── التنقّل ─────────────────────────────────────────── */
+var VIEWS = ["home", "study", "quiz"];
+function go(v){
+  if (VIEWS.indexOf(v) === -1) v = "home";
+  VIEWS.forEach(function(x){ document.getElementById("v-" + x).hidden = x !== v; });
+  ["tabs", "bbar"].forEach(function(id){
+    [].forEach.call(document.getElementById(id).children, function(b){
+      b.setAttribute("aria-current", b.dataset.view === v ? "true" : "false"); }); });
+  if (location.hash.slice(1) !== v) history.replaceState(null, "", "#" + v);
+  if (v === "study") { buildChips(); drawQuick(); drawList(); railHTML(document.getElementById("rail-study")); }
+  if (v === "home") { drawLecs(); railHTML(document.getElementById("rail-home"));
+    var rb = document.getElementById("btn-resume"); rb.hidden = !Z || Z.done; }
+  if (v === "quiz") drawQuiz();
+  drawStrip();
+}
+function redraw(){
+  drawStrip(); buildChips(); drawQuick();
+  if (!document.getElementById("v-study").hidden) { drawList(); railHTML(document.getElementById("rail-study")); }
+  if (!document.getElementById("v-home").hidden) { drawLecs(); railHTML(document.getElementById("rail-home")); }
+  if (!document.getElementById("v-quiz").hidden) drawQuiz();
+}
+["tabs", "bbar"].forEach(function(id){
+  [].forEach.call(document.getElementById(id).children, function(b){
+    b.addEventListener("click", function(){ go(b.dataset.view); window.scrollTo({top:0}); }); }); });
+document.querySelectorAll("[data-go]").forEach(function(b){
+  b.addEventListener("click", function(){ go(b.dataset.go); }); });
+document.querySelectorAll("[data-start]").forEach(function(b){
+  b.addEventListener("click", function(){ Z = null; openSetup(null); }); });
+document.getElementById("btn-resume").addEventListener("click", function(){ go("quiz"); });
+window.addEventListener("hashchange", function(){ go(location.hash.slice(1) || "home"); });
+
+var qin = document.getElementById("q");
+qin.addEventListener("input", function(){ F.text = qin.value.trim().toLowerCase(); drawList(); });
+
+(function(){
+  var host = document.getElementById("v-quiz"), x0 = 0, y0 = 0, t0 = 0;
+  host.addEventListener("touchstart", function(e){
+    if (e.touches.length !== 1) return;
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+  }, {passive:true});
+  host.addEventListener("touchend", function(e){
+    if (!Z || Z.done || !t0) return;
+    var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+    t0 = 0;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 2) return;
+    /* right-to-left page: swiping left goes forward, as the arrows read */
+    if (dx < 0) { if (Z.i < Z.ids.length - 1) { Z.i++; drawQuiz(); }
+                  else { Z.done = true; drawQuiz(); window.scrollTo({top:0}); } }
+    else if (Z.i > 0) { Z.i--; drawQuiz(); }
+  }, {passive:true});
+})();
+
+document.addEventListener("keydown", function(e){
+  var tag = (e.target.tagName || "").toLowerCase();
+  if (tag === "input" || tag === "textarea") { if (e.key === "Escape") e.target.blur(); return; }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (document.getElementById("v-quiz").hidden || !Z || Z.done) return;
+  var id = Z.ids[Z.i], q = QBY[id], k = e.key.toUpperCase();
+  if (/^[A-D]$/.test(k) || /^[1-4]$/.test(k)) {
+    var letter = /^[1-4]$/.test(k) ? "ABCD"[parseInt(k, 10) - 1] : k;
+    if (Z.picked[id] == null && q.options.some(function(o){ return o[0] === letter; })) {
+      e.preventDefault(); Z.picked[id] = letter; S.answers[id] = letter; save();
+      if (Z.feedback === "end" && Z.i < Z.ids.length - 1) Z.i++;
+      drawQuiz(); drawStrip();
+    }
+    return;
+  }
+  if (e.key === "ArrowLeft" || e.key === "Enter") { e.preventDefault();
+    if (Z.i === Z.ids.length - 1) { Z.done = true; drawQuiz(); window.scrollTo({top:0}); }
+    else { Z.i++; drawQuiz(); } return; }
+  if (e.key === "ArrowRight") { e.preventDefault(); if (Z.i > 0) { Z.i--; drawQuiz(); } return; }
+  if (k === "S") { e.preventDefault();
+    if (S.starred[id]) delete S.starred[id]; else S.starred[id] = 1; save(); drawQuiz(); drawStrip(); }
+});
+
+go(location.hash.slice(1) || "home");
+})();
+</script>
