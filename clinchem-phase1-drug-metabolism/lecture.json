@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "subject_en": "Clinical Chemistry",
+  "subject_ar": "الكيمياء السريرية",
+  "short_ar": "كيمياء سريرية",
+  "unit_en": "Question",
+  "unit_ar": "سؤال",
+  "unit_label": "Q",
+  "unit_no": "1",
+  "title_en": "Phase I drug metabolism",
+  "title_ar": "الطور الأول من أيض الأدوية",
+  "kind": "Theory — نظري",
+  "stage": "The fourth stage — الرابعة",
+  "file_name": "BIOS - كيمياء سريرية - الطور الأول من أيض الأدوية"
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "en": "The question",
+   "ar": "السؤال"
+  },
+  {
+   "t": "card",
+   "en": "**Q:** Give an example of each Phase I drug metabolism reaction with its chemical equation and an example of a drug other than Paracetamol.",
+   "ar": "**س:** أعطِ مثالاً على كل عملية تحدث في الطور الأول من أيض الأدوية مع المعادلة الكيميائية ومثال على دواء غير الباراسيتامول."
+  },
+  {
+   "t": "section",
+   "en": "The answer",
+   "ar": "الحل"
+  },
+  {
+   "t": "card",
+   "en": "**Phase I reactions** add or expose a polar group, such as −OH, −NH₂ or −COOH. The three main types are oxidation, reduction and hydrolysis.",
+   "ar": "**تفاعلات الطور الأول** (`Phase I`) تضيف مجموعة قطبية أو تكشفها، مثل `−OH` أو `−NH₂` أو `−COOH`. وأنواعها الرئيسة الثلاثة هي الأكسدة والاختزال والتحلّل المائي."
+  },
+  {
+   "t": "group",
+   "title_en": "1. Oxidation",
+   "title_ar": "1. الأكسدة",
+   "en": [
+    "Enzyme: **Cytochrome P450** — the most common Phase I reaction.",
+    "General equation: `RH + O₂ + NADPH + H⁺ → ROH + H₂O + NADP⁺`",
+    "Example drug: **Phenytoin** (aromatic hydroxylation)",
+    "`Phenytoin → p‑Hydroxyphenytoin (inactive)`"
+   ],
+   "ar": [
+    "الإنزيم: **السايتوكروم** (`Cytochrome P450`) — وهو أكثر تفاعلات الطور الأول شيوعًا.",
+    "المعادلة العامة:",
+    "الدواء المثال: **الفينيتوين** (`Phenytoin`) (هدرلة عطرية)",
+    "الفينيتوين ← بارا-هيدروكسي فينيتوين (غير فعّال)"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "2. Reduction",
+   "title_ar": "2. الاختزال",
+   "en": [
+    "Enzymes: **azo and nitro reductases**.",
+    "General equation (azo reduction): `R−N=N−R′ + 4[H] → R−NH₂ + R′−NH₂`",
+    "Example drug: **Prontosil**",
+    "`Prontosil → Sulfanilamide (active) + Triaminobenzene`"
+   ],
+   "ar": [
+    "الإنزيمات: **إنزيمات اختزال الآزو والنايترو** (`azo & nitro reductases`).",
+    "المعادلة العامة (اختزال الآزو):",
+    "الدواء المثال: **البرونتوسيل** (`Prontosil`)",
+    "البرونتوسيل ← السلفانيلاميد (فعّال) + ثلاثي أمينو البنزين"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "3. Hydrolysis",
+   "title_ar": "3. التحلّل المائي",
+   "en": [
+    "Enzymes: **esterases and amidases**.",
+    "General equation (ester hydrolysis): `R−COO−R′ + H₂O → R−COOH + R′−OH`",
+    "Example drug: **Aspirin** (acetylsalicylic acid)",
+    "`Aspirin + H₂O → Salicylic acid + Acetic acid`"
+   ],
+   "ar": [
+    "الإنزيمات: **الإستريزات والأميديزات** (`esterases & amidases`).",
+    "المعادلة العامة (تحلّل الإستر):",
+    "الدواء المثال: **الأسبرين** (حمض الأسيتيل ساليسيليك)",
+    "الأسبرين + الماء ← حمض الساليسيليك + حمض الخليك"
+   ]
+  }
+ ],
+ "questions": {
+  "mcq": [],
+  "tf": [],
+  "traps": [],
+  "important": []
+ }
+}
