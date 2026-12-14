@@ -201,6 +201,7 @@ main{padding-block:24px 60px}
 .qn{font-family:var(--ff-m);font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);
   border-radius:6px;padding:3px 9px}
 .tag{font-size:12px;color:var(--ink-3);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+.tag.top{color:var(--accent);border-color:var(--accent);font-weight:600}
 .starbtn{margin-right:auto;width:32px;height:32px;display:grid;place-items:center;border-radius:7px;
   color:var(--ink-3)}
 .starbtn:hover{color:var(--star);background:var(--surface-2)}
@@ -419,6 +420,9 @@ main{padding-block:24px 60px}
               وتكدر تخلي الأجوبة كلها ظاهرة من زر «إظهار الأجوبة».</li>
             <li><strong>امتحان:</strong> تختار المحاضرات وعدد الأسئلة والترتيب، وإذا تريد مؤقّت،
               وإذا تريد التصحيح فوري لو بالنهاية مثل الامتحان الحقيقي.</li>
+            <li><strong>أهم 20 من كل محاضرة:</strong> 100 سؤال مختارة من الـ216 — التعاريف
+              والأرقام والتصانيف اللي تدور عليها المحاضرة. مؤشّرة بعلامة <strong>«مهم»</strong>،
+              وإلها زر بالتمارين السريعة وخيار بإعدادات الامتحان.</li>
             <li><strong>إعادة الأخطاء:</strong> كل سؤال تغلط بيه ينحفظ، وبزر واحد تعيد الأسئلة
               الخاطئة بس.</li>
             <li><strong>الأسئلة والخيارات بالإنكليزي</strong> مثل ما تجي بالامتحان، والواجهة والأزرار
@@ -529,6 +533,8 @@ function stats(ids){ var r = 0, w = 0;
 function idsOf(f){ return QS.filter(f).map(function(q){ return q.id; }); }
 function wrongIds(){ return idsOf(function(q){ return state(q) === "wrong"; }); }
 function starIds(){ return idsOf(function(q){ return S.starred[q.id]; }); }
+function topIds(){ return idsOf(function(q){ return q.top; }); }
+function topOf(lid){ return idsOf(function(q){ return q.top && q.lecture === lid; }); }
 function unseenIds(){ return idsOf(function(q){ return state(q) === "unseen"; }); }
 function shuffled(a){ a = a.slice();
   for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1));
@@ -605,6 +611,8 @@ function railHTML(host){
     function(){ startQuiz(s2, "المنجّمة"); }, !s2.length));
   list.appendChild(railBtn("اللي ما جاوبتها", un.length,
     function(){ startQuiz(un, "ما جاوبتها"); }, !un.length));
+  list.appendChild(railBtn("أهم 20 من كل محاضرة", topIds().length,
+    function(){ startQuiz(shuffled(topIds()), "أهم 20 من كل محاضرة"); }, false));
   list.appendChild(railBtn("خلط الـ216 كلها", null,
     function(){ startQuiz(shuffled(QS.map(function(q){ return q.id; })), "خلط الكل"); }, false));
   list.appendChild(railBtn("امتحان بإعدادات", null, function(){ openSetup(null); }, false));
@@ -641,7 +649,8 @@ function railHTML(host){
 /* ── شريط التمارين (موبايل) ──────────────────────────── */
 function drawQuick(){
   var host = document.getElementById("quick"); host.innerHTML = "";
-  [["أعد الخاطئة", wrongIds(), "الأسئلة الخاطئة"],
+  [["أهم 100", topIds(), "أهم 20 من كل محاضرة"],
+   ["أعد الخاطئة", wrongIds(), "الأسئلة الخاطئة"],
    ["المنجّمة", starIds(), "المنجّمة"],
    ["ما جاوبتها", unseenIds(), "ما جاوبتها"]].forEach(function(x){
     var b = el("button");
@@ -685,6 +694,7 @@ function buildChips(){
   add(fs, "state", "right", "صحّيتها", idsOf(function(q){ return state(q) === "right"; }).length);
   add(fs, "state", "unseen", "ما جاوبتها", unseenIds().length);
   add(fs, "state", "star", "منجّمة", starIds().length);
+  add(fs, "state", "top", "المهمة فقط", topIds().length);
 
   var a = el("button", "sw", "إظهار الأجوبة");
   a.setAttribute("aria-pressed", S.showAll ? "true" : "false");
@@ -707,6 +717,7 @@ function match(q){
   if (F.state === "right" && state(q) !== "right") return false;
   if (F.state === "unseen" && state(q) !== "unseen") return false;
   if (F.state === "star" && !S.starred[q.id]) return false;
+  if (F.state === "top" && !q.top) return false;
   if (F.text) {
     var hay = (q.stem + " " + q.options.map(function(o){ return o[1]; }).join(" ")).toLowerCase();
     if (hay.indexOf(F.text) === -1) return false;
@@ -730,6 +741,7 @@ function card(q, opts){
   var h = el("div", "qh");
   h.appendChild(el("span", "qn", opts.label || ("Q" + q.n)));
   h.appendChild(el("span", "tag", AR_L[q.lecture]));
+  if (q.top) h.appendChild(el("span", "tag top", "مهم"));
   var sb = el("button", "starbtn");
   sb.setAttribute("aria-pressed", S.starred[q.id] ? "true" : "false");
   sb.setAttribute("aria-label", "نجّم السؤال");
@@ -803,7 +815,8 @@ function pick(q, letter){
 /* ── قائمة المذاكرة ──────────────────────────────────── */
 function drawList(){
   var box = document.getElementById("list"); box.innerHTML = "";
-  var seen = {}, count = 0;
+  var seen = {}, count = 0, per = {};
+  QS.forEach(function(q){ if (match(q)) per[q.lecture] = (per[q.lecture] || 0) + 1; });
   QS.forEach(function(q){
     if (!match(q)) return;
     count++;
@@ -813,7 +826,8 @@ function drawList(){
       g.appendChild(el("h3", null, AR_L[l.id] + " — " +
         (l.name_ar.split("—")[1] ? l.name_ar.split("—")[1].trim() : l.name_ar)));
       g.appendChild(el("span", "gd", l.name_en));
-      g.appendChild(el("span", "gc", l.count + " سؤال"));
+      g.appendChild(el("span", "gc", per[l.id] + " سؤال" +
+        (per[l.id] !== l.count ? " من " + l.count : "")));
       box.appendChild(g);
     }
     box.appendChild(card(q, S.showAll && S.answers[q.id] == null ? {forceShow:true} : {}));
@@ -837,6 +851,7 @@ function poolIds(){
     if (CFG.pool === "unseen" && state(q) !== "unseen") return false;
     if (CFG.pool === "wrong" && state(q) !== "wrong") return false;
     if (CFG.pool === "star" && !S.starred[q.id]) return false;
+    if (CFG.pool === "top" && !q.top) return false;
     return true;
   });
   return ids;
@@ -872,8 +887,9 @@ function drawSetup(){
       if (i === -1) CFG.lecs.push(id); else if (CFG.lecs.length > 1) CFG.lecs.splice(i, 1);
     }, "تكدر تختار أكثر من محاضرة.");
 
-  field("من أي أسئلة؟", [["all", "كل الأسئلة"], ["unseen", "اللي ما جاوبتها"],
-    ["wrong", "اللي غلطت بيها"], ["star", "المنجّمة"]], "pool");
+  field("من أي أسئلة؟", [["all", "كل الأسئلة"], ["top", "أهم 20 بكل محاضرة"],
+    ["unseen", "اللي ما جاوبتها"], ["wrong", "اللي غلطت بيها"],
+    ["star", "المنجّمة"]], "pool");
 
   var avail = poolIds().length;
   field("عدد الأسئلة", [[10, "10"], [25, "25"], [50, "50"], [100, "100"], [0, "الكل"]].map(

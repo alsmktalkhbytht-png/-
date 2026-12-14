@@ -37,6 +37,20 @@ LECTURES = [
     ("L5", "Lecture 5", "Glomerular Diseases", "المحاضرة الخامسة — أمراض الكبيبات", 163, 216),
 ]
 
+# The twenty most important questions of each lecture, chosen by reading all 216:
+# the definitions, the named numbers, the classifications and the facts the lecture
+# itself turns on.  Used by the site (the "أهم 20" set) and by the printed shortlist.
+TOP20 = {
+    "L1": [2, 3, 4, 7, 9, 10, 11, 12, 14, 15, 17, 18, 21, 23, 24, 25, 26, 27, 28, 29],
+    "L2": [31, 32, 34, 36, 37, 39, 40, 41, 43, 44, 48, 49, 50, 51, 52, 54, 55, 56, 60, 61],
+    "L3": [65, 66, 72, 76, 79, 80, 81, 83, 86, 88, 90, 91, 95, 99, 100, 102, 103, 104, 106, 110],
+    "L4": [113, 115, 117, 118, 121, 129, 130, 135, 136, 137, 138, 142, 143, 145, 146,
+           150, 153, 154, 160, 161],
+    "L5": [166, 174, 175, 176, 179, 183, 185, 186, 192, 193, 194, 196, 197, 199, 202,
+           203, 205, 207, 209, 211],
+}
+TOPSET = set(n for v in TOP20.values() for n in v)
+
 def lecture_of(n):
     for lid, _t, _e, _a, a, b in LECTURES:
         if a <= n <= b: return lid
@@ -123,7 +137,8 @@ def main():
     for q in qs:
         if q["opts"]:
             first = q["opts"][0][1]
-            if first and q["stem"].endswith(" " + first):
+            # the glued copy can differ in case ("Alpha-1 antitrypsin" / "alpha-1 antitrypsin")
+            if first and q["stem"].lower().endswith(" " + first.lower()):
                 q["stem"] = q["stem"][:-(len(first) + 1)].strip()
     out = []
     for q in qs:
@@ -132,12 +147,14 @@ def main():
         out.append(dict(id="P%03d" % n, n=n, lecture=lecture_of(n),
                         stem=re.sub(r"\s*:\s*:\s*$", ":", q["stem"]).strip(),
                         options=q["opts"], answer=q["ans"],
-                        note=q["note"], asprinted=bool(FLAG.search(q["note"] or ""))))
+                        note=q["note"], top=n in TOPSET,
+                        asprinted=bool(FLAG.search(q["note"] or ""))))
     out.sort(key=lambda x: x["n"])
     for i, q in enumerate(out, 1): q["seq"] = i
 
     lect = [dict(id=l[0], title_en=l[1], name_en=l[2], name_ar=l[3],
-                 first=l[4], last=l[5], count=l[5] - l[4] + 1) for l in LECTURES]
+                 first=l[4], last=l[5], count=l[5] - l[4] + 1,
+                 top=len(TOP20[l[0]])) for l in LECTURES]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(dict(lectures=lect, questions=out),
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -148,6 +165,11 @@ def main():
     print("questions:", len(out), "| notes:", sum(1 for q in out if q["note"]),
           "| suspect:", len(bad), [q["n"] for q in bad][:20])
     print("missing numbers:", [i for i in range(1, 217) if i not in [q["n"] for q in out]])
+    assert all(len(v) == 20 for v in TOP20.values()), "every lecture needs exactly 20"
+    assert TOPSET <= set(q["n"] for q in out), "a chosen number is not in the file"
+    for lid, v in TOP20.items():
+        assert all(lecture_of(n) == lid for n in v), "a chosen number is in another lecture"
+    print("top-20 marked:", sum(1 for q in out if q["top"]))
 
 if __name__ == "__main__":
     main()

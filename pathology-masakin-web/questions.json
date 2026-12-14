@@ -7,7 +7,8 @@
    "name_ar": "المحاضرة الأولى — تركيب الرئة والانخماص",
    "first": 1,
    "last": 30,
-   "count": 30
+   "count": 30,
+   "top": 20
   },
   {
    "id": "L2",
@@ -16,7 +17,8 @@
    "name_ar": "المحاضرة الثانية — إصابة الرئة الحادة ومتلازمة الضائقة والنفاخ",
    "first": 31,
    "last": 62,
-   "count": 32
+   "count": 32,
+   "top": 20
   },
   {
    "id": "L3",
@@ -25,7 +27,8 @@
    "name_ar": "المحاضرة الثالثة — التهاب القصبات المزمن والربو",
    "first": 63,
    "last": 112,
-   "count": 50
+   "count": 50,
+   "top": 20
   },
   {
    "id": "L4",
@@ -34,7 +37,8 @@
    "name_ar": "المحاضرة الرابعة — سرطان الرئة",
    "first": 113,
    "last": 162,
-   "count": 50
+   "count": 50,
+   "top": 20
   },
   {
    "id": "L5",
@@ -43,7 +47,8 @@
    "name_ar": "المحاضرة الخامسة — أمراض الكبيبات",
    "first": 163,
    "last": 216,
-   "count": 54
+   "count": 54,
+   "top": 20
   }
  ],
  "questions": [
@@ -72,6 +77,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 1
   },
@@ -100,6 +106,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 2
   },
@@ -128,6 +135,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 3
   },
@@ -156,6 +164,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 4
   },
@@ -184,6 +193,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 5
   },
@@ -212,6 +222,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 6
   },
@@ -240,6 +251,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 7
   },
@@ -268,6 +280,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 8
   },
@@ -296,6 +309,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 9
   },
@@ -324,6 +338,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 10
   },
@@ -352,6 +367,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 11
   },
@@ -380,6 +396,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 12
   },
@@ -408,6 +425,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 13
   },
@@ -436,6 +454,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 14
   },
@@ -464,6 +483,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 15
   },
@@ -492,6 +512,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 16
   },
@@ -520,6 +541,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 17
   },
@@ -548,6 +570,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 18
   },
@@ -576,6 +599,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 19
   },
@@ -604,6 +628,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 20
   },
@@ -632,6 +657,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 21
   },
@@ -660,6 +686,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 22
   },
@@ -688,6 +715,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 23
   },
@@ -716,6 +744,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 24
   },
@@ -744,6 +773,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 25
   },
@@ -772,6 +802,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 26
   },
@@ -800,6 +831,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 27
   },
@@ -828,6 +860,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 28
   },
@@ -856,6 +889,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 29
   },
@@ -884,6 +918,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 30
   },
@@ -912,6 +947,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 31
   },
@@ -940,6 +976,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 32
   },
@@ -968,6 +1005,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 33
   },
@@ -996,6 +1034,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 34
   },
@@ -1024,6 +1063,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 35
   },
@@ -1052,6 +1092,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 36
   },
@@ -1080,6 +1121,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 37
   },
@@ -1108,6 +1150,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 38
   },
@@ -1136,6 +1179,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 39
   },
@@ -1164,6 +1208,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 40
   },
@@ -1192,6 +1237,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 41
   },
@@ -1220,6 +1266,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 42
   },
@@ -1248,6 +1295,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 43
   },
@@ -1276,6 +1324,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 44
   },
@@ -1304,6 +1353,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 45
   },
@@ -1332,6 +1382,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 46
   },
@@ -1360,6 +1411,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 47
   },
@@ -1388,6 +1440,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 48
   },
@@ -1416,6 +1469,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 49
   },
@@ -1444,6 +1498,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 50
   },
@@ -1472,6 +1527,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 51
   },
@@ -1500,6 +1556,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 52
   },
@@ -1528,6 +1585,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 53
   },
@@ -1556,6 +1614,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 54
   },
@@ -1584,6 +1643,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 55
   },
@@ -1612,6 +1672,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 56
   },
@@ -1640,6 +1701,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 57
   },
@@ -1668,6 +1730,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 58
   },
@@ -1696,6 +1759,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 59
   },
@@ -1724,6 +1788,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 60
   },
@@ -1752,6 +1817,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 61
   },
@@ -1780,6 +1846,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 62
   },
@@ -1808,6 +1875,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 63
   },
@@ -1836,6 +1904,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 64
   },
@@ -1864,6 +1933,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 65
   },
@@ -1892,6 +1962,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 66
   },
@@ -1920,6 +1991,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 67
   },
@@ -1948,6 +2020,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 68
   },
@@ -1976,6 +2049,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 69
   },
@@ -2004,6 +2078,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 70
   },
@@ -2032,6 +2107,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 71
   },
@@ -2060,6 +2136,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 72
   },
@@ -2088,6 +2165,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 73
   },
@@ -2116,6 +2194,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 74
   },
@@ -2144,6 +2223,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 75
   },
@@ -2172,6 +2252,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 76
   },
@@ -2200,6 +2281,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 77
   },
@@ -2228,6 +2310,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 78
   },
@@ -2256,6 +2339,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 79
   },
@@ -2284,6 +2368,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 80
   },
@@ -2312,6 +2397,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 81
   },
@@ -2340,6 +2426,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 82
   },
@@ -2368,6 +2455,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 83
   },
@@ -2396,6 +2484,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 84
   },
@@ -2424,6 +2513,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 85
   },
@@ -2452,6 +2542,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 86
   },
@@ -2480,6 +2571,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 87
   },
@@ -2508,6 +2600,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 88
   },
@@ -2536,6 +2629,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 89
   },
@@ -2564,6 +2658,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 90
   },
@@ -2592,6 +2687,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 91
   },
@@ -2620,6 +2716,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 92
   },
@@ -2648,6 +2745,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 93
   },
@@ -2676,6 +2774,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 94
   },
@@ -2704,6 +2803,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 95
   },
@@ -2732,6 +2832,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 96
   },
@@ -2760,6 +2861,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 97
   },
@@ -2788,6 +2890,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 98
   },
@@ -2816,6 +2919,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 99
   },
@@ -2844,6 +2948,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 100
   },
@@ -2872,6 +2977,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 101
   },
@@ -2900,6 +3006,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 102
   },
@@ -2928,6 +3035,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 103
   },
@@ -2956,6 +3064,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 104
   },
@@ -2984,6 +3093,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 105
   },
@@ -3012,6 +3122,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 106
   },
@@ -3040,6 +3151,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 107
   },
@@ -3068,6 +3180,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 108
   },
@@ -3096,6 +3209,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 109
   },
@@ -3124,6 +3238,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 110
   },
@@ -3152,6 +3267,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 111
   },
@@ -3180,6 +3296,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 112
   },
@@ -3208,6 +3325,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 113
   },
@@ -3236,6 +3354,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 114
   },
@@ -3264,6 +3383,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 115
   },
@@ -3292,6 +3412,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 116
   },
@@ -3320,6 +3441,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 117
   },
@@ -3348,6 +3470,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 118
   },
@@ -3376,6 +3499,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 119
   },
@@ -3404,6 +3528,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 120
   },
@@ -3432,6 +3557,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 121
   },
@@ -3460,6 +3586,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 122
   },
@@ -3488,6 +3615,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 123
   },
@@ -3516,6 +3644,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 124
   },
@@ -3544,6 +3673,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 125
   },
@@ -3572,6 +3702,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 126
   },
@@ -3600,6 +3731,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 127
   },
@@ -3628,6 +3760,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 128
   },
@@ -3656,6 +3789,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 129
   },
@@ -3684,6 +3818,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 130
   },
@@ -3712,6 +3847,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 131
   },
@@ -3740,6 +3876,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 132
   },
@@ -3768,6 +3905,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 133
   },
@@ -3796,6 +3934,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 134
   },
@@ -3824,6 +3963,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 135
   },
@@ -3852,6 +3992,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 136
   },
@@ -3880,6 +4021,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 137
   },
@@ -3908,6 +4050,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 138
   },
@@ -3936,6 +4079,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 139
   },
@@ -3964,6 +4108,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 140
   },
@@ -3992,6 +4137,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 141
   },
@@ -4020,6 +4166,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 142
   },
@@ -4048,6 +4195,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 143
   },
@@ -4076,6 +4224,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 144
   },
@@ -4104,6 +4253,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 145
   },
@@ -4132,6 +4282,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 146
   },
@@ -4160,6 +4311,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 147
   },
@@ -4188,6 +4340,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 148
   },
@@ -4216,6 +4369,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 149
   },
@@ -4244,6 +4398,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 150
   },
@@ -4272,6 +4427,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 151
   },
@@ -4300,6 +4456,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 152
   },
@@ -4328,6 +4485,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 153
   },
@@ -4335,7 +4493,7 @@
    "id": "P154",
    "n": 154,
    "lecture": "L4",
-   "stem": "Many chemicals (procarcinogens) require metabolic activation into ultimate carcinogens via: Alpha-1 antitrypsin",
+   "stem": "Many chemicals (procarcinogens) require metabolic activation into ultimate carcinogens via:",
    "options": [
     [
      "A",
@@ -4356,6 +4514,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 154
   },
@@ -4384,6 +4543,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 155
   },
@@ -4412,6 +4572,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 156
   },
@@ -4440,6 +4601,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 157
   },
@@ -4468,6 +4630,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 158
   },
@@ -4496,6 +4659,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 159
   },
@@ -4524,6 +4688,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 160
   },
@@ -4552,6 +4717,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 161
   },
@@ -4580,6 +4746,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 162
   },
@@ -4608,6 +4775,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 163
   },
@@ -4636,6 +4804,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 164
   },
@@ -4664,6 +4833,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 165
   },
@@ -4692,6 +4862,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 166
   },
@@ -4720,6 +4891,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 167
   },
@@ -4748,6 +4920,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 168
   },
@@ -4776,6 +4949,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 169
   },
@@ -4804,6 +4978,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 170
   },
@@ -4832,6 +5007,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 171
   },
@@ -4860,6 +5036,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 172
   },
@@ -4888,6 +5065,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 173
   },
@@ -4916,6 +5094,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 174
   },
@@ -4944,6 +5123,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 175
   },
@@ -4972,6 +5152,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 176
   },
@@ -5000,6 +5181,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 177
   },
@@ -5028,6 +5210,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 178
   },
@@ -5056,6 +5239,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 179
   },
@@ -5084,6 +5268,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 180
   },
@@ -5112,6 +5297,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 181
   },
@@ -5140,6 +5326,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 182
   },
@@ -5168,6 +5355,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 183
   },
@@ -5196,6 +5384,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 184
   },
@@ -5224,6 +5413,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 185
   },
@@ -5252,6 +5442,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 186
   },
@@ -5280,6 +5471,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 187
   },
@@ -5308,6 +5500,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 188
   },
@@ -5336,6 +5529,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 189
   },
@@ -5364,6 +5558,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 190
   },
@@ -5392,6 +5587,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 191
   },
@@ -5420,6 +5616,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 192
   },
@@ -5448,6 +5645,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 193
   },
@@ -5476,6 +5674,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 194
   },
@@ -5504,6 +5703,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 195
   },
@@ -5532,6 +5732,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 196
   },
@@ -5560,6 +5761,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 197
   },
@@ -5588,6 +5790,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 198
   },
@@ -5616,6 +5819,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 199
   },
@@ -5644,6 +5848,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 200
   },
@@ -5672,6 +5877,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 201
   },
@@ -5700,6 +5906,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 202
   },
@@ -5728,6 +5935,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 203
   },
@@ -5756,6 +5964,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 204
   },
@@ -5784,6 +5993,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 205
   },
@@ -5812,6 +6022,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 206
   },
@@ -5840,6 +6051,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 207
   },
@@ -5868,6 +6080,7 @@
    ],
    "answer": "B",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 208
   },
@@ -5896,6 +6109,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 209
   },
@@ -5924,6 +6138,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 210
   },
@@ -5952,6 +6167,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": true,
    "asprinted": false,
    "seq": 211
   },
@@ -5980,6 +6196,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 212
   },
@@ -6008,6 +6225,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 213
   },
@@ -6036,6 +6254,7 @@
    ],
    "answer": "A",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 214
   },
@@ -6064,6 +6283,7 @@
    ],
    "answer": "D",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 215
   },
@@ -6092,6 +6312,7 @@
    ],
    "answer": "C",
    "note": "",
+   "top": false,
    "asprinted": false,
    "seq": 216
   }
