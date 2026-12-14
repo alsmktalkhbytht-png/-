@@ -7,11 +7,11 @@
   "unit_ar": "سؤال",
   "unit_label": "Q",
   "unit_no": "1",
-  "title_en": "Phase I drug metabolism",
-  "title_ar": "الطور الأول من أيض الأدوية",
+  "title_en": "Phase I & Phase II drug metabolism",
+  "title_ar": "الطوران الأول والثاني من أيض الأدوية",
   "kind": "Theory — نظري",
   "stage": "The fourth stage — الرابعة",
-  "file_name": "BIOS - كيمياء سريرية - الطور الأول من أيض الأدوية"
+  "file_name": "BIOS - كيمياء سريرية - الطوران الأول والثاني من أيض الأدوية"
  },
  "blocks": [
   {
@@ -21,13 +21,13 @@
   },
   {
    "t": "card",
-   "en": "**Q:** Give an example of each Phase I drug metabolism reaction with its chemical equation and an example of a drug other than Paracetamol.",
-   "ar": "**س:** أعطِ مثالاً على كل عملية تحدث في الطور الأول من أيض الأدوية مع المعادلة الكيميائية ومثال على دواء غير الباراسيتامول."
+   "en": "**Q:** Give an example of each drug metabolism reaction in the liver in Phase I and Phase II, with its chemical equation and an example of a drug other than Paracetamol.",
+   "ar": "**س:** أعطِ مثالاً على كل عملية تحدث للدواء في الكبد في الطورين الأول والثاني من أيض الأدوية، مع المعادلة الكيميائية ومثال على دواء غير الباراسيتامول."
   },
   {
    "t": "section",
-   "en": "The answer",
-   "ar": "الحل"
+   "en": "The answer — Phase I reactions",
+   "ar": "الحل — تفاعلات الطور الأول"
   },
   {
    "t": "card",
@@ -83,6 +83,118 @@
     "المعادلة العامة (تحلّل الإستر):",
     "الدواء المثال: **الأسبرين** (حمض الأسيتيل ساليسيليك)",
     "الأسبرين + الماء ← حمض الساليسيليك + حمض الخليك"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Phase II reactions (Conjugation)",
+   "ar": "تفاعلات الطور الثاني (الاقتران)"
+  },
+  {
+   "t": "card",
+   "en": "**Phase II reactions** join the drug, or its Phase I metabolite, to an endogenous molecule. The product is more water‑soluble and is excreted in urine or bile.",
+   "ar": "**تفاعلات الطور الثاني** (`Phase II`) تربط الدواء، أو ناتج الطور الأول منه، بجزيئة داخلية المنشأ. ويكون الناتج أكثر ذوبانًا في الماء فيُطرح في البول أو الصفراء."
+  },
+  {
+   "t": "group",
+   "title_en": "1. Glucuronidation",
+   "title_ar": "1. الاقتران بحمض الغلوكورونيك",
+   "en": [
+    "Enzyme: **UDP‑glucuronosyltransferase (UGT)** — the most common Phase II reaction.",
+    "General equation: `R−OH + UDP‑glucuronic acid → R−O‑glucuronide + UDP`",
+    "Example drug: **Morphine**",
+    "`Morphine + UDP‑glucuronic acid → Morphine‑glucuronide + UDP`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل الغلوكورونيل** (`UGT`) — وهو أكثر تفاعلات الطور الثاني شيوعًا.",
+    "المعادلة العامة:",
+    "الدواء المثال: **المورفين** (`Morphine`)",
+    "المورفين + حمض الغلوكورونيك ← غلوكورونيد المورفين + `UDP`"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "2. Sulfation",
+   "title_ar": "2. الاقتران بالكبريتات",
+   "en": [
+    "Enzyme: **Sulfotransferase (SULT)**, sulfate donor **PAPS**.",
+    "General equation: `R−OH + PAPS → R−O−SO₃⁻ + PAP`",
+    "Example drug: **Minoxidil**",
+    "`Minoxidil + PAPS → Minoxidil sulfate (active) + PAP`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل الكبريتات** (`SULT`)، ومانح الكبريتات هو (`PAPS`).",
+    "المعادلة العامة:",
+    "الدواء المثال: **المينوكسيديل** (`Minoxidil`)",
+    "المينوكسيديل + `PAPS` ← كبريتات المينوكسيديل (فعّالة) + `PAP`"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "3. Acetylation",
+   "title_ar": "3. الأستلة",
+   "en": [
+    "Enzyme: **N‑acetyltransferase (NAT)**, acetyl donor **Acetyl‑CoA**.",
+    "General equation: `R−NH₂ + Acetyl‑CoA → R−NH−COCH₃ + CoA‑SH`",
+    "Example drug: **Isoniazid**",
+    "`Isoniazid + Acetyl‑CoA → Acetylisoniazid + CoA‑SH`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل الأسيتيل** (`NAT`)، ومانح الأسيتيل هو (`Acetyl‑CoA`).",
+    "المعادلة العامة:",
+    "الدواء المثال: **الأيزونيازيد** (`Isoniazid`)",
+    "الأيزونيازيد + `Acetyl‑CoA` ← أسيتيل أيزونيازيد + `CoA‑SH`"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "4. Methylation",
+   "title_ar": "4. المثيلة",
+   "en": [
+    "Enzyme: **Methyltransferase** (e.g. TPMT), methyl donor **S‑adenosylmethionine (SAM)**.",
+    "General equation: `R−SH + SAM → R−S−CH₃ + SAH`",
+    "Example drug: **6‑Mercaptopurine**",
+    "`6‑Mercaptopurine + SAM → 6‑Methylmercaptopurine + SAH`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل المثيل** (مثل `TPMT`)، ومانح المثيل هو (`SAM`).",
+    "المعادلة العامة:",
+    "الدواء المثال: **السداسي مركبتوبيورين** (`6‑Mercaptopurine`)",
+    "السداسي مركبتوبيورين + `SAM` ← سداسي مثيل مركبتوبيورين + `SAH`"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "5. Glutathione conjugation",
+   "title_ar": "5. الاقتران بالغلوتاثيون",
+   "en": [
+    "Enzyme: **Glutathione S‑transferase (GST)**.",
+    "General equation: `R−X + GSH → R−SG + HX`",
+    "Example drug: **Ethacrynic acid**",
+    "`Ethacrynic acid + GSH → Ethacrynic acid–SG conjugate`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل الغلوتاثيون** (`GST`).",
+    "المعادلة العامة:",
+    "الدواء المثال: **حمض الإيثاكرينيك** (`Ethacrynic acid`)",
+    "حمض الإيثاكرينيك + الغلوتاثيون ← مقترن حمض الإيثاكرينيك بالغلوتاثيون"
+   ]
+  },
+  {
+   "t": "group",
+   "title_en": "6. Amino acid conjugation (Glycine)",
+   "title_ar": "6. الاقتران بالحموض الأمينية (الغلايسين)",
+   "en": [
+    "Enzyme: **Glycine N‑acyltransferase**.",
+    "General equation: `R−COOH + H₂N−CH₂−COOH → R−CO−NH−CH₂−COOH + H₂O`",
+    "Example drug: **Salicylic acid** (from Aspirin hydrolysis)",
+    "`Salicylic acid + Glycine → Salicyluric acid + H₂O`"
+   ],
+   "ar": [
+    "الإنزيم: **ناقل الأسيل إلى الغلايسين** (`Glycine N‑acyltransferase`).",
+    "المعادلة العامة:",
+    "الدواء المثال: **حمض الساليسيليك** (الناتج من تحلّل الأسبرين)",
+    "حمض الساليسيليك + الغلايسين ← حمض الساليسيليوريك + الماء"
    ]
   }
  ],
