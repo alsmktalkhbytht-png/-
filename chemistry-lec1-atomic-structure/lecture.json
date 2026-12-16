@@ -1,0 +1,1208 @@
+{
+ "meta": {
+  "subject_en": "General Chemistry",
+  "subject_ar": "الكيمياء العامة",
+  "short_ar": "كيمياء",
+  "unit_en": "Lecture 1",
+  "unit_ar": "المحاضرة 1",
+  "unit_label": "LEC",
+  "unit_no": "1",
+  "title_en": "Atomic Structure and Bonding",
+  "title_ar": "التركيب الذري والأواصر",
+  "kind": "Theory — نظري",
+  "stage": "The first stage — الأولى",
+  "instructor": "د. حسين محمود"
+ },
+ "blocks": [
+  {
+   "t": "title"
+  },
+  {
+   "t": "section",
+   "en": "Atomic Structure",
+   "ar": "التركيب الذري"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Matter:** anything that has mass and takes up space.",
+    "Every matter consists of basic units called molecules.",
+    "Each molecules is composed of smallest particles called '**ATOM**'.",
+    "Atom- the name is derived from Greek language Atomos means 'Not to be cut'.",
+    "Atom is the smallest unit of matter."
+   ],
+   "ar": [
+    "**المادة** (`Matter`): كل ما له كتلة ويشغل حيّزًا.",
+    "كل مادة تتكوّن من وحدات أساسية تسمّى الجزيئات.",
+    "يتكوّن كل جزيء من أصغر الدقائق التي تسمّى '**الذرة**' (`ATOM`).",
+    "الذرة: الاسم مشتق من اللغة اليونانية «أتوموس» (`Atomos`) ويعني «غير القابل للقطع».",
+    "الذرة هي أصغر وحدة في المادة."
+   ]
+  },
+  {
+   "t": "card",
+   "en": [
+    "The atom consists of dense, **positively charged nucleus** surrounded at a relatively large distance by **negatively charged electrons**.",
+    "The **nucleus** consists of subatomic particles called **protons**, which are positively charged and **neutrons**, which has no charge (**neutral**).",
+    "The positive charges equal the negative charges, so **the atom has no overall charge: it is electrically neutral**."
+   ],
+   "ar": [
+    "تتكوّن الذرة من **نواة** كثيفة **موجبة الشحنة** تحيط بها على مسافة كبيرة نسبيًا **إلكترونات سالبة الشحنة**.",
+    "تتكوّن **النواة** من دقائق دون ذرية تسمّى **البروتونات** (`protons`) وهي موجبة الشحنة، و**النيوترونات** (`neutrons`) وهي عديمة الشحنة (**متعادلة**).",
+    "الشحنات الموجبة تساوي الشحنات السالبة، لذلك **لا تحمل الذرة شحنة كلية: فهي متعادلة كهربائيًا**."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/atom.png",
+   "en": "Atom Structure",
+   "ar": "تركيب الذرة",
+   "h": "60mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Mass of proton** 1.67 x 10-24 grams",
+    "**Mass of neutron** 1.67 x 10-24 grams",
+    "**Mass of electron** 9.11 x 10-28 grams",
+    "Electrons are much smaller in mass than protons about 1/1800 of an atomic mass unit.",
+    "But the electron are the (Business end) of the atom.",
+    "The bonding and interaction of atoms and molecules are mediated by electrons."
+   ],
+   "ar": [
+    "**كتلة البروتون** `1.67 x 10-24` غرام",
+    "**كتلة النيوترون** `1.67 x 10-24` غرام",
+    "**كتلة الإلكترون** `9.11 x 10-28` غرام",
+    "كتلة الإلكترونات أصغر بكثير من كتلة البروتونات، إذ تبلغ نحو `1/1800` من وحدة الكتلة الذرية.",
+    "لكن الإلكترونات هي (الطرف الفاعل) `Business end` في الذرة.",
+    "ترتبط الذرات والجزيئات وتتفاعل فيما بينها بوساطة الإلكترونات."
+   ]
+  },
+  {
+   "t": "card",
+   "en": [
+    "All atoms can be identified by the number of protons and neutrons they contain.",
+    "The **atomic number (Z)** is the number of **protons** in the nucleus.",
+    "Protons determine the identity of an element.",
+    "For example, nitrogen's atomic number is 7, so every nitrogen has 7 protons.",
+    "The **mass number (A)** is the total number of **protons and neutrons**.",
+    "Protons and neutrons are collectively referred to as nucleons."
+   ],
+   "ar": [
+    "يمكن تمييز جميع الذرات بعدد البروتونات والنيوترونات التي تحتويها.",
+    "**العدد الذري** (`Z`) هو عدد **البروتونات** في النواة.",
+    "تحدد البروتونات هوية العنصر.",
+    "فعلى سبيل المثال، العدد الذري للنيتروجين هو `7`، لذلك يحتوي كل نيتروجين على `7` بروتونات.",
+    "**العدد الكتلي** (`A`) هو العدد الكلي لـ **البروتونات والنيوترونات**.",
+    "يُشار إلى البروتونات والنيوترونات معًا باسم النيوكليونات (`nucleons`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/azx.png",
+   "en": "Mass number, atomic number and the symbol of the element",
+   "ar": "العدد الكتلي والعدد الذري ورمز العنصر",
+   "h": "42mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Mass number = (number of protons + neutrons)",
+    "Atomic number = (number of protons)"
+   ],
+   "ar": [
+    "العدد الكتلي = (عدد البروتونات + النيوترونات)",
+    "العدد الذري = (عدد البروتونات)"
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/sodium.png",
+   "en": "Sodium: mass number, atomic number and atomic mass",
+   "ar": "الصوديوم: العدد الكتلي والعدد الذري والكتلة الذرية",
+   "h": "46mm"
+  },
+  {
+   "t": "section",
+   "en": "Classification of Atoms",
+   "ar": "تصنيف الذرات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Isotopes:** Most elements have two or more isotopes, atoms that have the same atomic number (Z) but different mass numbers (A)."
+   ],
+   "ar": [
+    "**النظائر** (`Isotopes`): لمعظم العناصر نظيران أو أكثر، وهي ذرات لها العدد الذري (`Z`) نفسه لكن أعدادها الكتلية (`A`) مختلفة."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/isotopes.png",
+   "en": "Protium, Deuterium and Tritium",
+   "ar": "البروتيوم والديوتيريوم والتريتيوم",
+   "h": "58mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "of the same element exhibit similar chemical properties, forming the same Isotopese types of compounds and displaying similar reactivities.",
+    "Same number of protons, but different neutrons.",
+    "Atomic mass is the average of the masses of the different isotopes."
+   ],
+   "ar": [
+    "من العنصر نفسه تُظهر خصائص كيميائية متشابهة، وتكوّن الأنواع النظيرية نفسها من المركبات، وتُبدي تفاعلية متشابهة.",
+    "العدد نفسه من البروتونات، ولكن بعدد مختلف من النيوترونات.",
+    "الكتلة الذرية هي معدّل كتل النظائر المختلفة."
+   ],
+   "alpha": false
+  },
+  {
+   "t": "section",
+   "en": "The Periodic Table",
+   "ar": "الجدول الدوري"
+  },
+  {
+   "t": "card",
+   "en": [
+    "The periodic table is a chart in which elements having similar chemical and physical properties are grouped together",
+    "Elements are arranged in periods, **horizontal rows**, in order of increasing atomic number.",
+    "A vertical column is known as a **group**.",
+    "Elements can be categorized as metals, nonmetals, or metalloids."
+   ],
+   "ar": [
+    "الجدول الدوري هو مخطط تُجمَّع فيه العناصر ذات الخصائص الكيميائية والفيزيائية المتشابهة معًا.",
+    "تُرتَّب العناصر في دورات (`periods`)، وهي **صفوف أفقية**، بحسب تزايد العدد الذري.",
+    "يُعرف العمود العمودي باسم **المجموعة** (`group`).",
+    "يمكن تصنيف العناصر إلى فلزات ولا فلزات وأشباه فلزات."
+   ]
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Metals** are good conductors of heat and electricity.",
+    "**Nonmetals** are poor conductors of heat or electricity.",
+    "**Metalloids** have intermediate properties"
+   ],
+   "ar": [
+    "**الفلزات** (`Metals`) موصلة جيدة للحرارة والكهرباء.",
+    "**اللافلزات** (`Nonmetals`) موصلة ضعيفة للحرارة أو الكهرباء.",
+    "**أشباه الفلزات** (`Metalloids`) لها خصائص وسطية."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Chemical Bonds",
+   "ar": "الأواصر الكيميائية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Atoms are generally found in nature in combination held together by chemical bonds.",
+    "A **chemical bond** is a mutual electrical attraction between the nuclei and valence electrons of different atoms that binds the atoms together.",
+    "There are **three main** types of bonding: ionic, metallic and covalent."
+   ],
+   "ar": [
+    "توجد الذرات عمومًا في الطبيعة متحدة معًا، تربطها أواصر كيميائية.",
+    "**الأصرة الكيميائية** (`chemical bond`) هي تجاذب كهربائي متبادل بين نوى الذرات والإلكترونات التكافؤية لذرات مختلفة، يربط الذرات معًا.",
+    "هناك **ثلاثة** أنواع رئيسة من الترابط: الأيوني والفلزي والتساهمي."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "1- Ionic Bonds",
+   "ar": "1- الأواصر الأيونية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Ionic Bonds:** Electrostatic force that exists between particles of opposite charge that results from a transfer of electrons from metals to non-metals.",
+    "Ionic bonds form between metals and non-metals.",
+    "In naming simple ionic compounds, the metal is always first, the non-metal second (ie. sodium chloride)",
+    "Ionic compounds dissolve easily in water and other polar solvents.",
+    "In solution, ionic compounds easily conduct electricity",
+    "Ionic compounds tend to form crystalline solids with high melting points"
+   ],
+   "ar": [
+    "**الأواصر الأيونية** (`Ionic Bonds`): قوة كهروستاتيكية تنشأ بين دقائق متعاكسة الشحنة، وتنتج عن انتقال الإلكترونات من الفلزات إلى اللافلزات.",
+    "تتكوّن الأواصر الأيونية بين الفلزات واللافلزات.",
+    "عند تسمية المركبات الأيونية البسيطة يأتي الفلز أولًا ثم اللافلز ثانيًا (أي مثل كلوريد الصوديوم).",
+    "تذوب المركبات الأيونية بسهولة في الماء وفي المذيبات القطبية الأخرى.",
+    "في المحلول، توصل المركبات الأيونية الكهرباء بسهولة.",
+    "تميل المركبات الأيونية إلى تكوين مواد صلبة بلورية ذات درجات انصهار عالية."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/ionic.png",
+   "en": "Ionic bond between Na1+ and Cl1-",
+   "ar": "أصرة أيونية بين `Na1+` و`Cl1-`",
+   "h": "52mm"
+  },
+  {
+   "t": "h2",
+   "en": "2- Covalent Bond",
+   "ar": "2- الأصرة التساهمية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Covalent Bond**: Sharing of electrons between two non-metals.",
+    "Sharing can be equal (non-polar) can be not equal (polar)."
+   ],
+   "ar": [
+    "**الأصرة التساهمية** (`Covalent Bond`): مشاركة الإلكترونات بين لافلزين.",
+    "قد تكون المشاركة متساوية (غير قطبية) وقد تكون غير متساوية (قطبية)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/covalent.png",
+   "en": "Covalent molecule: sharing of available valence electrons",
+   "ar": "جزيء تساهمي: مشاركة الإلكترونات التكافؤية المتاحة",
+   "h": "38mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Each atom shares its unpaired electron, both atoms are “tricked” into thinking each has a full valence of eight electrons.",
+    "Tend to be gases, liquids or low melting point solids, because the intermolecular forces of attraction are comparatively weak.",
+    "Most covalent substances are insoluble in water but are soluble in organic solutions.",
+    "Poor conductors"
+   ],
+   "ar": [
+    "تشارك كل ذرة بإلكترونها غير المزدوج، فتنخدع الذرتان فتظنّ كل منهما أن لها غلاف تكافؤ ممتلئًا من ثمانية إلكترونات.",
+    "تميل إلى أن تكون غازات أو سوائل أو مواد صلبة منخفضة درجة الانصهار، لأن قوى التجاذب بين الجزيئات ضعيفة نسبيًا.",
+    "معظم المواد التساهمية غير ذائبة في الماء لكنها ذائبة في المحاليل العضوية.",
+    "موصلات ضعيفة."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Bond Polarity and Electronegativity",
+   "ar": "قطبية الأصرة والسالبية الكهربائية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Bond polarity**: describes the sharing of e- between atoms.",
+    "**Non-polar** covalent bond: e- are shared equally between two atoms.",
+    "**Polar**: one atom exerts a great force of attraction for e- than the other atom.",
+    "Creating a dipole moment.",
+    "Estimates whether a given bond will be polar, nonpolar, or ionic.",
+    "The ability of an atom in a molecule (bonded) to attract electrons to itself.",
+    "↑electronegativity ↑ability to attract e-.",
+    "The greater the difference in EN between 2 atoms the more polar the bond is.",
+    "As covalent character decreases (zero difference EN) ionic character increases (large difference in EN)."
+   ],
+   "ar": [
+    "**قطبية الأصرة** (`Bond polarity`): تصف مشاركة `e-` بين الذرات.",
+    "الأصرة التساهمية **غير القطبية** (`Non-polar`): تُشارَك `e-` بالتساوي بين ذرتين.",
+    "**القطبية** (`Polar`): تبذل إحدى الذرتين قوة جذب لـ `e-` أكبر من الذرة الأخرى.",
+    "مما يُنشئ عزم ثنائي القطب (`dipole moment`).",
+    "تُقدِّر ما إذا كانت أصرة معينة ستكون قطبية أو غير قطبية أو أيونية.",
+    "قدرة الذرة في الجزيء (المرتبطة) على جذب الإلكترونات نحوها.",
+    "`↑` السالبية الكهربائية `↑` القدرة على جذب `e-`.",
+    "كلما زاد الفرق في `EN` بين ذرتين كانت الأصرة أكثر قطبية.",
+    "كلما قلّ الطابع التساهمي (فرق `EN` يساوي صفرًا) زاد الطابع الأيوني (فرق كبير في `EN`)."
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Compound — المركب",
+    "F₂",
+    "HF",
+    "KCl"
+   ],
+   "key_cols": [
+    0
+   ],
+   "rows": [
+    [
+     [
+      "EN difference",
+      "فرق السالبية الكهربائية"
+     ],
+     "4 – 4 = 0",
+     "2.1 – 4 = 1.9",
+     "0.8 – 3.0 = 2.2"
+    ],
+    [
+     [
+      "Type of Bond",
+      "نوع الأصرة"
+     ],
+     [
+      "Non-polar covalent",
+      "تساهمية غير قطبية"
+     ],
+     [
+      "Polar covalent",
+      "تساهمية قطبية"
+     ],
+     [
+      "Ionic",
+      "أيونية"
+     ]
+    ],
+    [
+     [
+      "Sharing",
+      "المشاركة"
+     ],
+     [
+      "Equal",
+      "متساوية"
+     ],
+     [
+      "Unequal",
+      "غير متساوية"
+     ],
+     [
+      "Transfer of e-",
+      "انتقال `e-`"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "card",
+   "en": [
+    "As the electronegativity difference between the atoms increases, the degree of sharing decreases.",
+    "If the difference in electronegativity is 2 or more, the bond is **GENERALLY** considered more **IONIC** than covalent.",
+    "If the electronegativity difference is between 0.1 and 2, the bond is a **POLAR COVALENT**.",
+    "If the electronegativity difference is ZERO, the bond is considered to be a **NON-POLAR COVALENT**."
+   ],
+   "ar": [
+    "كلما زاد فرق السالبية الكهربائية بين الذرتين قلّت درجة المشاركة.",
+    "إذا كان فرق السالبية الكهربائية `2` أو أكثر، فتُعدّ الأصرة **عمومًا** أيونية أكثر منها تساهمية.",
+    "إذا كان فرق السالبية الكهربائية بين `0.1` و`2`، فالأصرة **تساهمية قطبية**.",
+    "إذا كان فرق السالبية الكهربائية **صفرًا**، فتُعدّ الأصرة **تساهمية غير قطبية**."
+   ]
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Atomic structure",
+    "topic_ar": "التركيب الذري"
+   },
+   {
+    "en": "Matter is anything that:",
+    "ar": "المادة هي كل ما:",
+    "options": [
+     [
+      "has mass and takes up space",
+      "له كتلة ويشغل حيّزًا"
+     ],
+     [
+      "has no charge",
+      "ليس له شحنة"
+     ],
+     [
+      "is made only of electrons",
+      "يتكوّن من الإلكترونات فقط"
+     ],
+     [
+      "cannot be cut",
+      "لا يمكن قطعه"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The word Atomos, from which atom is derived, means:",
+    "ar": "كلمة «أتوموس» التي اشتقت منها الذرة تعني:",
+    "options": [
+     [
+      "Smallest charge",
+      "أصغر شحنة"
+     ],
+     [
+      "Not to be cut",
+      "غير القابل للقطع"
+     ],
+     [
+      "Basic molecule",
+      "الجزيء الأساسي"
+     ],
+     [
+      "Positive particle",
+      "دقيقة موجبة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The smallest unit of matter is the:",
+    "ar": "أصغر وحدة في المادة هي:",
+    "options": [
+     [
+      "Molecule",
+      "الجزيء"
+     ],
+     [
+      "Nucleus",
+      "النواة"
+     ],
+     [
+      "Atom",
+      "الذرة"
+     ],
+     [
+      "Group",
+      "المجموعة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The nucleus consists of:",
+    "ar": "تتكوّن النواة من:",
+    "options": [
+     [
+      "electrons only",
+      "الإلكترونات فقط"
+     ],
+     [
+      "electrons and protons",
+      "الإلكترونات والبروتونات"
+     ],
+     [
+      "electrons and neutrons",
+      "الإلكترونات والنيوترونات"
+     ],
+     [
+      "protons and neutrons",
+      "البروتونات والنيوترونات"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Neutrons are:",
+    "ar": "النيوترونات:",
+    "options": [
+     [
+      "neutral (no charge)",
+      "متعادلة (بلا شحنة)"
+     ],
+     [
+      "positively charged",
+      "موجبة الشحنة"
+     ],
+     [
+      "negatively charged",
+      "سالبة الشحنة"
+     ],
+     [
+      "found outside the nucleus",
+      "توجد خارج النواة"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The negatively charged particles surrounding the nucleus are:",
+    "ar": "الدقائق سالبة الشحنة التي تحيط بالنواة هي:",
+    "options": [
+     [
+      "protons",
+      "البروتونات"
+     ],
+     [
+      "electrons",
+      "الإلكترونات"
+     ],
+     [
+      "neutrons",
+      "النيوترونات"
+     ],
+     [
+      "nucleons",
+      "النيوكليونات"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The atom is electrically neutral because:",
+    "ar": "الذرة متعادلة كهربائيًا لأن:",
+    "options": [
+     [
+      "it has no protons",
+      "لا بروتونات فيها"
+     ],
+     [
+      "it has no electrons",
+      "لا إلكترونات فيها"
+     ],
+     [
+      "the positive charges equal the negative charges",
+      "الشحنات الموجبة تساوي الشحنات السالبة"
+     ],
+     [
+      "it has only neutrons",
+      "فيها نيوترونات فقط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which particle is much smaller in mass, about 1/1800 of an atomic mass unit?",
+    "ar": "أي الدقائق أصغر كتلة بكثير، نحو `1/1800` من وحدة الكتلة الذرية؟",
+    "options": [
+     [
+      "Proton",
+      "البروتون"
+     ],
+     [
+      "Electron",
+      "الإلكترون"
+     ],
+     [
+      "Neutron",
+      "النيوترون"
+     ],
+     [
+      "Nucleus",
+      "النواة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The atomic number (Z) is the number of:",
+    "ar": "العدد الذري (`Z`) هو عدد:",
+    "options": [
+     [
+      "neutrons in the atom",
+      "النيوترونات في الذرة"
+     ],
+     [
+      "electrons only",
+      "الإلكترونات فقط"
+     ],
+     [
+      "protons in the nucleus",
+      "البروتونات في النواة"
+     ],
+     [
+      "nucleons",
+      "النيوكليونات"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Nitrogen's atomic number is 7, so every nitrogen has how many protons?",
+    "ar": "العدد الذري للنيتروجين `7`، فكم بروتونًا في كل نيتروجين؟",
+    "options": [
+     [
+      "14",
+      "`14`"
+     ],
+     [
+      "5",
+      "`5`"
+     ],
+     [
+      "3",
+      "`3`"
+     ],
+     [
+      "7",
+      "`7`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The mass number (A) is the total number of:",
+    "ar": "العدد الكتلي (`A`) هو العدد الكلي لـ:",
+    "options": [
+     [
+      "protons and neutrons",
+      "البروتونات والنيوترونات"
+     ],
+     [
+      "protons only",
+      "البروتونات فقط"
+     ],
+     [
+      "electrons and neutrons",
+      "الإلكترونات والنيوترونات"
+     ],
+     [
+      "electrons only",
+      "الإلكترونات فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Protons and neutrons are collectively referred to as:",
+    "ar": "يُشار إلى البروتونات والنيوترونات معًا باسم:",
+    "options": [
+     [
+      "isotopes",
+      "النظائر"
+     ],
+     [
+      "nucleons",
+      "النيوكليونات"
+     ],
+     [
+      "metalloids",
+      "أشباه الفلزات"
+     ],
+     [
+      "molecules",
+      "الجزيئات"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Classification of atoms and the periodic table",
+    "topic_ar": "تصنيف الذرات والجدول الدوري"
+   },
+   {
+    "en": "Isotopes are atoms that have the same ....... but different .......:",
+    "ar": "النظائر ذرات لها `.......` نفسه لكن `.......` مختلفًا:",
+    "options": [
+     [
+      "mass number; atomic number",
+      "العدد الكتلي؛ العدد الذري"
+     ],
+     [
+      "electrons; protons",
+      "الإلكترونات؛ البروتونات"
+     ],
+     [
+      "atomic number; mass numbers",
+      "العدد الذري؛ الأعداد الكتلية"
+     ],
+     [
+      "groups; periods",
+      "المجموعة؛ الدورة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Protium, Deuterium and Tritium are isotopes of:",
+    "ar": "البروتيوم والديوتيريوم والتريتيوم نظائر:",
+    "options": [
+     [
+      "sodium",
+      "الصوديوم"
+     ],
+     [
+      "nitrogen",
+      "النيتروجين"
+     ],
+     [
+      "chlorine",
+      "الكلور"
+     ],
+     [
+      "hydrogen",
+      "الهيدروجين"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Atomic mass is:",
+    "ar": "الكتلة الذرية هي:",
+    "options": [
+     [
+      "the average of the masses of the different isotopes",
+      "معدّل كتل النظائر المختلفة"
+     ],
+     [
+      "the number of protons",
+      "عدد البروتونات"
+     ],
+     [
+      "the number of electrons",
+      "عدد الإلكترونات"
+     ],
+     [
+      "the mass of one proton",
+      "كتلة بروتون واحد"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In the periodic table, horizontal rows are called:",
+    "ar": "الصفوف الأفقية في الجدول الدوري تسمّى:",
+    "options": [
+     [
+      "groups",
+      "المجموعات"
+     ],
+     [
+      "periods",
+      "الدورات"
+     ],
+     [
+      "bonds",
+      "الأواصر"
+     ],
+     [
+      "isotopes",
+      "النظائر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "A vertical column in the periodic table is known as a:",
+    "ar": "العمود العمودي في الجدول الدوري يُعرف باسم:",
+    "options": [
+     [
+      "period",
+      "الدورة"
+     ],
+     [
+      "bond",
+      "الأصرة"
+     ],
+     [
+      "group",
+      "المجموعة"
+     ],
+     [
+      "nucleus",
+      "النواة"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Which are good conductors of heat and electricity?",
+    "ar": "أيّها موصل جيد للحرارة والكهرباء؟",
+    "options": [
+     [
+      "Nonmetals",
+      "اللافلزات"
+     ],
+     [
+      "Metalloids",
+      "أشباه الفلزات"
+     ],
+     [
+      "Noble gases",
+      "الغازات النبيلة"
+     ],
+     [
+      "Metals",
+      "الفلزات"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Chemical bonds",
+    "topic_ar": "الأواصر الكيميائية"
+   },
+   {
+    "en": "A chemical bond is a mutual electrical attraction between the nuclei and ....... of different atoms:",
+    "ar": "الأصرة الكيميائية تجاذب كهربائي متبادل بين نوى الذرات و`.......` لذرات مختلفة:",
+    "options": [
+     [
+      "neutrons",
+      "النيوترونات"
+     ],
+     [
+      "valence electrons",
+      "الإلكترونات التكافؤية"
+     ],
+     [
+      "protons",
+      "البروتونات"
+     ],
+     [
+      "isotopes",
+      "النظائر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Ionic bonds form between:",
+    "ar": "تتكوّن الأواصر الأيونية بين:",
+    "options": [
+     [
+      "two non-metals",
+      "لافلزين"
+     ],
+     [
+      "two identical atoms",
+      "ذرتين متماثلتين"
+     ],
+     [
+      "metals and non-metals",
+      "الفلزات واللافلزات"
+     ],
+     [
+      "two neutrons",
+      "نيوترونين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "A covalent bond is the sharing of electrons between:",
+    "ar": "الأصرة التساهمية هي مشاركة الإلكترونات بين:",
+    "options": [
+     [
+      "two non-metals",
+      "لافلزين"
+     ],
+     [
+      "a metal and a non-metal",
+      "فلز ولافلز"
+     ],
+     [
+      "two metals",
+      "فلزين"
+     ],
+     [
+      "two protons",
+      "بروتونين"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In solution, ionic compounds:",
+    "ar": "في المحلول، المركبات الأيونية:",
+    "options": [
+     [
+      "do not dissolve in water",
+      "لا تذوب في الماء"
+     ],
+     [
+      "are poor conductors",
+      "موصلة ضعيفة"
+     ],
+     [
+      "are gases",
+      "غازات"
+     ],
+     [
+      "easily conduct electricity",
+      "توصل الكهرباء بسهولة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Most covalent substances are:",
+    "ar": "معظم المواد التساهمية:",
+    "options": [
+     [
+      "soluble in water only",
+      "ذائبة في الماء فقط"
+     ],
+     [
+      "insoluble in water but soluble in organic solutions",
+      "غير ذائبة في الماء لكنها ذائبة في المحاليل العضوية"
+     ],
+     [
+      "crystalline solids with high melting points",
+      "مواد صلبة بلورية ذات درجات انصهار عالية"
+     ],
+     [
+      "good conductors",
+      "موصلات جيدة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Polarity and electronegativity",
+    "topic_ar": "القطبية والسالبية الكهربائية"
+   },
+   {
+    "en": "If the electronegativity difference is ZERO, the bond is:",
+    "ar": "إذا كان فرق السالبية الكهربائية صفرًا فالأصرة:",
+    "options": [
+     [
+      "ionic",
+      "أيونية"
+     ],
+     [
+      "polar covalent",
+      "تساهمية قطبية"
+     ],
+     [
+      "non-polar covalent",
+      "تساهمية غير قطبية"
+     ],
+     [
+      "metallic",
+      "فلزية"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "If the electronegativity difference is between 0.1 and 2, the bond is:",
+    "ar": "إذا كان فرق السالبية الكهربائية بين `0.1` و`2` فالأصرة:",
+    "options": [
+     [
+      "polar covalent",
+      "تساهمية قطبية"
+     ],
+     [
+      "non-polar covalent",
+      "تساهمية غير قطبية"
+     ],
+     [
+      "a nucleus",
+      "نواة"
+     ],
+     [
+      "an isotope",
+      "نظير"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "If the electronegativity difference is 2 or more, the bond is generally considered more:",
+    "ar": "إذا كان فرق السالبية الكهربائية `2` أو أكثر فتُعدّ الأصرة عمومًا أكثر:",
+    "options": [
+     [
+      "covalent than ionic",
+      "تساهمية منها أيونية"
+     ],
+     [
+      "non-polar",
+      "غير قطبية"
+     ],
+     [
+      "metallic",
+      "فلزية"
+     ],
+     [
+      "ionic than covalent",
+      "أيونية منها تساهمية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Picture questions",
+    "topic_ar": "أسئلة الصور"
+   },
+   {
+    "en": "In the sodium symbol shown, the number 11 is the:",
+    "ar": "في رمز الصوديوم الظاهر، العدد `11` هو:",
+    "options": [
+     [
+      "atomic number",
+      "العدد الذري"
+     ],
+     [
+      "mass number",
+      "العدد الكتلي"
+     ],
+     [
+      "atomic mass",
+      "الكتلة الذرية"
+     ],
+     [
+      "number of neutrons",
+      "عدد النيوترونات"
+     ]
+    ],
+    "answer": "a",
+    "img": "assets/sodium.png",
+    "img_h": "30mm"
+   },
+   {
+    "en": "The hydrogen isotope with one proton and two neutrons is:",
+    "ar": "نظير الهيدروجين الذي فيه بروتون واحد ونيوترونان هو:",
+    "options": [
+     [
+      "Protium",
+      "البروتيوم"
+     ],
+     [
+      "Deuterium",
+      "الديوتيريوم"
+     ],
+     [
+      "Tritium",
+      "التريتيوم"
+     ],
+     [
+      "Carbon",
+      "الكربون"
+     ]
+    ],
+    "answer": "c",
+    "img": "assets/isotopes.png",
+    "img_h": "32mm"
+   },
+   {
+    "en": "The atom on the right of the ionic bond picture (Cl1-) has how many protons (P)?",
+    "ar": "كم عدد البروتونات (`P`) في الذرة اليمنى في صورة الأصرة الأيونية (`Cl1-`)؟",
+    "options": [
+     [
+      "11",
+      "`11`"
+     ],
+     [
+      "12",
+      "`12`"
+     ],
+     [
+      "18",
+      "`18`"
+     ],
+     [
+      "17",
+      "`17`"
+     ]
+    ],
+    "answer": "d",
+    "img": "assets/ionic.png",
+    "img_h": "32mm"
+   }
+  ],
+  "tf": [
+   {
+    "en": "Atom is the smallest unit of matter.",
+    "ar": "الذرة هي أصغر وحدة في المادة.",
+    "answer": "T"
+   },
+   {
+    "en": "Neutrons are positively charged.",
+    "ar": "النيوترونات موجبة الشحنة.",
+    "answer": "F"
+   },
+   {
+    "en": "Electrons are much larger in mass than protons.",
+    "ar": "الإلكترونات أكبر كتلة بكثير من البروتونات.",
+    "answer": "F"
+   },
+   {
+    "en": "The atomic number is the number of protons in the nucleus.",
+    "ar": "العدد الذري هو عدد البروتونات في النواة.",
+    "answer": "T"
+   },
+   {
+    "en": "The mass number is the number of protons only.",
+    "ar": "العدد الكتلي هو عدد البروتونات فقط.",
+    "answer": "F"
+   },
+   {
+    "en": "Isotopes have the same number of protons but different neutrons.",
+    "ar": "للنظائر العدد نفسه من البروتونات لكن بعدد مختلف من النيوترونات.",
+    "answer": "T"
+   },
+   {
+    "en": "Ionic compounds tend to form crystalline solids with high melting points.",
+    "ar": "تميل المركبات الأيونية إلى تكوين مواد صلبة بلورية ذات درجات انصهار عالية.",
+    "answer": "T"
+   },
+   {
+    "en": "Most covalent substances are soluble in water.",
+    "ar": "معظم المواد التساهمية ذائبة في الماء.",
+    "answer": "F"
+   },
+   {
+    "en": "As the electronegativity difference increases, the degree of sharing decreases.",
+    "ar": "كلما زاد فرق السالبية الكهربائية قلّت درجة المشاركة.",
+    "answer": "T"
+   },
+   {
+    "en": "If the electronegativity difference is zero, the bond is ionic.",
+    "ar": "إذا كان فرق السالبية الكهربائية صفرًا فالأصرة أيونية.",
+    "answer": "F"
+   },
+   {
+    "en": "Metals are poor conductors of heat and electricity.",
+    "ar": "الفلزات موصلة ضعيفة للحرارة والكهرباء.",
+    "answer": "F"
+   },
+   {
+    "en": "Horizontal rows of the periodic table are called groups.",
+    "ar": "الصفوف الأفقية في الجدول الدوري تسمّى مجموعات.",
+    "answer": "F"
+   }
+  ],
+  "traps": [
+   {
+    "en": "Atomic number or mass number: which counts only protons, and which counts protons and neutrons?",
+    "ar": "العدد الذري أم العدد الكتلي: أيّهما يعدّ البروتونات فقط وأيّهما يعدّ البروتونات والنيوترونات؟",
+    "answer_en": "The atomic number (Z) is the number of protons; the mass number (A) is the total number of protons and neutrons.",
+    "answer_ar": "العدد الذري (`Z`) هو عدد البروتونات؛ والعدد الكتلي (`A`) هو العدد الكلي للبروتونات والنيوترونات."
+   },
+   {
+    "en": "Period or group: which is the horizontal row and which is the vertical column?",
+    "ar": "الدورة أم المجموعة: أيّهما الصف الأفقي وأيّهما العمود العمودي؟",
+    "answer_en": "Periods are horizontal rows; a vertical column is known as a group.",
+    "answer_ar": "الدورات صفوف أفقية؛ والعمود العمودي يُعرف باسم المجموعة."
+   },
+   {
+    "en": "Ionic or covalent: which involves a transfer of electrons and which involves sharing?",
+    "ar": "الأيونية أم التساهمية: أيّهما فيها انتقال للإلكترونات وأيّهما فيها مشاركة؟",
+    "answer_en": "An ionic bond results from a transfer of electrons from metals to non-metals; a covalent bond is a sharing of electrons between two non-metals.",
+    "answer_ar": "الأصرة الأيونية تنتج عن انتقال الإلكترونات من الفلزات إلى اللافلزات؛ والأصرة التساهمية مشاركة للإلكترونات بين لافلزين."
+   },
+   {
+    "en": "Non-polar or polar covalent: in which are the electrons shared equally?",
+    "ar": "التساهمية غير القطبية أم القطبية: في أيّهما تُشارَك الإلكترونات بالتساوي؟",
+    "answer_en": "In the non-polar covalent bond e- are shared equally; in the polar bond one atom exerts a greater force of attraction for e-, creating a dipole moment.",
+    "answer_ar": "في الأصرة التساهمية غير القطبية تُشارَك `e-` بالتساوي؛ وفي القطبية تبذل إحدى الذرتين قوة جذب أكبر لـ `e-` مما يُنشئ عزم ثنائي القطب."
+   },
+   {
+    "en": "Electrons are much smaller in mass than protons. Does this make them unimportant?",
+    "ar": "الإلكترونات أصغر كتلة بكثير من البروتونات. هل يجعلها هذا غير مهمة؟",
+    "answer_en": "No. The electrons are the (Business end) of the atom; the bonding and interaction of atoms and molecules are mediated by electrons.",
+    "answer_ar": "لا. الإلكترونات هي (الطرف الفاعل) في الذرة؛ فترابط الذرات والجزيئات وتفاعلها يتم بوساطة الإلكترونات."
+   }
+  ],
+  "important": [
+   {
+    "en": "Q1- write down types of chemical bonds.",
+    "ar": "س1- اكتب أنواع الأواصر الكيميائية.",
+    "answer_en": "There are **three main** types of bonding: ionic, metallic and covalent.",
+    "answer_ar": "هناك **ثلاثة** أنواع رئيسة من الترابط: الأيوني والفلزي والتساهمي."
+   },
+   {
+    "en": "Q2- Explain the isotope with example.",
+    "ar": "س2- اشرح النظير مع مثال.",
+    "answer_en": "Isotopes: Most elements have two or more isotopes, atoms that have the same atomic number (Z) but different mass numbers (A). Same number of protons, but different neutrons. Example: Protium, Deuterium and Tritium of hydrogen.",
+    "answer_ar": "النظائر: لمعظم العناصر نظيران أو أكثر، وهي ذرات لها العدد الذري (`Z`) نفسه لكن أعدادها الكتلية (`A`) مختلفة. العدد نفسه من البروتونات ولكن بعدد مختلف من النيوترونات. مثال: البروتيوم والديوتيريوم والتريتيوم للهيدروجين."
+   },
+   {
+    "en": "What is the atomic number and what is the mass number?",
+    "ar": "ما العدد الذري وما العدد الكتلي؟",
+    "answer_en": "The atomic number (Z) is the number of protons in the nucleus. The mass number (A) is the total number of protons and neutrons.",
+    "answer_ar": "العدد الذري (`Z`) هو عدد البروتونات في النواة. العدد الكتلي (`A`) هو العدد الكلي للبروتونات والنيوترونات."
+   },
+   {
+    "en": "How does the electronegativity difference determine the type of bond?",
+    "ar": "كيف يحدد فرق السالبية الكهربائية نوع الأصرة؟",
+    "answer_en": "If it is 2 or more, the bond is generally considered more ionic than covalent; between 0.1 and 2, polar covalent; ZERO, non-polar covalent.",
+    "answer_ar": "إذا كان `2` أو أكثر فتُعدّ الأصرة عمومًا أيونية أكثر منها تساهمية؛ وبين `0.1` و`2` تساهمية قطبية؛ وإذا كان صفرًا فتساهمية غير قطبية."
+   },
+   {
+    "en": "State the properties of ionic compounds.",
+    "ar": "اذكر خصائص المركبات الأيونية.",
+    "answer_en": "Ionic compounds dissolve easily in water and other polar solvents. In solution, ionic compounds easily conduct electricity. Ionic compounds tend to form crystalline solids with high melting points.",
+    "answer_ar": "تذوب المركبات الأيونية بسهولة في الماء وفي المذيبات القطبية الأخرى. في المحلول توصل المركبات الأيونية الكهرباء بسهولة. وتميل إلى تكوين مواد صلبة بلورية ذات درجات انصهار عالية."
+   }
+  ]
+ }
+}
