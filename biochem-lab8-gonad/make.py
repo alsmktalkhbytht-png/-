@@ -42,7 +42,8 @@ blocks = [
  T([["Hormone", "الهرمون"], ["Target cell", "الخلية المستهدفة"], ["Main effect", "التأثير الرئيس"]],
    [[["LH", "`LH`"], ["Leydig cells", "خلايا لايديغ (`Leydig cells`)"], ["Testosterone production", "إنتاج التستوستيرون"]],
     [["FSH", "`FSH`"], ["Sertoli cells", "خلايا سرتولي (`Sertoli cells`)"],
-     ["Spermatogenesis; inhibin B production", "تكوين النطف (`Spermatogenesis`)؛ إنتاج الإنهيبين `B`"]]], chunk=2),
+     ["Spermatogenesis; inhibin B production", "تكوين النطف (`Spermatogenesis`)؛ إنتاج الإنهيبين `B`"]]],
+   mode="col", chunk=2, widths=["14%", "22%", "30%", "34%"]),
  L(["Testosterone gives negative feedback on LH (and GnRH).", "Inhibin B gives negative feedback on FSH."],
    ["يُحدث التستوستيرون تثبيطًا راجعًا سلبيًّا على `LH` (وعلى `GnRH`).", "يُحدث الإنهيبين `B` تثبيطًا راجعًا سلبيًّا على `FSH`."]),
 
@@ -61,7 +62,7 @@ blocks = [
     [["Mid-cycle (ovulation)", "منتصف الدورة (الإباضة)"], ["Small peak", "ذروة صغيرة"], ["Sharp surge", "ارتفاع حاد"], ["Peak", "ذروة"], ["Starts to rise", "يبدأ بالارتفاع"]],
     [["Luteal (days 15-28)", "الأصفري (الأيام `15-28`)"], ["Low", "منخفض"], ["Low", "منخفض"], ["Second smaller rise", "ارتفاع ثانٍ أصغر"], ["High", "مرتفع"]],
     [["Postmenopause", "ما بعد انقطاع الطمث"], ["Very high", "مرتفع جدًّا"], ["High", "مرتفع"], ["Very low", "منخفض جدًّا"], ["Very low", "منخفض جدًّا"]]],
-   chunk=4, widths=["30%", "18%", "17%", "19%", "16%"]),
+   mode="mirror", chunk=4, widths=["30%", "18%", "17%", "19%", "16%"]),
 
  SEC("Typical Reference Values (mIU/mL)", "القيم المرجعية الاعتيادية (`mIU/mL`)"),
  T([["Group", "المجموعة"], ["FSH", "`FSH`"], ["LH", "`LH`"]],
@@ -69,7 +70,7 @@ blocks = [
     [["Women, follicular", "النساء، الطور الجريبي"], "3.5 - 12.5", "2.4 - 12.6"],
     [["Women, mid-cycle", "النساء، منتصف الدورة"], "4.7 - 21.5", "14 - 95.6"],
     [["Women, luteal", "النساء، الطور الأصفري"], "1.7 - 7.7", "1.0 - 11.4"],
-    [["Postmenopausal women", "النساء بعد انقطاع الطمث"], "25.8 - 134.8", "7.7 - 58.5"]], chunk=5, widths=["44%", "28%", "28%"]),
+    [["Postmenopausal women", "النساء بعد انقطاع الطمث"], "25.8 - 134.8", "7.7 - 58.5"]], mode="col", chunk=5, widths=["32%", "20%", "20%", "28%"]),
  N("Ranges vary with method and kit. Always use the reference range given by your own laboratory.",
    "تختلف المدَيات باختلاف الطريقة والعُدّة (`kit`). استخدم دائمًا المدى المرجعي الذي يعتمده مختبرك."),
 
@@ -91,7 +92,7 @@ blocks = [
      ["Constitutional delay or hypogonadotropic cause", "تأخّر دستوري أو سبب ناجم عن نقص الموجِّهات"]],
     [["Male infertility", "العقم عند الذكور"], ["High if testicular damage", "مرتفع إذا وُجد تلف خصوي"], ["Normal or high", "طبيعي أو مرتفع"],
      ["Testosterone normal or low", "التستوستيرون طبيعي أو منخفض"], ["High FSH suggests spermatogenic failure", "يشير ارتفاع `FSH` إلى فشل تكوين النطف"]]],
-   chunk=3, widths=["30%", "14%", "17%", "16%", "23%"]),
+   mode="mirror", chunk=3, widths=["30%", "14%", "17%", "16%", "23%"]),
 
  SEC("Practical: LH or FSH by ELISA", "العملي: قياس `LH` أو `FSH` بطريقة إليزا"),
  C(["**Principle:** solid-phase sandwich ELISA.",
