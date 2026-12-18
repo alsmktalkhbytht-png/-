@@ -1,0 +1,933 @@
+{
+ "meta": {
+  "subject_en": "Clinical Enzymology",
+  "subject_ar": "الإنزيمات السريرية",
+  "short_ar": "انزيمات سريرية",
+  "instructor": "د. بارق و د. هشام",
+  "unit_en": "Principles",
+  "unit_ar": "البرنسبلات",
+  "unit_label": "PRIN",
+  "unit_no": "3+4",
+  "title_en": "Principles of AST, ALT and ALP Assays",
+  "title_ar": "مبادئ الفحوص الإنزيمية الثلاثة",
+  "kind": "Laboratories — عملي",
+  "stage": "The fourth stage — الرابعة",
+  "file_name": "BIOS - انزيمات سريرية عملي - البرنسبلات الثلاثة وأسئلتها",
+  "merge_questions": true
+ },
+ "blocks": [
+  {
+   "t": "note",
+   "en": [
+    "This sheet collects the three **Principle** paragraphs of the practical course — **AST**, **ALT** and **ALP** — and the five multiple-choice questions photographed from the question sheet.",
+    "The English of every principle and every question is kept **exactly** as it is written in the original paper, spelling slips included; each slip is flagged in a BIOS note instead of being silently corrected."
+   ],
+   "ar": [
+    "هذه الورقة تجمع فقرات **البرنسبل** الثلاث في العملي — `AST` و `ALT` و `ALP` — وخمسة أسئلة اختيار مصوّرة من ورقة الأسئلة.",
+    "النص الإنكليزي لكل برنسبل ولكل سؤال **مثل ما هو** في الورقة الأصلية، بأخطائه الإملائية؛ وكل خطأ مؤشَّر في ملاحظة BIOS بدل تصحيحه بصمت."
+   ],
+   "label": [
+    "What is in here",
+    "محتوى الورقة"
+   ]
+  },
+  {
+   "t": "note",
+   "en": [
+    "Every reference value and every clinical cause in this sheet is checked against the doctor's own tables in the **Lab 3 (ALP)** and **Lab 4 (LFT)** material, not against an outside textbook."
+   ],
+   "ar": [
+    "كل قيمة مرجعية وكل سبب سريري في هذه الورقة مطابَق على جداول الدكتور نفسه في مادة **العملي 3 (`ALP`)** و **العملي 4 (`LFT`)**، لا على كتاب خارجي."
+   ],
+   "label": [
+    "Where the answers come from",
+    "مصدر الأجوبة"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "The AST Principle",
+   "ar": "برنسبل AST"
+  },
+  {
+   "t": "card",
+   "en": "**Principle** — Kinetic determination of Aspartate Aminotrasferase (AST) based upon the following reaction.",
+   "ar": "**البرنسبل** — تقدير حركي لإنزيم ناقلة أمين الأسبارتات `(AST)` اعتمادًا على التفاعل التالي."
+  },
+  {
+   "t": "flow",
+   "steps": [
+    {
+     "en": "L-Asparate + alpha-ketoglutarate",
+     "ar": "الأسبارتات + ألفا-كيتوغلوتارات"
+    },
+    {
+     "en": "Oxaloacetate + L-Glutamate",
+     "ar": "أوكسالوأسيتات + غلوتامات"
+    }
+   ],
+   "en": "The reaction as written in the sheet — AST sits on the arrow",
+   "ar": "التفاعل كما كُتب في الورقة — و `AST` على السهم"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "**AST** transfers the amino group from **L-aspartate** onto **alpha-ketoglutarate**; the products are **oxaloacetate** and **L-glutamate**.",
+    "The reaction needs the coenzyme **pyridoxine phosphate**, a vitamin **B6** derivative.",
+    "Oxaloacetate cannot be read directly, so a second **indicator reaction** is coupled to it."
+   ],
+   "list_ar": [
+    "إنزيم `AST` ينقل مجموعة الأمين من **الأسبارتات** إلى **الألفا-كيتوغلوتارات**، فينتج **الأوكسالوأسيتات** و **الغلوتامات**.",
+    "يحتاج التفاعل المرافق الإنزيمي **فوسفات البيريدوكسين**، وهو مشتقّ من فيتامين `B6`.",
+    "الأوكسالوأسيتات لا يمكن قراءته مباشرة، لذلك يُقرَن به **تفاعل دليلي** ثانٍ."
+   ]
+  },
+  {
+   "t": "flow",
+   "steps": [
+    {
+     "en": "Oxaloacetate + NADH + H⁺",
+     "ar": "أوكسالوأسيتات + `NADH` + `H⁺`"
+    },
+    {
+     "en": "L-malate + NAD⁺",
+     "ar": "مالات + `NAD⁺`"
+    }
+   ],
+   "en": "The indicator (second) reaction — MDH sits on the arrow",
+   "ar": "التفاعل الدليلي الثاني — و `MDH` على السهم",
+   "tail_en": "**MDH = Malate dehydrogenase.** NADH is consumed, so the absorbance **falls** at **340 nm**; the rate of the fall per minute is proportional to AST activity.",
+   "tail_ar": "`MDH` هي **نازعة هيدروجين المالات**. يُستهلك `NADH` فتـ**نخفض** الامتصاصية عند `340 nm`، ومعدّل الانخفاض في الدقيقة يتناسب طرديًا مع فعالية `AST`."
+  },
+  {
+   "t": "note",
+   "en": [
+    "The sheet writes **“Asparate”** and **“Aminotrasferase”**; the correct spellings are **Aspartate** and **Aminotransferase**.",
+    "**MDH** is written under the arrow, not above it, because it drives the *second* reaction, not the one being measured."
+   ],
+   "ar": [
+    "الورقة كاتبة **“Asparate”** و **“Aminotrasferase”**، والصحيح `Aspartate` و `Aminotransferase`.",
+    "`MDH` مكتوبة **تحت** السهم لا فوقه، لأنها تحرّك التفاعل **الثاني** لا التفاعل المقيس."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة BIOS"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "The ALT Principle",
+   "ar": "برنسبل ALT"
+  },
+  {
+   "t": "card",
+   "en": "**Principle** — Kinetic determination of Alanine Aminotransferase (ALT) according to the following reaction.",
+   "ar": "**البرنسبل** — تقدير حركي لإنزيم ناقلة أمين الألانين `(ALT)` وفقًا للتفاعل التالي."
+  },
+  {
+   "t": "flow",
+   "steps": [
+    {
+     "en": "L-Alanine + alpha-ketoglutarate",
+     "ar": "الألانين + ألفا-كيتوغلوتارات"
+    },
+    {
+     "en": "Pyruvate + L-Glutamate",
+     "ar": "بيروفات + غلوتامات"
+    }
+   ],
+   "en": "The reaction as written in the sheet — ALT sits on the arrow",
+   "ar": "التفاعل كما كُتب في الورقة — و `ALT` على السهم"
+  },
+  {
+   "t": "flow",
+   "steps": [
+    {
+     "en": "Pyruvate + NADH + H⁺",
+     "ar": "بيروفات + `NADH` + `H⁺`"
+    },
+    {
+     "en": "L-lactate + NAD⁺",
+     "ar": "لاكتات + `NAD⁺`"
+    }
+   ],
+   "en": "The indicator (second) reaction — LDH sits on the arrow",
+   "ar": "التفاعل الدليلي الثاني — و `LDH` على السهم",
+   "tail_en": "**LDH = Lactate dehydrogenase.** Again NADH is consumed and the absorbance **falls** at **340 nm**.",
+   "tail_ar": "`LDH` هي **نازعة هيدروجين اللاكتات**. هنا أيضًا يُستهلك `NADH` فتـ**نخفض** الامتصاصية عند `340 nm`."
+  },
+  {
+   "t": "note",
+   "en": [
+    "The two transaminase principles differ in **three words only**: the amino-acid substrate (aspartate vs alanine), the keto product (oxaloacetate vs pyruvate), and the indicator enzyme (MDH vs LDH).",
+    "**alpha-ketoglutarate** and **L-glutamate** are shared by both — that is where the examiner sets the trap."
+   ],
+   "ar": [
+    "البرنسبلان يختلفان في **ثلاث كلمات فقط**: الحامض الأميني (أسبارتات مقابل ألانين)، والناتج الكيتوني (أوكسالوأسيتات مقابل بيروفات)، والإنزيم الدليلي (`MDH` مقابل `LDH`).",
+    "أما **الألفا-كيتوغلوتارات** و **الغلوتامات** فمشتركان بين الاثنين — وهنا يضع الممتحِن الفخ."
+   ],
+   "label": [
+    "The trap",
+    "موضع الفخ"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "The ALP Principle",
+   "ar": "برنسبل ALP"
+  },
+  {
+   "t": "card",
+   "en": "**The principle:** p-Nitrophenylphosphate + H2O → phosphate + p-Nitrophenol",
+   "ar": "**البرنسبل:** فوسفات بارا-نيتروفينيل + ماء ← فوسفات + بارا-نيتروفينول"
+  },
+  {
+   "t": "flow",
+   "steps": [
+    {
+     "en": "p-Nitrophenylphosphate + H₂O",
+     "ar": "فوسفات بارا-نيتروفينيل + ماء"
+    },
+    {
+     "en": "phosphate + p-Nitrophenol",
+     "ar": "فوسفات + بارا-نيتروفينول"
+    }
+   ],
+   "en": "The same reaction — ALP itself sits on the arrow",
+   "ar": "التفاعل نفسه — و `ALP` نفسه على السهم",
+   "tail_en": "**p-Nitrophenol is yellow** in the alkaline medium. Here the absorbance **rises**, and it is read at **405 nm**; the rate of the rise per minute is proportional to ALP activity.",
+   "tail_ar": "**بارا-نيتروفينول أصفر اللون** في الوسط القاعدي. هنا الامتصاصية **ترتفع**، وتُقرأ عند `405 nm`، ومعدّل الارتفاع في الدقيقة يتناسب طرديًا مع فعالية `ALP`."
+  },
+  {
+   "t": "note",
+   "en": [
+    "The enzyme is not written above the arrow in the sheet, but it is **ALP** itself — the substrate **p-nitrophenylphosphate** is split by the enzyme being measured, so no second enzyme is needed.",
+    "Do not swap them: **p-nitrophenylphosphate** is the *substrate*, **p-nitrophenol** is the *coloured product*."
+   ],
+   "ar": [
+    "الإنزيم غير مكتوب فوق السهم في الورقة، لكنه `ALP` نفسه — فالمادة الأساس **فوسفات بارا-نيتروفينيل** يشطرها الإنزيم المقيس نفسه، فلا حاجة لإنزيم ثانٍ.",
+    "لا تعكسهما: **فوسفات بارا-نيتروفينيل** هو **المادة الأساس**، و **بارا-نيتروفينول** هو **الناتج الملوّن**."
+   ],
+   "label": [
+    "BIOS note",
+    "ملاحظة BIOS"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Telling the Three Apart",
+   "ar": "التفريق بين الثلاثة"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Assay",
+     "الفحص"
+    ],
+    [
+     "Substrate",
+     "المادة الأساس"
+    ],
+    [
+     "Product measured",
+     "الناتج المقيس"
+    ],
+    [
+     "Indicator enzyme",
+     "الإنزيم الدليلي"
+    ],
+    [
+     "Reading",
+     "القراءة"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "**AST**",
+      ""
+     ],
+     [
+      "L-Aspartate",
+      "الأسبارتات"
+     ],
+     [
+      "Oxaloacetate",
+      "أوكسالوأسيتات"
+     ],
+     [
+      "MDH",
+      "نازعة هيدروجين المالات"
+     ],
+     [
+      "340 nm, falling",
+      "`340 nm` انخفاض"
+     ]
+    ],
+    [
+     [
+      "**ALT**",
+      ""
+     ],
+     [
+      "L-Alanine",
+      "الألانين"
+     ],
+     [
+      "Pyruvate",
+      "بيروفات"
+     ],
+     [
+      "LDH",
+      "نازعة هيدروجين اللاكتات"
+     ],
+     [
+      "340 nm, falling",
+      "`340 nm` انخفاض"
+     ]
+    ],
+    [
+     [
+      "**ALP**",
+      ""
+     ],
+     [
+      "p-Nitrophenylphosphate",
+      "فوسفات بارا-نيتروفينيل"
+     ],
+     [
+      "p-Nitrophenol",
+      "بارا-نيتروفينول"
+     ],
+     [
+      "none",
+      "لا يوجد"
+     ],
+     [
+      "405 nm, rising",
+      "`405 nm` ارتفاع"
+     ]
+    ]
+   ],
+   "key_cols": [
+    0
+   ],
+   "widths": [
+    12,
+    24,
+    20,
+    22,
+    22
+   ]
+  },
+  {
+   "t": "note",
+   "en": [
+    "**AST and ALT consume NADH** → the reading goes **down** at 340 nm.",
+    "**ALP builds a yellow colour** → the reading goes **up** at 405 nm.",
+    "Both transaminases are **transferases (class 2)**, not oxidoreductases — their *indicator* enzymes MDH and LDH are the oxidoreductases."
+   ],
+   "ar": [
+    "`AST` و `ALT` **يستهلكان `NADH`** ← القراءة **تنزل** عند `340 nm`.",
+    "`ALP` **يبني لونًا أصفر** ← القراءة **تصعد** عند `405 nm`.",
+    "ناقلتا الأمين كلتاهما من **الترانسفيريزات (الصنف 2)** لا من الأوكسيدوريدكتيزات — أما إنزيماهما **الدليليان** `MDH` و `LDH` فهما الأوكسيدوريدكتيزان."
+   ],
+   "label": [
+    "In short",
+    "باختصار"
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**One line to memorise for each assay.** If nothing else is remembered, these three sentences answer almost every principle question.",
+   "ar": "**سطر واحد يُحفَظ لكل فحص.** إذا لم يُحفَظ شيء غيرها، فهذه الجمل الثلاث تجيب عن أغلب أسئلة البرنسبل.",
+   "list_en": [
+    "**AST:** aspartate + alpha-ketoglutarate → oxaloacetate + glutamate; **MDH** on the second arrow; NADH falls at **340 nm**.",
+    "**ALT:** alanine + alpha-ketoglutarate → pyruvate + glutamate; **LDH** on the second arrow; NADH falls at **340 nm**.",
+    "**ALP:** p-nitrophenylphosphate + water → phosphate + p-nitrophenol; **no second enzyme**; yellow colour rises at **405 nm**."
+   ],
+   "list_ar": [
+    "`AST`: أسبارتات + ألفا-كيتوغلوتارات ← أوكسالوأسيتات + غلوتامات؛ و `MDH` على السهم الثاني؛ و `NADH` ينخفض عند `340 nm`.",
+    "`ALT`: ألانين + ألفا-كيتوغلوتارات ← بيروفات + غلوتامات؛ و `LDH` على السهم الثاني؛ و `NADH` ينخفض عند `340 nm`.",
+    "`ALP`: فوسفات بارا-نيتروفينيل + ماء ← فوسفات + بارا-نيتروفينول؛ **بلا إنزيم ثانٍ**؛ واللون الأصفر يرتفع عند `405 nm`."
+   ]
+  },
+  {
+   "t": "note",
+   "en": [
+    "A principle is almost never asked as “write it out”. It is cut into small multiple-choice questions, and there are only about six shapes:",
+    "the **indicator enzyme** (MDH or LDH); the **products** of the first reaction; the **shared substrate** of AST and ALT; the **coenzyme** consumed (NADH) or required (vitamin B6); the **wavelength** and whether the reading rises or falls; and the **substrate versus the coloured product** in ALP.",
+    "Every one of those six shapes is worked through in the question part that follows."
+   ],
+   "ar": [
+    "البرنسبل لا يأتي تقريبًا بصيغة «اكتبه». يُقطَّع إلى أسئلة اختيار صغيرة، وأشكالها ستة لا أكثر:",
+    "**الإنزيم الدليلي** (`MDH` أو `LDH`)؛ و **نواتج** التفاعل الأول؛ و **المادة المشتركة** بين `AST` و `ALT`؛ و **المرافق الإنزيمي** المستهلَك (`NADH`) أو المطلوب (فيتامين `B6`)؛ و **طول الموجة** وهل القراءة ترتفع أم تنخفض؛ و **المادة الأساس مقابل الناتج الملوّن** في `ALP`.",
+    "وكل شكل من هذه الأشكال الستة مشروح في قسم الأسئلة التالي."
+   ],
+   "label": [
+    "How it is examined",
+    "كيف يُسأل عنه"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Term",
+     "المصطلح"
+    ],
+    "الترجمات العربية المستعملة"
+   ],
+   "rows": [
+    [
+     "**Aspartate aminotransferase (AST / GOT)**",
+     "ناقلة أمين الأسبارتات"
+    ],
+    [
+     "**Alanine aminotransferase (ALT / GPT)**",
+     "ناقلة أمين الألانين"
+    ],
+    [
+     "**Malate dehydrogenase (MDH)**",
+     "نازعة هيدروجين المالات"
+    ],
+    [
+     "**Lactate dehydrogenase (LDH)**",
+     "نازعة هيدروجين اللاكتات"
+    ],
+    [
+     "**Indicator (coupling) reaction**",
+     "التفاعل الدليلي / التفاعل المقرون"
+    ]
+   ],
+   "ar_cols": [
+    1
+   ],
+   "widths": [
+    40,
+    60
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Term",
+     "المصطلح"
+    ],
+    "الترجمات العربية المستعملة"
+   ],
+   "rows": [
+    [
+     "**Kinetic determination**",
+     "التقدير الحركي / القياس الكينيتيكي"
+    ],
+    [
+     "**Absorbance**",
+     "الامتصاصية / الامتصاص"
+    ],
+    [
+     "**p-Nitrophenylphosphate**",
+     "فوسفات بارا-نيتروفينيل"
+    ],
+    [
+     "**p-Nitrophenol**",
+     "بارا-نيتروفينول"
+    ],
+    [
+     "**Pyridoxine phosphate**",
+     "فوسفات البيريدوكسين (مشتقّ فيتامين B6)"
+    ]
+   ],
+   "ar_cols": [
+    1
+   ],
+   "widths": [
+    40,
+    60
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Term",
+     "المصطلح"
+    ],
+    "الترجمات العربية المستعملة"
+   ],
+   "rows": [
+    [
+     "**Transaminase / aminotransferase**",
+     "ناقلة أمين / إنزيم ناقل لمجموعة الأمين"
+    ],
+    [
+     "**Coenzyme / cofactor**",
+     "المرافق الإنزيمي / العامل المرافق"
+    ],
+    [
+     "**Substrate**",
+     "المادة الأساس / ركيزة التفاعل"
+    ],
+    [
+     "**Reference value / normal range**",
+     "القيمة المرجعية / المدى الطبيعي"
+    ],
+    [
+     "**Osteoblasts**",
+     "بانيات العظم / الخلايا العظمية البانية"
+    ]
+   ],
+   "ar_cols": [
+    1
+   ],
+   "widths": [
+    40,
+    60
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Term",
+     "المصطلح"
+    ],
+    "الترجمات العربية المستعملة"
+   ],
+   "rows": [
+    [
+     "**Myocardial infarction (MI)**",
+     "احتشاء عضلة القلب / الجلطة القلبية"
+    ],
+    [
+     "**Alcoholic cirrhosis**",
+     "تشمّع الكبد الكحولي / تليّف الكبد الكحولي"
+    ],
+    [
+     "**Oxidoreductases**",
+     "الأوكسيدوريدكتيزات / المؤكسدات المختزلات"
+    ],
+    [
+     "**Transferases**",
+     "الترانسفيريزات / الناقلات"
+    ],
+    [
+     "**Hydrolases**",
+     "الهيدروليزات / المحلّلات المائية"
+    ]
+   ],
+   "ar_cols": [
+    1
+   ],
+   "widths": [
+    40,
+    60
+   ]
+  }
+ ],
+ "questions": {
+  "title_en": "Principles of AST, ALT and ALP — Questions",
+  "title_ar": "مبادئ الفحوص الإنزيمية الثلاثة — الأسئلة",
+  "answers_inline": true,
+  "mcq": [
+   {
+    "topic_en": "The five questions from the exam sheet",
+    "topic_ar": "الأسئلة الخمسة من ورقة الأسئلة"
+   },
+   {
+    "en": "Normal range of ALT in male's adult:",
+    "ar": "المدى الطبيعي لإنزيم `ALT` عند الذكر البالغ:",
+    "options": [
+     [
+      "10-50U\\L",
+      "`10-50` وحدة/لتر"
+     ],
+     [
+      "10-40U\\L",
+      "`10-40` وحدة/لتر"
+     ],
+     [
+      "10-35U\\L",
+      "`10-35` وحدة/لتر"
+     ],
+     [
+      "10-60U\\L",
+      "`10-60` وحدة/لتر"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "جدول الدكتور في `LFT`: الذكور البالغون `10–40 U/L`، والإناث `7–35 U/L`، وحديثو الولادة `13–45 U/L`. فالخيار `C` هو قيمة **الإناث** ووُضع فخًّا."
+   },
+   {
+    "en": "Increase AST level are found:",
+    "ar": "ارتفاع مستوى `AST` يوجد في:",
+    "options": [
+     [
+      "alcoholic cirrhosis",
+      "تشمّع الكبد الكحولي"
+     ],
+     [
+      "obesity",
+      "السمنة"
+     ],
+     [
+      "MI",
+      "احتشاء عضلة القلب"
+     ],
+     [
+      "pancreatitis",
+      "التهاب البنكرياس"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "قائمة الدكتور لارتفاع `AST` تبدأ بـ **احتشاء العضلة القلبية**، ثم أمراض الكبد (التهاب الكبد الحاد والمزمن **والكحولي**)، وقصور الدرقية، ورضّ العضلة الهيكلية، وفقر الدم الانحلالي. أما **تشمّع الكبد الكحولي** و **السمنة** فمذكوران في قائمة ارتفاع `ALT` لا `AST`، والتهاب البنكرياس فحصه أميليز ولايبيز."
+   },
+   {
+    "en": "Normal range of ALP in male's 9 year:",
+    "ar": "المدى الطبيعي لإنزيم `ALP` عند ذكر عمره 9 سنوات:",
+    "options": [
+     [
+      "<350 U\\L",
+      "أقل من `350` وحدة/لتر"
+     ],
+     [
+      "500 U\\L",
+      "`500` وحدة/لتر"
+     ],
+     [
+      ">350 U\\L",
+      "أكثر من `350` وحدة/لتر"
+     ],
+     [
+      "<450 U\\L",
+      "أقل من `450` وحدة/لتر"
+     ]
+    ],
+    "answer": "a",
+    "note_ar": "جدول الدكتور: الذكور `1–12` سنة **أقل من 350**، و `12–14` سنة أقل من `500`، وفوق `20` سنة `25–100`. وعمر 9 سنوات يقع داخل الفئة الأولى. وقيمة الطفل عالية طبيعيًا بسبب نشاط **بانيات العظم** أثناء النمو، لا بسبب مرض. والخيار `C` هو عكس الإشارة ووُضع فخًّا."
+   },
+   {
+    "en": "Facter effecting enzyme activity:",
+    "ar": "العوامل المؤثرة في فعالية الإنزيم:",
+    "options": [
+     [
+      "temperature",
+      "درجة الحرارة"
+     ],
+     [
+      "PH",
+      "الأس الهيدروجيني"
+     ],
+     [
+      "A and B",
+      "أ و ب"
+     ],
+     [
+      "all above",
+      "كل ما ذُكر"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "العوامل الأربعة في ملاحظات الدكتور: **تركيز الإنزيم، وتركيز المادة الأساس، ودرجة الحرارة، والأس الهيدروجيني** — والمطروح هنا اثنان منها فقط، فالجواب الدقيق هو `A and B`. والخيار `D` موضوع لصيد من يختار «كل ما ذُكر» تلقائيًا، وهو غير منطقي لأنه يشمل الخيار `C` نفسه."
+   },
+   {
+    "en": "Classification of enzyme reaction catalyzed transfer of hydrogen and oxygen:",
+    "ar": "صنف الإنزيمات التي تحفّز نقل الهيدروجين والأوكسجين:",
+    "options": [
+     [
+      "lyases",
+      "الليازات"
+     ],
+     [
+      "ligases",
+      "الليغيزات"
+     ],
+     [
+      "oxudoreductases",
+      "الأوكسيدوريدكتيزات"
+     ],
+     [
+      "isomerases",
+      "الأيزوميريزات"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "الأصناف الستة بالترتيب: 1 **أوكسيدوريدكتيزات**، 2 ترانسفيريزات، 3 هيدروليزات، 4 ليازات، 5 أيزوميريزات، 6 ليغيزات. والصنف الأول هو الذي ينقل الإلكترونات وذرات الهيدروجين. وانتبه: `AST` و `ALT` ليسا منه بل من **الترانسفيريزات**."
+   },
+   {
+    "topic_en": "How the principle itself is examined",
+    "topic_ar": "كيف يأتي البرنسبل نفسه كسؤال"
+   },
+   {
+    "en": "The indicator (second) enzyme used in the kinetic determination of AST is:",
+    "ar": "الإنزيم الدليلي المستعمل في التقدير الحركي لـ `AST` هو:",
+    "options": [
+     [
+      "LDH",
+      "نازعة هيدروجين اللاكتات"
+     ],
+     [
+      "MDH",
+      "نازعة هيدروجين المالات"
+     ],
+     [
+      "ALP",
+      "الفوسفاتيز القاعدي"
+     ],
+     [
+      "ALT",
+      "ناقلة أمين الألانين"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "`MDH` تحوّل الأوكسالوأسيتات إلى مالات. ونفس السؤال عن `ALT` جوابه `LDH`."
+   },
+   {
+    "en": "L-Aspartate + alpha-ketoglutarate, in the presence of AST, give:",
+    "ar": "الأسبارتات مع الألفا-كيتوغلوتارات بوجود `AST` يعطيان:",
+    "options": [
+     [
+      "Pyruvate + L-Glutamate",
+      "بيروفات + غلوتامات"
+     ],
+     [
+      "Oxaloacetate + L-Glutamate",
+      "أوكسالوأسيتات + غلوتامات"
+     ],
+     [
+      "L-malate + NAD⁺",
+      "مالات + `NAD⁺`"
+     ],
+     [
+      "L-lactate + NAD⁺",
+      "لاكتات + `NAD⁺`"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "الخيار `A` هو ناتج تفاعل `ALT`، والخياران `C` و `D` نواتج التفاعلات الدليلية — ثلاثة فخاخ في سؤال واحد."
+   },
+   {
+    "en": "The common substrate shared by both the AST and the ALT reactions is:",
+    "ar": "المادة الأساس المشتركة بين تفاعلي `AST` و `ALT` هي:",
+    "options": [
+     [
+      "L-Alanine",
+      "الألانين"
+     ],
+     [
+      "L-Aspartate",
+      "الأسبارتات"
+     ],
+     [
+      "alpha-ketoglutarate",
+      "ألفا-كيتوغلوتارات"
+     ],
+     [
+      "Pyruvate",
+      "بيروفات"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "الألفا-كيتوغلوتارات مشتركة بين التفاعلين، والناتج المشترك بينهما هو **الغلوتامات**."
+   },
+   {
+    "en": "The coenzyme consumed in the indicator reactions of both AST and ALT is:",
+    "ar": "المرافق الإنزيمي المستهلَك في التفاعلين الدليليين لـ `AST` و `ALT` هو:",
+    "options": [
+     [
+      "NAD⁺",
+      "NAD⁺"
+     ],
+     [
+      "NADH",
+      "NADH"
+     ],
+     [
+      "FAD",
+      "FAD"
+     ],
+     [
+      "ATP",
+      "ATP"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "يُستهلك `NADH` ويتحوّل إلى `NAD⁺`، ولهذا تنخفض الامتصاصية."
+   },
+   {
+    "en": "AST and ALT activities are measured by the rate of decrease in absorbance at:",
+    "ar": "تُقاس فعالية `AST` و `ALT` بمعدّل انخفاض الامتصاصية عند:",
+    "options": [
+     [
+      "340 nm",
+      "`340` نانومتر"
+     ],
+     [
+      "405 nm",
+      "`405` نانومتر"
+     ],
+     [
+      "505 nm",
+      "`505` نانومتر"
+     ],
+     [
+      "546 nm",
+      "`546` نانومتر"
+     ]
+    ],
+    "answer": "a",
+    "note_ar": "`340 nm` هو طول موجة `NADH`. والخيار `B` هو طول موجة `ALP` ووُضع فخًّا."
+   },
+   {
+    "en": "In the ALP assay the increase in absorbance is measured at:",
+    "ar": "في فحص `ALP` تُقاس زيادة الامتصاصية عند:",
+    "options": [
+     [
+      "340 nm",
+      "`340` نانومتر"
+     ],
+     [
+      "405 nm",
+      "`405` نانومتر"
+     ],
+     [
+      "540 nm",
+      "`540` نانومتر"
+     ],
+     [
+      "600 nm",
+      "`600` نانومتر"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "اللون الأصفر لـ **بارا-نيتروفينول** يُقرأ عند `405 nm`، والقراءة هنا **تزداد** لا تنقص."
+   },
+   {
+    "en": "The substrate used in the determination of ALP is:",
+    "ar": "المادة الأساس المستعملة في تقدير `ALP` هي:",
+    "options": [
+     [
+      "p-Nitrophenol",
+      "بارا-نيتروفينول"
+     ],
+     [
+      "p-Nitrophenylphosphate",
+      "فوسفات بارا-نيتروفينيل"
+     ],
+     [
+      "alpha-ketoglutarate",
+      "ألفا-كيتوغلوتارات"
+     ],
+     [
+      "NADH",
+      "NADH"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "المادة الأساس هي **فوسفات بارا-نيتروفينيل**، والناتج الملوّن المقيس هو **بارا-نيتروفينول** — والسؤال يُقلب بينهما كثيرًا."
+   },
+   {
+    "en": "The coenzyme required by the AST reaction is:",
+    "ar": "المرافق الإنزيمي الذي يحتاجه تفاعل `AST` هو:",
+    "options": [
+     [
+      "Ascorbic acid (vitamin C)",
+      "حامض الأسكوربيك (فيتامين `C`)"
+     ],
+     [
+      "Thiamine (vitamin B1)",
+      "الثيامين (فيتامين `B1`)"
+     ],
+     [
+      "Pyridoxine phosphate (a vitamin B6 derivative)",
+      "فوسفات البيريدوكسين (مشتقّ فيتامين `B6`)"
+     ],
+     [
+      "Biotin (vitamin B7)",
+      "البيوتين (فيتامين `B7`)"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "كل ناقلات الأمين تحتاج مشتقّ فيتامين `B6` مرافقًا إنزيميًا."
+   },
+   {
+    "en": "AST and ALT belong to which major class of enzymes?",
+    "ar": "إلى أي صنف رئيس من الإنزيمات ينتمي `AST` و `ALT`؟",
+    "options": [
+     [
+      "Oxidoreductases (class 1)",
+      "الأوكسيدوريدكتيزات (الصنف `1`)"
+     ],
+     [
+      "Transferases (class 2)",
+      "الترانسفيريزات (الصنف `2`)"
+     ],
+     [
+      "Hydrolases (class 3)",
+      "الهيدروليزات (الصنف `3`)"
+     ],
+     [
+      "Ligases (class 6)",
+      "الليغيزات (الصنف `6`)"
+     ]
+    ],
+    "answer": "b",
+    "note_ar": "ناقلات الأمين تنقل مجموعة أمين، فهي من **الترانسفيريزات**، التحت-صنف `2.6.1`. أما `MDH` و `LDH` فمن الأوكسيدوريدكتيزات."
+   },
+   {
+    "en": "Which class does ALP belong to?",
+    "ar": "إلى أي صنف ينتمي `ALP`؟",
+    "options": [
+     [
+      "Oxidoreductases",
+      "الأوكسيدوريدكتيزات"
+     ],
+     [
+      "Transferases",
+      "الترانسفيريزات"
+     ],
+     [
+      "Hydrolases",
+      "الهيدروليزات"
+     ],
+     [
+      "Isomerases",
+      "الأيزوميريزات"
+     ]
+    ],
+    "answer": "c",
+    "note_ar": "`ALP` يشطر رابطة الفوسفات **بالماء** — والبرنسبل نفسه يذكر `H2O` — فهو من **الهيدروليزات** (الصنف 3)."
+   }
+  ],
+  "important": [
+   {
+    "en": "Write the principle of the AST assay, naming both reactions and the indicator enzyme.",
+    "ar": "اكتب برنسبل فحص `AST` مع تسمية التفاعلين والإنزيم الدليلي.",
+    "answer_en": "Kinetic determination of aspartate aminotransferase. L-aspartate + alpha-ketoglutarate are converted by AST to oxaloacetate + L-glutamate; then oxaloacetate + NADH + H⁺ are converted by malate dehydrogenase (MDH) to L-malate + NAD⁺. The consumption of NADH is followed as a fall in absorbance at 340 nm, and the rate of that fall per minute is proportional to AST activity.",
+    "answer_ar": "تقدير حركي لناقلة أمين الأسبارتات. الأسبارتات + ألفا-كيتوغلوتارات يتحوّلان بـ `AST` إلى أوكسالوأسيتات + غلوتامات؛ ثم يتحوّل الأوكسالوأسيتات + `NADH` + `H⁺` بـ **نازعة هيدروجين المالات** `(MDH)` إلى مالات + `NAD⁺`. ويُتابَع استهلاك `NADH` بوصفه انخفاضًا في الامتصاصية عند `340 nm`، ومعدّل هذا الانخفاض في الدقيقة يتناسب طرديًا مع فعالية `AST`."
+   },
+   {
+    "en": "Write the principle of the ALT assay and state the one difference from the AST principle.",
+    "ar": "اكتب برنسبل فحص `ALT` واذكر الفرق الوحيد عن برنسبل `AST`.",
+    "answer_en": "Kinetic determination of alanine aminotransferase. L-alanine + alpha-ketoglutarate are converted by ALT to pyruvate + L-glutamate; then pyruvate + NADH + H⁺ are converted by lactate dehydrogenase (LDH) to L-lactate + NAD⁺. The difference is the substrate, the keto product and the indicator enzyme — alanine, pyruvate and LDH instead of aspartate, oxaloacetate and MDH. The wavelength and the direction of the reading are identical.",
+    "answer_ar": "تقدير حركي لناقلة أمين الألانين. الألانين + ألفا-كيتوغلوتارات يتحوّلان بـ `ALT` إلى بيروفات + غلوتامات؛ ثم يتحوّل البيروفات + `NADH` + `H⁺` بـ **نازعة هيدروجين اللاكتات** `(LDH)` إلى لاكتات + `NAD⁺`. والفرق هو المادة الأساس والناتج الكيتوني والإنزيم الدليلي — ألانين وبيروفات و `LDH` بدل أسبارتات وأوكسالوأسيتات و `MDH`. أما طول الموجة واتجاه القراءة فمتطابقان."
+   },
+   {
+    "en": "Write the principle of the ALP assay and explain how the result is read.",
+    "ar": "اكتب برنسبل فحص `ALP` واشرح كيف تُقرأ النتيجة.",
+    "answer_en": "p-Nitrophenylphosphate + H2O are split to phosphate + p-nitrophenol. p-Nitrophenol is yellow in the alkaline medium, so the absorbance rises; it is read at 405 nm, and the rate of the rise per minute is proportional to ALP activity. No second enzyme is needed, because the enzyme being measured acts on the substrate directly.",
+    "answer_ar": "فوسفات بارا-نيتروفينيل + ماء يُشطران إلى فوسفات + بارا-نيتروفينول. وبارا-نيتروفينول أصفر اللون في الوسط القاعدي، فترتفع الامتصاصية، وتُقرأ عند `405 nm`، ومعدّل الارتفاع في الدقيقة يتناسب طرديًا مع فعالية `ALP`. ولا حاجة إلى إنزيم ثانٍ، لأن الإنزيم المقيس يعمل على المادة الأساس مباشرة."
+   },
+   {
+    "en": "A boy of nine has an ALP of 300 U/L. Is this normal? Explain why.",
+    "ar": "طفل عمره تسع سنوات نتيجة `ALP` عنده `300 U/L`. هل هذه طبيعية؟ ولماذا؟",
+    "answer_en": "Yes. For males aged 1–12 years the normal ALP is less than 350 U/L, so 300 U/L is within range. The value is high compared with an adult (25–100 U/L) because the growing skeleton has active osteoblasts that release the enzyme; it reflects growth, not disease.",
+    "answer_ar": "نعم طبيعية. فالذكور من `1` إلى `12` سنة قيمتهم الطبيعية **أقل من** `350 U/L`، و `300` داخل المدى. وهي عالية مقارنة بالبالغ `(25–100 U/L)` لأن الهيكل العظمي النامي فيه **بانيات عظم** نشطة تُطلق الإنزيم؛ فالقيمة تعكس النمو لا المرض."
+   }
+  ]
+ }
+}
