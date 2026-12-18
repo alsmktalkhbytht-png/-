@@ -9,7 +9,7 @@ import html, json, os, re, subprocess, sys
 from pathlib import Path
 
 ENG = Path(__file__).resolve().parent
-BODY_MM = 240.0
+BODY_MM = 241.5
 
 THEMES = {
     "blush":   dict(dark="#3F2026", mid="#F2808F", light="#F9E9EF", sand="#CCB7B3", blush="#EEBCC2", line="#F4C3CA", onmid="#3F2026"),
@@ -230,14 +230,14 @@ body{font-family:Mada,sans-serif;color:var(--ink);-webkit-print-color-adjust:exa
 .sn{width:8.4mm;height:8.4mm;flex:none;border-radius:50%%;background:var(--mid);color:var(--dark);font-weight:800;font-size:8.6pt;display:flex;align-items:center;justify-content:center}
 .sb{flex:1;height:8.6mm;border-radius:4.3mm;background:var(--mid);display:flex;align-items:center;justify-content:space-between;padding:0 5mm;color:var(--dark);font-weight:800;font-size:10pt}
 .sb [dir=rtl]{font-size:10.6pt}
-.card{border:.3mm solid var(--line);border-radius:3mm;overflow:hidden;background:#fff;margin:0 0 3.2mm}
+.card{border:.3mm solid var(--line);border-radius:3mm;overflow:hidden;background:#fff;margin:0 0 2.8mm}
 .pr{position:relative}.pr + .pr{border-top:.3mm solid var(--line)}
 .c-en{position:relative;padding:2.2mm 5mm 2mm 13mm}
 .c-ar{position:relative;padding:1.4mm 13mm 1.6mm 5mm;background:var(--light);border-top:.3mm dashed var(--line)}
 .chip{position:absolute;left:4mm;top:3.3mm;font-size:6pt;font-weight:800;background:#f4eaec;color:#5b4a4e;border:.25mm solid #e6d6da;border-radius:1.2mm;padding:.5mm 1.5mm;line-height:1}
 .chip-ar{left:auto;right:4mm;top:3.1mm}
-.en{font-size:10.6pt;line-height:1.5;color:#2f2b2c}
-.ar{font-family:AmiriQ,serif;font-size:13.6pt;line-height:1.72;color:#1f1c1d;text-align:right}
+.en{font-size:10.6pt;line-height:1.42;color:#2f2b2c}
+.ar{font-family:AmiriQ,serif;font-size:13.6pt;line-height:1.62;color:#1f1c1d;text-align:right}
 b.t{font-weight:800;color:#1b1415;text-decoration:underline;text-decoration-color:var(--mid);text-decoration-thickness:.35mm;text-underline-offset:.9mm}
 .ar b.t{font-family:Mada;font-size:.84em}
 bdi.lt{unicode-bidi:isolate;font-family:Mada;font-size:.84em}
