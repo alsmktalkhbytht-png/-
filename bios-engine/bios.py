@@ -144,7 +144,7 @@ def q_text(i, q, lines=False, ans=False, show_q=False):
         return (f'<div class="card"><div class="c-en"><span class="chip">EN</span><span class="qnum">{i}</span>{head}'
                 f'{"".join(en(s) for s in sents(q["answer_en"]))}</div>'
                 f'<div class="c-ar"><span class="chip chip-ar">AR</span>{"".join(ar(s) for s in sents(q["answer_ar"]))}</div></div>')
-    ln = '<div class="lines"></div>' if lines else ""
+    ln = '<div class="lines"><i></i><i></i><i></i></div>' if lines else ""
     return (f'<div class="card"><div class="c-en"><span class="chip">EN</span><span class="qnum">{i}</span>{en(q["en"])}</div>'
             f'<div class="c-ar"><span class="chip chip-ar">AR</span>{ar(q["ar"])}</div>{ln}</div>')
 
@@ -164,7 +164,7 @@ def question_items(Q, M):
         out.append((sec("Exam Traps", "المقالب والأسئلة الخادعة"), True))
         out.append((b_note({"en": "Read each statement carefully; every one hides a small but important detail from the lecture.",
                             "ar": "اقرأ كل عبارة بعناية؛ كل واحدة تخفي تفصيلًا صغيرًا لكنه مهم من المحاضرة.",
-                            "label": ["Exam Alert", "تنبيه امتحاني"]}), False))
+                            "label": ["Exam Alert", "تنبيه امتحاني"]}), True))
         out += [(q_text(i, q), False) for i, q in enumerate(traps, 1)]
     if imp:
         out.append((sec("Important Questions", "أهم الأسئلة للمراجعة"), True))
@@ -274,7 +274,7 @@ table.ar-tb th{font-size:9pt}
 .c-ar.tfa{padding-bottom:9mm}
 .tfrow{position:absolute;left:4mm;bottom:1.8mm;display:flex;gap:2mm}
 .tfrow span{border:.3mm solid var(--mid);border-radius:3mm;padding:.3mm 3mm;font-size:8pt;font-weight:800;color:var(--dark);background:#fff}
-.lines{height:24mm;margin:1.5mm 5mm 2mm;background:repeating-linear-gradient(to bottom,transparent 0,transparent 7.7mm,#e1d3d6 7.7mm,#e1d3d6 8mm)}
+.lines{margin:1.5mm 5mm 2mm}.lines i{display:block;height:8mm;border-bottom:.3mm solid #d9c9cd}
 .akey{display:grid;grid-template-columns:repeat(8,1fr);gap:1.4mm;margin:0 0 3.6mm}
 .akey div{border:.3mm solid var(--line);border-radius:1.6mm;background:#fff;text-align:center;font-size:9.4pt;padding:1mm 0}
 .akey div b{color:var(--dark);margin-right:1mm}.akey div span{color:var(--dark);font-weight:800}
@@ -288,7 +288,7 @@ COVER_CSS = r"""
 .cv-logo img{width:92mm}
 .cv-s1{position:absolute;left:0;right:0;top:101mm;text-align:center;font-weight:800;font-size:19pt;color:var(--dark)}
 .cv-s2{position:absolute;left:0;right:0;top:114mm;text-align:center;font-weight:900;font-size:16pt;color:var(--dark)}
-.cv-badge{position:absolute;left:50%%;transform:translateX(-50%%);top:142mm;background:#ead9d9;color:var(--dark);font-weight:800;font-size:8.6pt;padding:1.1mm 6mm;border-radius:4mm;z-index:2;white-space:nowrap;box-shadow:0 .4mm 1mm rgba(0,0,0,.1)}
+.cv-badge{position:absolute;left:50%%;transform:translateX(-50%%);top:142mm;background:#ead9d9;color:var(--dark);font-weight:800;font-size:8.6pt;padding:1.1mm 6mm;border-radius:4mm;z-index:2;white-space:nowrap;border:.3mm solid #d9c4c4}
 .cv-box{position:absolute;left:30mm;right:30mm;top:147mm;height:38mm;background:var(--mid);border-radius:4mm;color:var(--dark);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2mm;padding:4mm 8mm 0;text-align:center}
 .cv-box .a{font-family:AmiriQ,serif;font-size:15pt;line-height:1.5}
 .cv-box .e{font-weight:800;font-size:8.8pt;line-height:1.3}
@@ -314,7 +314,9 @@ def make_logo(theme):
     alpha = ((1 - t) * 255).astype("uint8")
     h = THEMES[theme]["mid"].lstrip("#"); rgb = [int(h[i:i + 2], 16) for i in (0, 2, 4)]
     ink = np.dstack([np.full(t.shape, c, "uint8") for c in rgb] + [alpha])
-    Image.fromarray(ink, "RGBA").crop((90, 150, 810, 640)).save(out)
+    logo = Image.fromarray(ink, "RGBA").crop((90, 150, 810, 640))
+    bgh = THEMES[theme]["light"].lstrip("#"); bg = Image.new("RGBA", logo.size, tuple(int(bgh[i:i + 2], 16) for i in (0, 2, 4)) + (255,))
+    Image.alpha_composite(bg, logo).convert("RGB").save(out)
     return out
 
 
