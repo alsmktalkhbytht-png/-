@@ -1,0 +1,1269 @@
+{
+ "meta": {
+  "subject_en": "Clinical Biochemistry",
+  "subject_ar": "الكيمياء الحياتية السريرية",
+  "short_ar": "كيمياء حياتية سريرية",
+  "unit_en": "Lab 8",
+  "unit_ar": "العملي 8",
+  "unit_label": "LAB",
+  "unit_no": "8",
+  "title_en": "LH, FSH and the Reproductive Hormones",
+  "title_ar": "الهرمون الملوتن والهرمون المحفِّز للجريب والهرمونات التناسلية",
+  "kind": "Practical — عملي",
+  "stage": "The third stage — الثالثة",
+  "instructor": "م.م. نور إبراهيم جليل"
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "en": "Overview",
+   "ar": "نظرة عامة"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "LH (luteinizing hormone) and FSH (follicle-stimulating hormone) are glycoprotein hormones called gonadotropins.",
+    "Both are secreted by gonadotroph cells of the anterior pituitary.",
+    "Each has an alpha subunit (shared with TSH and hCG) and a specific beta subunit that gives its activity.",
+    "Secretion is pulsatile, so a single random sample may not reflect average levels."
+   ],
+   "list_ar": [
+    "الهرمون الملوتن (`LH`) والهرمون المحفِّز للجريب (`FSH`) هرمونان بروتينيان سكريان (`glycoprotein`) يُسمّيان الموجِّهات التناسلية (`gonadotropins`).",
+    "يُفرزهما معًا الخلايا الموجِّهة للغدد التناسلية (`gonadotroph cells`) في الفص الأمامي للنخامية (`anterior pituitary`).",
+    "لكلٍّ منهما وحدة ألفا (`alpha subunit`) مشتركة مع `TSH` و`hCG`، ووحدة بيتا (`beta subunit`) خاصة به تمنحه نشاطه.",
+    "يكون الإفراز نبضيًّا (`pulsatile`)، لذلك قد لا تعكس عيّنة عشوائية واحدة المستويات المتوسطة."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Regulation",
+   "ar": "التنظيم"
+  },
+  {
+   "t": "card",
+   "en": "Hypothalamus (GnRH, ------> Anterior pituitary (LH and FSH) ------> Gonads (testes or ovaries) -> Sex steroids and inhibin, which feed back negatively.",
+   "ar": "الوطاء (`GnRH`، `------>` النخامية الأمامية (`LH` و`FSH`) `------>` الغدد التناسلية (الخصيتان أو المبيضان) `->` الستيرويدات الجنسية والإنهيبين (`inhibin`)، وهي تُحدث تثبيطًا راجعًا سلبيًّا."
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "GnRH must be released in pulses. Continuous GnRH exposure switches off LH and FSH release.",
+    "Hyperprolactinemia suppresses GnRH, causing low LH and FSH, infertility and amenorrhea."
+   ],
+   "list_ar": [
+    "يجب أن يُفرَز `GnRH` على شكل نبضات. والتعرّض المستمر لـ`GnRH` يوقف إفراز `LH` و`FSH`.",
+    "فرط برولاكتين الدم (`Hyperprolactinemia`) يثبّط `GnRH`، مما يسبب انخفاض `LH` و`FSH` والعقم وانقطاع الطمث (`amenorrhea`)."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Actions in Men",
+   "ar": "التأثيرات عند الرجال"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Hormone",
+     "الهرمون"
+    ],
+    [
+     "Target cell",
+     "الخلية المستهدفة"
+    ],
+    [
+     "Main effect",
+     "التأثير الرئيس"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "LH",
+      "`LH`"
+     ],
+     [
+      "Leydig cells",
+      "خلايا لايديغ (`Leydig cells`)"
+     ],
+     [
+      "Testosterone production",
+      "إنتاج التستوستيرون"
+     ]
+    ],
+    [
+     [
+      "FSH",
+      "`FSH`"
+     ],
+     [
+      "Sertoli cells",
+      "خلايا سرتولي (`Sertoli cells`)"
+     ],
+     [
+      "Spermatogenesis; inhibin B production",
+      "تكوين النطف (`Spermatogenesis`)؛ إنتاج الإنهيبين `B`"
+     ]
+    ]
+   ],
+   "chunk": 2
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "Testosterone gives negative feedback on LH (and GnRH).",
+    "Inhibin B gives negative feedback on FSH."
+   ],
+   "list_ar": [
+    "يُحدث التستوستيرون تثبيطًا راجعًا سلبيًّا على `LH` (وعلى `GnRH`).",
+    "يُحدث الإنهيبين `B` تثبيطًا راجعًا سلبيًّا على `FSH`."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Actions in Women",
+   "ar": "التأثيرات عند النساء"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "FSH: stimulates follicle growth and granulosa cell estradiol (E2) production.",
+    "LH: stimulates theca cell androgens, triggers ovulation (mid-cycle LH surge) and maintains the corpus luteum, which makes progesterone.",
+    "Low to moderate estradiol gives negative feedback. Sustained high estradiol before ovulation gives positive feedback, causing the LH surge.",
+    "Progesterone and inhibin give negative feedback in the luteal phase."
+   ],
+   "list_ar": [
+    "`FSH`: يحفّز نموّ الجريب (`follicle`) وإنتاج الإستراديول (`E2`) من الخلايا الحبيبية (`granulosa cells`).",
+    "`LH`: يحفّز إنتاج الأندروجينات من خلايا القراب (`theca cells`)، ويُحفّز الإباضة (`ovulation`) (ذروة `LH` في منتصف الدورة)، ويحافظ على الجسم الأصفر (`corpus luteum`) الذي يُنتج البروجسترون.",
+    "يُحدث الإستراديول المنخفض إلى المعتدل تثبيطًا راجعًا سلبيًّا. أما الإستراديول المرتفع المستمر قبل الإباضة فيُحدث تغذية راجعة إيجابية، مما يسبب ذروة `LH`.",
+    "يُحدث البروجسترون والإنهيبين تثبيطًا راجعًا سلبيًّا في الطور الأصفري (`luteal phase`)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Menstrual cycle summary",
+   "ar": "ملخص الدورة الطمثية"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Phase",
+     "الطور"
+    ],
+    [
+     "FSH",
+     "`FSH`"
+    ],
+    [
+     "LH",
+     "`LH`"
+    ],
+    [
+     "Estradiol",
+     "الإستراديول"
+    ],
+    [
+     "Progesterone",
+     "البروجسترون"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "Follicular (days 1-13)",
+      "الجريبي (الأيام `1-13`)"
+     ],
+     [
+      "Moderate, early rise",
+      "متوسط، مع ارتفاع مبكر"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Rising",
+      "في ارتفاع"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ]
+    ],
+    [
+     [
+      "Mid-cycle (ovulation)",
+      "منتصف الدورة (الإباضة)"
+     ],
+     [
+      "Small peak",
+      "ذروة صغيرة"
+     ],
+     [
+      "Sharp surge",
+      "ارتفاع حاد"
+     ],
+     [
+      "Peak",
+      "ذروة"
+     ],
+     [
+      "Starts to rise",
+      "يبدأ بالارتفاع"
+     ]
+    ],
+    [
+     [
+      "Luteal (days 15-28)",
+      "الأصفري (الأيام `15-28`)"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Second smaller rise",
+      "ارتفاع ثانٍ أصغر"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ]
+    ],
+    [
+     [
+      "Postmenopause",
+      "ما بعد انقطاع الطمث"
+     ],
+     [
+      "Very high",
+      "مرتفع جدًّا"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ],
+     [
+      "Very low",
+      "منخفض جدًّا"
+     ],
+     [
+      "Very low",
+      "منخفض جدًّا"
+     ]
+    ]
+   ],
+   "chunk": 4,
+   "widths": [
+    "30%",
+    "18%",
+    "17%",
+    "19%",
+    "16%"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Typical Reference Values (mIU/mL)",
+   "ar": "القيم المرجعية الاعتيادية (`mIU/mL`)"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Group",
+     "المجموعة"
+    ],
+    [
+     "FSH",
+     "`FSH`"
+    ],
+    [
+     "LH",
+     "`LH`"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "Adult men",
+      "الرجال البالغون"
+     ],
+     "1.5 - 12.4",
+     "1.7 - 8.6"
+    ],
+    [
+     [
+      "Women, follicular",
+      "النساء، الطور الجريبي"
+     ],
+     "3.5 - 12.5",
+     "2.4 - 12.6"
+    ],
+    [
+     [
+      "Women, mid-cycle",
+      "النساء، منتصف الدورة"
+     ],
+     "4.7 - 21.5",
+     "14 - 95.6"
+    ],
+    [
+     [
+      "Women, luteal",
+      "النساء، الطور الأصفري"
+     ],
+     "1.7 - 7.7",
+     "1.0 - 11.4"
+    ],
+    [
+     [
+      "Postmenopausal women",
+      "النساء بعد انقطاع الطمث"
+     ],
+     "25.8 - 134.8",
+     "7.7 - 58.5"
+    ]
+   ],
+   "chunk": 5,
+   "widths": [
+    "44%",
+    "28%",
+    "28%"
+   ]
+  },
+  {
+   "t": "note",
+   "en": "Ranges vary with method and kit. Always use the reference range given by your own laboratory.",
+   "ar": "تختلف المدَيات باختلاف الطريقة والعُدّة (`kit`). استخدم دائمًا المدى المرجعي الذي يعتمده مختبرك."
+  },
+  {
+   "t": "section",
+   "en": "Clinical Significance",
+   "ar": "الأهمية السريرية"
+  },
+  {
+   "t": "table",
+   "head": [
+    [
+     "Condition",
+     "الحالة"
+    ],
+    [
+     "FSH",
+     "`FSH`"
+    ],
+    [
+     "LH",
+     "`LH`"
+    ],
+    [
+     "Sex steroid",
+     "الستيرويد الجنسي"
+    ],
+    [
+     "Comment",
+     "التعليق"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "Primary gonadal failure (e.g. Klinefelter's, Turner's, premature ovarian failure)",
+      "الفشل الغدي التناسلي الأولي (مثل متلازمة كلاينفلتر (`Klinefelter's`)، ومتلازمة تيرنر (`Turner's`)، والفشل المبيضي المبكر)"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Loss of negative feedback",
+      "فقدان التثبيط الراجع السلبي"
+     ]
+    ],
+    [
+     [
+      "Menopause",
+      "انقطاع الطمث"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ],
+     [
+      "High",
+      "مرتفع"
+     ],
+     [
+      "Low E2",
+      "`E2` منخفض"
+     ],
+     [
+      "FSH rises first and is the best marker",
+      "يرتفع `FSH` أولًا وهو أفضل مؤشر"
+     ]
+    ],
+    [
+     [
+      "Hypogonadotropic hypogonadism (pituitary or hypothalamic disease, Kallmann's)",
+      "قصور الغدد التناسلية بنقص الموجِّهات (`Hypogonadotropic hypogonadism`) (مرض النخامية أو الوطاء، متلازمة كالمان (`Kallmann's`))"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Also check prolactin, TSH and cortisol",
+      "افحص أيضًا البرولاكتين و`TSH` والكورتيزول"
+     ]
+    ],
+    [
+     [
+      "Hyperprolactinemia",
+      "فرط برولاكتين الدم"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Prolactin suppresses GnRH",
+      "يثبّط البرولاكتين `GnRH`"
+     ]
+    ],
+    [
+     [
+      "PCOS",
+      "متلازمة تكيّس المبايض (`PCOS`)"
+     ],
+     [
+      "Normal",
+      "طبيعي"
+     ],
+     [
+      "Raised, LH:FSH ratio often above 2",
+      "مرتفع، ونسبة `LH:FSH` غالبًا أعلى من 2"
+     ],
+     [
+      "Raised androgens",
+      "أندروجينات مرتفعة"
+     ],
+     [
+      "Anovulation; ratio is supportive, not diagnostic",
+      "انعدام الإباضة؛ النسبة داعمة وليست تشخيصية"
+     ]
+    ],
+    [
+     [
+      "Delayed puberty",
+      "البلوغ المتأخر"
+     ],
+     [
+      "Low or normal",
+      "منخفض أو طبيعي"
+     ],
+     [
+      "Low or normal",
+      "منخفض أو طبيعي"
+     ],
+     [
+      "Low",
+      "منخفض"
+     ],
+     [
+      "Constitutional delay or hypogonadotropic cause",
+      "تأخّر دستوري أو سبب ناجم عن نقص الموجِّهات"
+     ]
+    ],
+    [
+     [
+      "Male infertility",
+      "العقم عند الذكور"
+     ],
+     [
+      "High if testicular damage",
+      "مرتفع إذا وُجد تلف خصوي"
+     ],
+     [
+      "Normal or high",
+      "طبيعي أو مرتفع"
+     ],
+     [
+      "Testosterone normal or low",
+      "التستوستيرون طبيعي أو منخفض"
+     ],
+     [
+      "High FSH suggests spermatogenic failure",
+      "يشير ارتفاع `FSH` إلى فشل تكوين النطف"
+     ]
+    ]
+   ],
+   "chunk": 3,
+   "widths": [
+    "30%",
+    "14%",
+    "17%",
+    "16%",
+    "23%"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Practical: LH or FSH by ELISA",
+   "ar": "العملي: قياس `LH` أو `FSH` بطريقة إليزا"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Principle:** solid-phase sandwich ELISA.",
+    "Wells are coated with a monoclonal antibody against one site on the hormone.",
+    "The sample hormone binds it, then an enzyme (HRP)-labelled antibody against a second site binds to form a sandwich.",
+    "The colour produced is proportional to the hormone concentration."
+   ],
+   "ar": [
+    "**المبدأ:** إليزا ساندويتش على طور صلب (`solid-phase sandwich ELISA`).",
+    "تُغلَّف الحفر (`Wells`) بجسم مضاد وحيد النسيلة (`monoclonal antibody`) موجَّه ضد موقع واحد على الهرمون.",
+    "يرتبط به هرمون العيّنة، ثم يرتبط جسم مضاد موسوم بإنزيم (`HRP`) موجَّه ضد موقع ثانٍ، فيتكوّن ما يشبه الساندويتش.",
+    "ويتناسب اللون الناتج طرديًّا مع تركيز الهرمون."
+   ]
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Specimen:** serum, free from haemolysis, lipaemia and turbidity.",
+    "In women, record the cycle day (baseline FSH is usually taken on days 2 to 5).",
+    "Store at 2-8 C for short periods, otherwise frozen."
+   ],
+   "ar": [
+    "**العيّنة:** مصل (`serum`) خالٍ من انحلال الدم (`haemolysis`) ومن الدهنية (`lipaemia`) ومن التعكّر (`turbidity`).",
+    "تُسجَّل عند النساء يوم الدورة (يؤخذ `FSH` القاعدي عادةً في الأيام من 2 إلى 5).",
+    "تُحفظ عند `2-8 C` لفترات قصيرة، وإلا فتُجمَّد."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Procedure** (volumes and times vary by kit; follow the insert):",
+   "ar": "**طريقة العمل** (تختلف الأحجام والأوقات باختلاف العُدّة؛ اتبع النشرة المرفقة):",
+   "list_en": [
+    "Bring reagents and samples to room temperature.",
+    "Dispense standards, controls and samples into the coated wells.",
+    "Add the enzyme conjugate and mix well.",
+    "Incubate at room temperature (usually 30 to 60 minutes).",
+    "Wash the wells 5 times with distilled water and blot dry.",
+    "Add TMB substrate and incubate 10 to 20 minutes, protected from light.",
+    "Add stop solution; blue changes to yellow.",
+    "Read absorbance at 450 nm within 15 minutes.",
+    "Plot the standard curve and read the sample concentrations from it."
+   ],
+   "list_ar": [
+    "أحضر الكواشف والعيّنات إلى درجة حرارة الغرفة.",
+    "وزّع المعايير (`standards`) والضوابط (`controls`) والعيّنات في الحفر المغلَّفة.",
+    "أضف المقرون الإنزيمي (`enzyme conjugate`) وامزج جيدًا.",
+    "احضن (`Incubate`) في درجة حرارة الغرفة (عادةً من 30 إلى 60 دقيقة).",
+    "اغسل الحفر 5 مرات بالماء المقطّر وجفّفها بالتنشيف.",
+    "أضف ركيزة `TMB` واحضن من 10 إلى 20 دقيقة مع الحماية من الضوء.",
+    "أضف محلول الإيقاف؛ يتحوّل اللون الأزرق إلى الأصفر.",
+    "اقرأ الامتصاصية (`absorbance`) عند 450 نانومتر خلال 15 دقيقة.",
+    "ارسم المنحنى القياسي واقرأ تراكيز العيّنات منه."
+   ]
+  },
+  {
+   "t": "card",
+   "en": "**Quality control and pitfalls:**",
+   "ar": "**ضبط الجودة والمزالق:**",
+   "list_en": [
+    "Run a standard curve and control samples with every batch.",
+    "Mix thoroughly, avoid tap water in washing and avoid residual droplets in the wells.",
+    "Very high LH, FSH or hCG levels can cross-react, since they share the alpha subunit.",
+    "Interpret with the clinical picture, cycle day and other hormones (testosterone, estradiol, progesterone, prolactin)."
+   ],
+   "list_ar": [
+    "شغِّل منحنى قياسيًّا وعيّنات ضابطة مع كل دفعة.",
+    "امزج جيدًا، وتجنّب ماء الحنفية في الغسل، وتجنّب بقاء القطيرات في الحفر.",
+    "قد تحدث تفاعلات متصالبة (`cross-react`) عند المستويات العالية جدًّا من `LH` أو `FSH` أو `hCG`، لأنها تشترك في وحدة ألفا.",
+    "فسِّر النتيجة مع الصورة السريرية ويوم الدورة والهرمونات الأخرى (التستوستيرون والإستراديول والبروجسترون والبرولاكتين)."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Key Points",
+   "ar": "النقاط الرئيسة"
+  },
+  {
+   "t": "card",
+   "en": "",
+   "ar": "",
+   "list_en": [
+    "LH and FSH are made by the anterior pituitary under pulsatile GnRH control.",
+    "Men: LH acts on Leydig cells (testosterone); FSH acts on Sertoli cells (sperm and inhibin B).",
+    "Women: FSH grows the follicle; the LH surge triggers ovulation; the corpus luteum makes progesterone.",
+    "High FSH and LH with low sex steroids means a gonadal problem; low FSH and LH with low steroids means a pituitary or hypothalamic problem.",
+    "FSH is the key marker for menopause; a raised LH:FSH ratio supports PCOS."
+   ],
+   "list_ar": [
+    "يُصنَع `LH` و`FSH` في النخامية الأمامية تحت سيطرة `GnRH` النبضي.",
+    "الرجال: يؤثر `LH` في خلايا لايديغ (التستوستيرون)؛ ويؤثر `FSH` في خلايا سرتولي (النطف والإنهيبين `B`).",
+    "النساء: ينمّي `FSH` الجريب؛ وتُحفّز ذروة `LH` الإباضة؛ ويُنتج الجسم الأصفر البروجسترون.",
+    "ارتفاع `FSH` و`LH` مع انخفاض الستيرويدات الجنسية يعني مشكلة في الغدد التناسلية؛ وانخفاض `FSH` و`LH` مع انخفاض الستيرويدات يعني مشكلة في النخامية أو الوطاء.",
+    "`FSH` هو المؤشر الرئيس لانقطاع الطمث؛ وارتفاع نسبة `LH:FSH` يدعم تشخيص `PCOS`."
+   ]
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Overview and Regulation",
+    "topic_ar": "نظرة عامة والتنظيم"
+   },
+   {
+    "en": "LH and FSH are glycoprotein hormones called:",
+    "ar": "الهرمون الملوتن `LH` والهرمون المحفِّز للجريب `FSH` هرمونان بروتينيان سكريان يُسمّيان:",
+    "options": [
+     [
+      "Gonadotropins",
+      "الموجِّهات التناسلية"
+     ],
+     [
+      "Sex steroids",
+      "الستيرويدات الجنسية"
+     ],
+     [
+      "Inhibins",
+      "الإنهيبينات"
+     ],
+     [
+      "Androgens",
+      "الأندروجينات"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "LH and FSH are secreted by:",
+    "ar": "يُفرز `LH` و`FSH`:",
+    "options": [
+     [
+      "Granulosa cells",
+      "الخلايا الحبيبية"
+     ],
+     [
+      "Gonadotroph cells of the anterior pituitary",
+      "الخلايا الموجِّهة للغدد التناسلية في النخامية الأمامية"
+     ],
+     [
+      "Leydig cells",
+      "خلايا لايديغ"
+     ],
+     [
+      "Sertoli cells",
+      "خلايا سرتولي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The alpha subunit of LH and FSH is shared with:",
+    "ar": "وحدة ألفا في `LH` و`FSH` مشتركة مع:",
+    "options": [
+     [
+      "Prolactin and inhibin",
+      "البرولاكتين والإنهيبين"
+     ],
+     [
+      "Testosterone and estradiol",
+      "التستوستيرون والإستراديول"
+     ],
+     [
+      "TSH and hCG",
+      "`TSH` و`hCG`"
+     ],
+     [
+      "GnRH and prolactin",
+      "`GnRH` والبرولاكتين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Continuous GnRH exposure:",
+    "ar": "التعرّض المستمر لـ`GnRH`:",
+    "options": [
+     [
+      "Increases LH and FSH release",
+      "يزيد إفراز `LH` و`FSH`"
+     ],
+     [
+      "Causes the LH surge",
+      "يسبب ذروة `LH`"
+     ],
+     [
+      "Produces inhibin B",
+      "يُنتج الإنهيبين `B`"
+     ],
+     [
+      "Switches off LH and FSH release",
+      "يوقف إفراز `LH` و`FSH`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Hyperprolactinemia causes:",
+    "ar": "فرط برولاكتين الدم يسبب:",
+    "options": [
+     [
+      "Low LH and FSH, infertility and amenorrhea",
+      "انخفاض `LH` و`FSH` والعقم وانقطاع الطمث"
+     ],
+     [
+      "High LH and FSH",
+      "ارتفاع `LH` و`FSH`"
+     ],
+     [
+      "Normal LH and high FSH",
+      "`LH` طبيعي و`FSH` مرتفع"
+     ],
+     [
+      "High testosterone",
+      "ارتفاع التستوستيرون"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "In men, LH acts on:",
+    "ar": "عند الرجال يؤثر `LH` في:",
+    "options": [
+     [
+      "Sertoli cells",
+      "خلايا سرتولي"
+     ],
+     [
+      "Leydig cells",
+      "خلايا لايديغ"
+     ],
+     [
+      "Granulosa cells",
+      "الخلايا الحبيبية"
+     ],
+     [
+      "Theca cells",
+      "خلايا القراب"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Inhibin B gives negative feedback on:",
+    "ar": "يُحدث الإنهيبين `B` تثبيطًا راجعًا سلبيًّا على:",
+    "options": [
+     [
+      "LH",
+      "`LH`"
+     ],
+     [
+      "Testosterone",
+      "التستوستيرون"
+     ],
+     [
+      "FSH",
+      "`FSH`"
+     ],
+     [
+      "Estradiol",
+      "الإستراديول"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In women, FSH stimulates:",
+    "ar": "عند النساء يحفّز `FSH`:",
+    "options": [
+     [
+      "Theca cell androgens",
+      "أندروجينات خلايا القراب"
+     ],
+     [
+      "Progesterone production by the corpus luteum",
+      "إنتاج البروجسترون من الجسم الأصفر"
+     ],
+     [
+      "Ovulation",
+      "الإباضة"
+     ],
+     [
+      "Follicle growth and granulosa cell estradiol (E2) production",
+      "نموّ الجريب وإنتاج الإستراديول (`E2`) من الخلايا الحبيبية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Which hormone triggers ovulation (mid-cycle surge)?",
+    "ar": "أي هرمون يُحفّز الإباضة (ذروة منتصف الدورة)؟",
+    "options": [
+     [
+      "LH",
+      "`LH`"
+     ],
+     [
+      "FSH",
+      "`FSH`"
+     ],
+     [
+      "Progesterone",
+      "البروجسترون"
+     ],
+     [
+      "Inhibin",
+      "الإنهيبين"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Sustained high estradiol before ovulation gives:",
+    "ar": "الإستراديول المرتفع المستمر قبل الإباضة يُحدث:",
+    "options": [
+     [
+      "Negative feedback",
+      "تثبيطًا راجعًا سلبيًّا"
+     ],
+     [
+      "Positive feedback, causing the LH surge",
+      "تغذية راجعة إيجابية تسبب ذروة `LH`"
+     ],
+     [
+      "No feedback",
+      "لا تغذية راجعة"
+     ],
+     [
+      "A fall in LH to very low levels",
+      "انخفاض `LH` إلى مستويات منخفضة جدًّا"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In the luteal phase, negative feedback is given by:",
+    "ar": "في الطور الأصفري يُحدث التثبيط الراجع السلبي:",
+    "options": [
+     [
+      "Testosterone and inhibin B",
+      "التستوستيرون والإنهيبين `B`"
+     ],
+     [
+      "LH and FSH",
+      "`LH` و`FSH`"
+     ],
+     [
+      "Progesterone and inhibin",
+      "البروجسترون والإنهيبين"
+     ],
+     [
+      "GnRH and prolactin",
+      "`GnRH` والبرولاكتين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Progesterone is high in which phase?",
+    "ar": "في أي طور يكون البروجسترون مرتفعًا؟",
+    "options": [
+     [
+      "Follicular (days 1-13)",
+      "الجريبي (الأيام `1-13`)"
+     ],
+     [
+      "Postmenopause",
+      "ما بعد انقطاع الطمث"
+     ],
+     [
+      "Mid-cycle (ovulation) only",
+      "منتصف الدورة (الإباضة) فقط"
+     ],
+     [
+      "Luteal (days 15-28)",
+      "الأصفري (الأيام `15-28`)"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "In postmenopause the pattern is:",
+    "ar": "النمط في ما بعد انقطاع الطمث هو:",
+    "options": [
+     [
+      "Very high FSH, high LH, very low estradiol",
+      "`FSH` مرتفع جدًّا و`LH` مرتفع والإستراديول منخفض جدًّا"
+     ],
+     [
+      "Low FSH and low LH",
+      "`FSH` منخفض و`LH` منخفض"
+     ],
+     [
+      "High estradiol and high progesterone",
+      "إستراديول مرتفع وبروجسترون مرتفع"
+     ],
+     [
+      "Normal FSH and normal LH",
+      "`FSH` طبيعي و`LH` طبيعي"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The specimen for LH or FSH ELISA is:",
+    "ar": "العيّنة المستعملة في إليزا `LH` أو `FSH` هي:",
+    "options": [
+     [
+      "Haemolysed serum",
+      "مصل منحل"
+     ],
+     [
+      "Serum free from haemolysis, lipaemia and turbidity",
+      "مصل خالٍ من انحلال الدم والدهنية والتعكّر"
+     ],
+     [
+      "Lipaemic serum",
+      "مصل دهني"
+     ],
+     [
+      "Turbid serum",
+      "مصل متعكّر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "In the ELISA, the colour produced is:",
+    "ar": "في إليزا، اللون الناتج:",
+    "options": [
+     [
+      "Inversely proportional to the hormone concentration",
+      "يتناسب عكسيًّا مع تركيز الهرمون"
+     ],
+     [
+      "Independent of the hormone concentration",
+      "لا يعتمد على تركيز الهرمون"
+     ],
+     [
+      "Proportional to the hormone concentration",
+      "يتناسب طرديًّا مع تركيز الهرمون"
+     ],
+     [
+      "Proportional to the incubation temperature only",
+      "يتناسب مع درجة حرارة الحضن فقط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "After adding the stop solution the colour changes:",
+    "ar": "بعد إضافة محلول الإيقاف يتغيّر اللون:",
+    "options": [
+     [
+      "From yellow to blue",
+      "من الأصفر إلى الأزرق"
+     ],
+     [
+      "From red to colourless",
+      "من الأحمر إلى عديم اللون"
+     ],
+     [
+      "It does not change",
+      "لا يتغيّر"
+     ],
+     [
+      "From blue to yellow",
+      "من الأزرق إلى الأصفر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Primary gonadal failure shows:",
+    "ar": "الفشل الغدي التناسلي الأولي يُظهر:",
+    "options": [
+     [
+      "High FSH, high LH and low sex steroid",
+      "`FSH` مرتفع و`LH` مرتفع وستيرويد جنسي منخفض"
+     ],
+     [
+      "Low FSH, low LH and low sex steroid",
+      "`FSH` منخفض و`LH` منخفض وستيرويد جنسي منخفض"
+     ],
+     [
+      "Normal FSH and raised LH",
+      "`FSH` طبيعي و`LH` مرتفع"
+     ],
+     [
+      "High FSH and low LH",
+      "`FSH` مرتفع و`LH` منخفض"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "A raised LH:FSH ratio (often above 2) supports:",
+    "ar": "ارتفاع نسبة `LH:FSH` (غالبًا أعلى من 2) يدعم:",
+    "options": [
+     [
+      "Menopause",
+      "انقطاع الطمث"
+     ],
+     [
+      "PCOS",
+      "`PCOS`"
+     ],
+     [
+      "Hyperprolactinemia",
+      "فرط برولاكتين الدم"
+     ],
+     [
+      "Delayed puberty",
+      "البلوغ المتأخر"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Low FSH, low LH and low steroids mean a problem in:",
+    "ar": "انخفاض `FSH` و`LH` مع انخفاض الستيرويدات يعني مشكلة في:",
+    "options": [
+     [
+      "The gonads",
+      "الغدد التناسلية"
+     ],
+     [
+      "The Leydig cells only",
+      "خلايا لايديغ فقط"
+     ],
+     [
+      "The pituitary or hypothalamus",
+      "النخامية أو الوطاء"
+     ],
+     [
+      "The corpus luteum only",
+      "الجسم الأصفر فقط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In hypogonadotropic hypogonadism, also check:",
+    "ar": "في قصور الغدد التناسلية بنقص الموجِّهات افحص أيضًا:",
+    "options": [
+     [
+      "Inhibin only",
+      "الإنهيبين فقط"
+     ],
+     [
+      "Testosterone only",
+      "التستوستيرون فقط"
+     ],
+     [
+      "hCG only",
+      "`hCG` فقط"
+     ],
+     [
+      "Prolactin, TSH and cortisol",
+      "البرولاكتين و`TSH` والكورتيزول"
+     ]
+    ],
+    "answer": "d"
+   }
+  ],
+  "tf": [
+   {
+    "en": "LH and FSH are secreted by the anterior pituitary.",
+    "ar": "يُفرَز `LH` و`FSH` من النخامية الأمامية.",
+    "answer": "T"
+   },
+   {
+    "en": "Continuous GnRH exposure increases LH and FSH release.",
+    "ar": "التعرّض المستمر لـ`GnRH` يزيد إفراز `LH` و`FSH`.",
+    "answer": "F"
+   },
+   {
+    "en": "In men, LH acts on Sertoli cells.",
+    "ar": "عند الرجال يؤثر `LH` في خلايا سرتولي.",
+    "answer": "F"
+   },
+   {
+    "en": "Inhibin B gives negative feedback on FSH.",
+    "ar": "يُحدث الإنهيبين `B` تثبيطًا راجعًا سلبيًّا على `FSH`.",
+    "answer": "T"
+   },
+   {
+    "en": "Sustained high estradiol before ovulation causes the LH surge.",
+    "ar": "الإستراديول المرتفع المستمر قبل الإباضة يسبب ذروة `LH`.",
+    "answer": "T"
+   },
+   {
+    "en": "Progesterone is high in the follicular phase.",
+    "ar": "يكون البروجسترون مرتفعًا في الطور الجريبي.",
+    "answer": "F"
+   },
+   {
+    "en": "In postmenopause, FSH is very high and estradiol is very low.",
+    "ar": "في ما بعد انقطاع الطمث يكون `FSH` مرتفعًا جدًّا والإستراديول منخفضًا جدًّا.",
+    "answer": "T"
+   },
+   {
+    "en": "Hyperprolactinemia causes high LH and FSH.",
+    "ar": "فرط برولاكتين الدم يسبب ارتفاع `LH` و`FSH`.",
+    "answer": "F"
+   },
+   {
+    "en": "Baseline FSH in women is usually taken on days 2 to 5 of the cycle.",
+    "ar": "يؤخذ `FSH` القاعدي عند النساء عادةً في الأيام من 2 إلى 5 من الدورة.",
+    "answer": "T"
+   },
+   {
+    "en": "The same reference range applies to every method and kit.",
+    "ar": "ينطبق المدى المرجعي نفسه على كل طريقة وعُدّة.",
+    "answer": "F"
+   }
+  ],
+  "traps": [
+   {
+    "en": "In men, FSH acts on Leydig cells to make testosterone.",
+    "ar": "عند الرجال يؤثر `FSH` في خلايا لايديغ لإنتاج التستوستيرون.",
+    "answer_en": "No. LH acts on Leydig cells (testosterone production); FSH acts on Sertoli cells (spermatogenesis; inhibin B production).",
+    "answer_ar": "لا. يؤثر `LH` في خلايا لايديغ (إنتاج التستوستيرون)؛ ويؤثر `FSH` في خلايا سرتولي (تكوين النطف؛ إنتاج الإنهيبين `B`)."
+   },
+   {
+    "en": "Giving GnRH continuously strongly raises LH and FSH.",
+    "ar": "إعطاء `GnRH` بصورة مستمرة يرفع `LH` و`FSH` رفعًا كبيرًا.",
+    "answer_en": "No. GnRH must be released in pulses. Continuous GnRH exposure switches off LH and FSH release.",
+    "answer_ar": "لا. يجب أن يُفرَز `GnRH` على شكل نبضات. والتعرّض المستمر لـ`GnRH` يوقف إفراز `LH` و`FSH`."
+   },
+   {
+    "en": "A raised LH:FSH ratio is diagnostic of PCOS.",
+    "ar": "ارتفاع نسبة `LH:FSH` تشخيصي لـ`PCOS`.",
+    "answer_en": "No. In PCOS: anovulation; ratio is supportive, not diagnostic.",
+    "answer_ar": "لا. في `PCOS`: انعدام الإباضة؛ النسبة داعمة وليست تشخيصية."
+   },
+   {
+    "en": "High FSH and LH with low sex steroids means a pituitary problem.",
+    "ar": "ارتفاع `FSH` و`LH` مع انخفاض الستيرويدات الجنسية يعني مشكلة في النخامية.",
+    "answer_en": "No. High FSH and LH with low sex steroids means a gonadal problem; low FSH and LH with low steroids means a pituitary or hypothalamic problem.",
+    "answer_ar": "لا. ارتفاع `FSH` و`LH` مع انخفاض الستيرويدات الجنسية يعني مشكلة في الغدد التناسلية؛ وانخفاض `FSH` و`LH` مع انخفاض الستيرويدات يعني مشكلة في النخامية أو الوطاء."
+   },
+   {
+    "en": "A single random sample always reflects the average LH and FSH levels.",
+    "ar": "العيّنة العشوائية الواحدة تعكس دائمًا مستويات `LH` و`FSH` المتوسطة.",
+    "answer_en": "No. Secretion is pulsatile, so a single random sample may not reflect average levels.",
+    "answer_ar": "لا. يكون الإفراز نبضيًّا، لذلك قد لا تعكس عيّنة عشوائية واحدة المستويات المتوسطة."
+   }
+  ],
+  "important": [
+   {
+    "en": "Describe the regulation of LH and FSH secretion.",
+    "ar": "صِف تنظيم إفراز `LH` و`FSH`.",
+    "answer_en": [
+     "Hypothalamus (GnRH, ------> Anterior pituitary (LH and FSH) ------> Gonads (testes or ovaries) -> Sex steroids and inhibin, which feed back negatively.",
+     "GnRH must be released in pulses. Continuous GnRH exposure switches off LH and FSH release.",
+     "Hyperprolactinemia suppresses GnRH, causing low LH and FSH, infertility and amenorrhea."
+    ],
+    "answer_ar": [
+     "الوطاء (`GnRH`، `------>` النخامية الأمامية (`LH` و`FSH`) `------>` الغدد التناسلية (الخصيتان أو المبيضان) `->` الستيرويدات الجنسية والإنهيبين، وهي تُحدث تثبيطًا راجعًا سلبيًّا.",
+     "يجب أن يُفرَز `GnRH` على شكل نبضات. والتعرّض المستمر لـ`GnRH` يوقف إفراز `LH` و`FSH`.",
+     "فرط برولاكتين الدم يثبّط `GnRH`، مما يسبب انخفاض `LH` و`FSH` والعقم وانقطاع الطمث."
+    ]
+   },
+   {
+    "en": "Compare the actions of LH and FSH in men.",
+    "ar": "قارن بين تأثيرَي `LH` و`FSH` عند الرجال.",
+    "answer_en": [
+     "LH: Leydig cells; testosterone production. FSH: Sertoli cells; spermatogenesis; inhibin B production.",
+     "Testosterone gives negative feedback on LH (and GnRH). Inhibin B gives negative feedback on FSH."
+    ],
+    "answer_ar": [
+     "`LH`: خلايا لايديغ؛ إنتاج التستوستيرون. `FSH`: خلايا سرتولي؛ تكوين النطف؛ إنتاج الإنهيبين `B`.",
+     "يُحدث التستوستيرون تثبيطًا راجعًا سلبيًّا على `LH` (وعلى `GnRH`). ويُحدث الإنهيبين `B` تثبيطًا راجعًا سلبيًّا على `FSH`."
+    ]
+   },
+   {
+    "en": "Describe the actions of LH and FSH in women and the feedback in the cycle.",
+    "ar": "صِف تأثيرَي `LH` و`FSH` عند النساء والتغذية الراجعة في الدورة.",
+    "answer_en": [
+     "FSH: stimulates follicle growth and granulosa cell estradiol (E2) production.",
+     "LH: stimulates theca cell androgens, triggers ovulation (mid-cycle LH surge) and maintains the corpus luteum, which makes progesterone.",
+     "Low to moderate estradiol gives negative feedback. Sustained high estradiol before ovulation gives positive feedback, causing the LH surge.",
+     "Progesterone and inhibin give negative feedback in the luteal phase."
+    ],
+    "answer_ar": [
+     "`FSH`: يحفّز نموّ الجريب وإنتاج الإستراديول (`E2`) من الخلايا الحبيبية.",
+     "`LH`: يحفّز إنتاج الأندروجينات من خلايا القراب، ويُحفّز الإباضة (ذروة `LH` في منتصف الدورة)، ويحافظ على الجسم الأصفر الذي يُنتج البروجسترون.",
+     "يُحدث الإستراديول المنخفض إلى المعتدل تثبيطًا راجعًا سلبيًّا. أما الإستراديول المرتفع المستمر قبل الإباضة فيُحدث تغذية راجعة إيجابية، مما يسبب ذروة `LH`.",
+     "يُحدث البروجسترون والإنهيبين تثبيطًا راجعًا سلبيًّا في الطور الأصفري."
+    ]
+   },
+   {
+    "en": "Explain the principle and the procedure of LH or FSH by ELISA.",
+    "ar": "اشرح مبدأ قياس `LH` أو `FSH` بإليزا وطريقة العمل.",
+    "answer_en": [
+     "Principle: solid-phase sandwich ELISA. Wells are coated with a monoclonal antibody against one site on the hormone. The sample hormone binds it, then an enzyme (HRP)-labelled antibody against a second site binds to form a sandwich. The colour produced is proportional to the hormone concentration.",
+     "Bring reagents and samples to room temperature. Dispense standards, controls and samples into the coated wells. Add the enzyme conjugate and mix well. Incubate at room temperature (usually 30 to 60 minutes). Wash the wells 5 times with distilled water and blot dry. Add TMB substrate and incubate 10 to 20 minutes, protected from light. Add stop solution; blue changes to yellow. Read absorbance at 450 nm within 15 minutes. Plot the standard curve and read the sample concentrations from it."
+    ],
+    "answer_ar": [
+     "**المبدأ:** إليزا ساندويتش على طور صلب. تُغلَّف الحفر بجسم مضاد وحيد النسيلة موجَّه ضد موقع واحد على الهرمون. يرتبط به هرمون العيّنة، ثم يرتبط جسم مضاد موسوم بإنزيم (`HRP`) موجَّه ضد موقع ثانٍ، فيتكوّن ما يشبه الساندويتش. ويتناسب اللون الناتج طرديًّا مع تركيز الهرمون.",
+     "أحضر الكواشف والعيّنات إلى درجة حرارة الغرفة. وزّع المعايير والضوابط والعيّنات في الحفر المغلَّفة. أضف المقرون الإنزيمي وامزج جيدًا. احضن في درجة حرارة الغرفة (عادةً من 30 إلى 60 دقيقة). اغسل الحفر 5 مرات بالماء المقطّر وجفّفها بالتنشيف. أضف ركيزة `TMB` واحضن من 10 إلى 20 دقيقة مع الحماية من الضوء. أضف محلول الإيقاف؛ يتحوّل اللون الأزرق إلى الأصفر. اقرأ الامتصاصية عند 450 نانومتر خلال 15 دقيقة. ارسم المنحنى القياسي واقرأ تراكيز العيّنات منه."
+    ]
+   },
+   {
+    "en": "How are FSH and LH interpreted in gonadal and pituitary or hypothalamic problems?",
+    "ar": "كيف تُفسَّر نتائج `FSH` و`LH` في مشاكل الغدد التناسلية ومشاكل النخامية أو الوطاء؟",
+    "answer_en": [
+     "High FSH and LH with low sex steroids means a gonadal problem; low FSH and LH with low steroids means a pituitary or hypothalamic problem.",
+     "FSH is the key marker for menopause; a raised LH:FSH ratio supports PCOS."
+    ],
+    "answer_ar": [
+     "ارتفاع `FSH` و`LH` مع انخفاض الستيرويدات الجنسية يعني مشكلة في الغدد التناسلية؛ وانخفاض `FSH` و`LH` مع انخفاض الستيرويدات يعني مشكلة في النخامية أو الوطاء.",
+     "`FSH` هو المؤشر الرئيس لانقطاع الطمث؛ وارتفاع نسبة `LH:FSH` يدعم تشخيص `PCOS`."
+    ]
+   }
+  ]
+ }
+}
