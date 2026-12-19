@@ -31,8 +31,14 @@ material already in this repository:
 
 ## Added by BIOS
 
-Ten drill questions (Q6–Q15) and four short-answer questions were written for this sheet; they are not
-from the question sheet. They cover the six shapes the principle is usually examined in.
+Nothing was added to the question part. On the user's request (`حبيبي بس الصور لدزيتهن الك وي ال5 mcq`
+`اريده بملف واحد فقط`) the sheet holds only what was photographed: the three principles and the five
+questions from the question sheet. An earlier build carried ten BIOS drill questions (Q6–Q15) and four
+short-answer questions on the principle itself; they were removed on 2026-12-19.
+
+What is still BIOS work, inside the handout part: the Arabic translation, the comparison table of the
+three assays, the glossary tables, and the BIOS notes that flag the sheet's spelling slips and the
+MDH/LDH trap.
 
 ## Open point
 
