@@ -179,10 +179,11 @@ def cover(M, cx, kind_label):
     ins = (f'<div class="cv-ins"><div class="k">INSTRUCTOR · التدريسي</div><div class="v" dir="rtl">{M["instructor"]}</div><span class="l"></span></div>'
            if M.get("instructor") else "")
     chips = f'<span class="cv-chip" dir="rtl">{kind_label}</span>' + (f'<span class="cv-chip" dir="rtl">{M["stage_ar"]}</span>' if M.get("stage_ar") else "")
+    org = f'<div class="cv-org" dir="rtl">{M["org_ar"]}</div>' if M.get("org_ar") else ""
     return (f'<section class="page cover"><div class="cv-top"></div><div class="cv-f1"></div><div class="cv-f2"></div>'
             f'<div class="cv-logo"><img src="file://{ENG}/brand/logo_{M["theme"]}.png"></div>'
             f'<div class="cv-subj"><div class="e">{M["subject_en"]}</div><div class="a" dir="rtl">{M["subject_ar"]}</div></div>'
-            f'<div class="cv-sep"></div>'
+            f'{org}<div class="cv-sep"></div>'
             f'<div class="cv-badge"><span dir="ltr">{M["unit_label"]} {M["unit_no"]}</span><span dir="rtl">{M["unit_ar"]}</span></div>'
             f'<div class="cv-box"><div class="a" dir="rtl">{md(M["title_ar"])}</div><div class="e" dir="ltr">{md(M["title_en"])}</div></div>'
             f'<div class="cv-chips">{chips}</div>{ins}'
