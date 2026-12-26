@@ -57,8 +57,6 @@ h2 .ar{font-weight:600}
 .qh p{margin:0;font-weight:700;font-size:17px;flex:1}
 .badge{background:var(--mid);border-radius:6px;font-size:11px;font-weight:800;padding:2px 8px;white-space:nowrap;margin-top:3px}
 .meta{padding:8px 14px 0;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-figure{margin:10px 14px 0;text-align:center}
-figure img{max-width:100%;max-height:340px;border:1px solid var(--mid);border-radius:10px;padding:4px;background:#fff}
 .opts{display:grid;gap:8px;padding:12px}
 .o{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--bd);border-radius:12px;padding:11px 12px;min-height:48px}
 .o b{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--mid);display:grid;place-content:center;font-size:12px}
@@ -183,7 +181,6 @@ function retry() {
 function card(q, picked, reveal, label) {
   return `<article class="card"><div class="meta"><span>Lab ${q.lab} · ${LABS[q.lab]}</span><span>${q.topic}</span></div>
   <div class="qh"><span class="badge">${label}</span><p>${q.q}</p></div>
-  ${q.images.map(src => `<figure><img src="${src}" alt="Question figure"></figure>`).join('')}
   <div class="opts">${q.options.map((o, i) => {
     const cls = reveal ? (i === q.answer ? 'good' : i === picked ? 'bad' : '') : '';
     const tag = !reveal ? '' : i === picked ? '<em class="ar">إجابتك</em>' : i === q.answer ? '<em class="ar">الصحيحة</em>' : '';
@@ -269,7 +266,8 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') go(S.ses.i + 1);
   if (e.key === 'ArrowLeft') go(S.ses.i - 1);
 });
-if (S.ses && !S.ses.cur.every(id => BYID[id])) S.ses = null;
+S.wrong = S.wrong.filter(id => BYID[id]);
+if (S.ses && !S.ses.ids.every(id => BYID[id])) S.ses = null;
 home();
 </script>
 </body>
