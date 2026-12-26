@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIOS · Parasitology Practical Exam</title>
+<meta name="claude:search" content="A practice exam site for Diagnostic Parasitology practical labs. Students pick labs, answer English multiple-choice questions, get a score out of 100 and retake only the questions they missed. Arabic buttons, BIOS wine and ivory design.">
+<style>
+/*FONTS*/
+:root{--dark:#4A2C34;--mid:#C9B4A5;--light:#F7F1EE;--ink:#3b262c;--muted:#80686c;--bd:#d9c9bd;--ok:#2f6b4f;--okbg:#e6f2ea;--no:#a3323f;--nobg:#fbe9ea;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font-family:Mada,system-ui,sans-serif;font-size:16px;line-height:1.5}
+body{min-height:100vh;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--mid);outline-offset:2px}
+.ar{direction:rtl;unicode-bidi:isolate}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:860px;width:100%;margin:0 auto;padding:14px 16px}
+.pill{background:var(--light);border-radius:999px;padding:6px 16px;font-weight:800;font-size:13px;border:0;white-space:nowrap}
+.tab{border-left:12px solid var(--mid)}
+.brand{font-family:Playfair,serif;font-style:italic;font-weight:900;font-size:22px;border-right:12px solid var(--dark);padding:2px 18px}
+.mid{text-align:center;font-weight:700;line-height:1.2;font-size:14px}
+.mid small{display:block;color:var(--muted);font-weight:400}
+main{flex:1;max-width:860px;width:100%;margin:0 auto;padding:4px 16px 34px}
+footer{background:var(--dark);color:#fff;border-top:4px solid var(--mid);font-size:13px;font-weight:700;padding:10px 16px;text-align:center;letter-spacing:.04em}
+.side{position:fixed;right:14px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%);font-size:10px;font-weight:800;letter-spacing:.4em;color:var(--dark);border-right:1px solid var(--bd);padding-right:6px}
+@media(max-width:1000px){.side{display:none}}
+.cover{text-align:center;border:1px solid var(--mid);outline:1px solid var(--bd);outline-offset:-8px;background:var(--light);border-radius:6px;padding:26px 18px 30px}
+.cover img{width:min(230px,62%)}
+h1{font-size:clamp(23px,6vw,31px);margin:6px 0 16px;color:var(--dark);line-height:1.2}
+.box{background:var(--dark);color:#fff;border-radius:16px;padding:18px 14px;margin:0 auto;max-width:520px;font-weight:700;font-size:19px}
+.box span{display:block;color:var(--mid);font-size:14px}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.chips span{background:#fff;border:1px solid var(--mid);border-radius:999px;padding:5px 18px;font-weight:700;font-size:13px}
+h2{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--dark);color:#fff;border-radius:999px;padding:7px 20px;font-size:16px;margin:26px 0 12px;box-shadow:0 3px 0 var(--mid)}
+h2 .ar{font-weight:600}
+.labs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.lab{display:flex;gap:12px;align-items:stretch;text-align:left;background:#fff;border:1px solid var(--mid);border-radius:12px;padding:0;overflow:hidden;min-height:68px}
+.lab b{background:var(--light);min-width:58px;display:grid;place-content:center;text-align:center;font-size:21px;line-height:1.1}
+.lab b small{font-size:9px;letter-spacing:.15em;color:var(--muted)}
+.lab div{padding:9px 8px 9px 0;font-weight:700;font-size:14px;line-height:1.3;align-self:center}
+.lab div small{display:block;color:var(--muted);font-weight:400}
+.lab[aria-pressed=true]{border-color:var(--dark);box-shadow:inset 0 0 0 1px var(--dark)}
+.lab[aria-pressed=true] b{background:var(--dark);color:#fff}
+.lab[aria-pressed=true] b small{color:var(--mid)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;direction:rtl;margin:10px 0}
+.row>label{font-weight:700;min-width:100px}
+.opt-btn{background:#fff;border:1px solid var(--mid);border-radius:999px;padding:6px 16px;font-weight:600}
+.opt-btn[aria-pressed=true]{background:var(--mid);border-color:var(--dark);font-weight:800}
+.btn{direction:rtl;background:#fff;border:1.5px solid var(--dark);border-radius:12px;padding:11px 20px;font-weight:800;min-height:46px}
+.btn.primary{background:var(--dark);color:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl;margin-top:18px}
+.bar{height:7px;background:var(--light);border-radius:9px;overflow:hidden;margin:4px 0 14px}
+.bar i{display:block;height:100%;background:var(--dark)}
+.card{border:1px solid var(--mid);border-radius:14px;overflow:hidden;margin-bottom:14px;background:#fff}
+.qh{display:flex;gap:10px;align-items:flex-start;padding:14px;background:var(--light);border-bottom:1px dashed var(--mid)}
+.qh p{margin:0;font-weight:700;font-size:17px;flex:1}
+.badge{background:var(--mid);border-radius:6px;font-size:11px;font-weight:800;padding:2px 8px;white-space:nowrap;margin-top:3px}
+.meta{padding:8px 14px 0;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+figure{margin:10px 14px 0;text-align:center}
+figure img{max-width:100%;max-height:340px;border:1px solid var(--mid);border-radius:10px;padding:4px;background:#fff}
+.opts{display:grid;gap:8px;padding:12px}
+.o{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--bd);border-radius:12px;padding:11px 12px;min-height:48px}
+.o b{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--mid);display:grid;place-content:center;font-size:12px}
+.o span{flex:1}
+.o[aria-pressed=true]{border-color:var(--dark);background:var(--light)}
+.o[aria-pressed=true] b{background:var(--dark);color:#fff;border-color:var(--dark)}
+.o.good{border-color:var(--ok);background:var(--okbg)}
+.o.good b{background:var(--ok);border-color:var(--ok);color:#fff}
+.o.bad{border-color:var(--no);background:var(--nobg)}
+.o.bad b{background:var(--no);border-color:var(--no);color:#fff}
+.o:disabled{cursor:default;color:var(--ink)}
+.o em{font-style:normal;font-size:12px;font-weight:800;white-space:nowrap}
+.why{margin:0 12px 12px;border:1px dashed var(--mid);border-radius:10px;padding:8px 12px;font-size:14px}
+.why b{background:var(--dark);color:#fff;border-radius:999px;font-size:10px;padding:2px 10px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;max-height:190px;overflow:auto;margin-top:16px;padding:3px}
+.grid button{border:1px solid var(--bd);background:#fff;border-radius:8px;height:36px;font-size:13px;font-weight:700}
+.grid .done{background:var(--mid)}
+.grid .good{background:var(--okbg);border-color:var(--ok)}
+.grid .bad{background:var(--nobg);border-color:var(--no)}
+.grid .cur{background:var(--dark);color:#fff;border-color:var(--dark)}
+.score{background:var(--dark);color:#fff;border-radius:18px;text-align:center;padding:22px 14px}
+.score b{font-size:68px;line-height:1.1;display:block}
+.score b small{font-size:22px;color:var(--mid)}
+.score p{margin:2px 0;color:var(--mid);font-weight:700}
+.stats{display:flex;gap:10px;margin-top:12px}
+.stats div{flex:1;border:1px solid var(--mid);border-radius:12px;background:var(--light);text-align:center;padding:10px 4px;font-size:13px}
+.stats b{display:block;font-size:24px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
+td,th{border:1px solid var(--bd);padding:7px 9px;text-align:left}
+th{background:var(--light)}
+dialog{border:1px solid var(--mid);border-radius:14px;padding:22px;max-width:340px;text-align:center;direction:rtl;color:var(--ink);font-family:Mada,sans-serif}
+dialog::backdrop{background:rgba(74,44,52,.45)}
+.note{color:var(--muted);text-align:center;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <button class="pill tab" id="unit" type="button">Labs 1–11</button>
+  <div class="mid">Diagnostic Parasitology<small class="ar">الطفيليات التشخيصية</small></div>
+  <div class="pill brand">BIOS</div>
+</header>
+<div class="side">BIOS · TELEGRAM · BIOS0t</div>
+<main id="app"></main>
+<footer>Telegram @BIOS0t</footer>
+<dialog id="dlg"><p id="dlgText"></p><div class="actions"><button class="btn primary" id="dlgYes" type="button">نعم</button><button class="btn" id="dlgNo" type="button">رجوع</button></div></dialog>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const Q = JSON.parse(document.getElementById('data').textContent);
+const LOGO = '/*LOGO*/';
+const LABS = {1:'Introduction to Medical Parasitology',2:'Sources, Entry & Classification of Parasites',3:'Entamoeba histolytica',4:'Non-pathogenic & Free-living Amoebae',5:'Intestinal Flagellates: Giardia lamblia',6:'Trichomonads',7:'Blood and Tissue Flagellates (Hemoflagellates)',9:'Toxoplasma gondii',10:'Coccidia: Isospora belli & Cryptosporidium',11:'Malaria'};
+const BYID = Object.fromEntries(Q.map(q => [q.id, q]));
+const KEY = 'bios-para-practical-v1';
+let S = {wrong:[], best:null, set:{labs:[], count:'all', mode:'exam', order:'random'}, ses:null};
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const app = document.getElementById('app');
+const L = 'ABCDE';
+
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const out100 = (n, d) => n === d ? 100 : Math.min(99, Math.round(n * 100 / d));   // 100 only when everything is right
+function ask(text, yes) {
+  const d = document.getElementById('dlg');
+  document.getElementById('dlgText').textContent = text;
+  document.getElementById('dlgYes').onclick = () => { d.close(); yes(); };
+  document.getElementById('dlgNo').onclick = () => d.close();
+  d.showModal();
+}
+function el(html) { app.innerHTML = html; }
+const on = (sel, fn) => app.querySelectorAll(sel).forEach(e => e.onclick = () => fn(e));
+
+/* ---------- home ---------- */
+function home() {
+  view = 'home';
+  document.getElementById('unit').textContent = 'Labs 1–11';
+  const set = S.set, pool = Q.filter(q => !set.labs.length || set.labs.includes(q.lab));
+  const chip = (k, v, label) => `<button type="button" class="opt-btn" data-k="${k}" data-v="${v}" aria-pressed="${String(set[k]) === String(v)}">${label}</button>`;
+  const ses = S.ses, open = ses && !ses.done;
+  el(`<section class="cover"><img src="${LOGO}" alt="BIOS">
+    <h1>Diagnostic Parasitology</h1>
+    <div class="box">Practical Exam<span>MCQ Bank · Labs 1–11 · ${Q.length} Questions</span></div>
+    <div class="chips"><span>Fourth Stage</span><span>Practical</span><span>Instructor: Dr. Nariman Hasan</span></div></section>
+  ${ses ? `<div class="actions">${open ? '<button class="btn primary" id="resume" type="button">أكمل الامتحان الحالي</button>' : '<button class="btn primary" id="last" type="button">نتيجة آخر امتحان</button>'}</div>` : ''}
+  ${S.wrong.length ? `<div class="actions"><button class="btn" id="bank" type="button">امتحن بأسئلتي الخطأ فقط (${S.wrong.length})</button></div>` : ''}
+  <h2><span>Choose the Labs</span><span class="ar">اختر العملي</span></h2>
+  <div class="labs">${Object.entries(LABS).map(([n, t]) => `<button type="button" class="lab" data-lab="${n}" aria-pressed="${set.labs.includes(+n)}"><b><small>LAB</small>${n}</b><div>${t}<small>${Q.filter(q => q.lab == n).length} Questions</small></div></button>`).join('')}</div>
+  <p class="note ar">إذا ما تختار أي عملي، الامتحان يشمل كل المادة.</p>
+  <h2><span>Exam Settings</span><span class="ar">خيارات الامتحان</span></h2>
+  <div class="row"><label>عدد الأسئلة</label>${[20,50,100].map(n => chip('count', n, n)).join('')}${chip('count','all','الكل')}</div>
+  <div class="row"><label>طريقة الامتحان</label>${chip('mode','exam','امتحان: النتيجة بالنهاية')}${chip('mode','practice','تدريب: التصحيح فوراً')}</div>
+  <div class="row"><label>ترتيب الأسئلة</label>${chip('order','random','عشوائي')}${chip('order','file','حسب الملف')}</div>
+  <div class="actions"><button class="btn primary" id="start" type="button">ابدأ الامتحان (${set.count === 'all' ? pool.length : Math.min(set.count, pool.length)} سؤال)</button></div>`);
+  on('.lab', b => { const n = +b.dataset.lab; set.labs = set.labs.includes(n) ? set.labs.filter(x => x !== n) : [...set.labs, n]; rerender(); });
+  on('.opt-btn', b => { const k = b.dataset.k, v = b.dataset.v; set[k] = k === 'count' && v !== 'all' ? +v : v; rerender(); });
+  on('#start', () => {
+    const go = () => {
+      let ids = pool.map(q => q.id);
+      if (set.order === 'random') shuffle(ids);
+      if (set.count !== 'all') ids = ids.slice(0, set.count);
+      if (set.order === 'file') ids.sort((a, b) => Q.indexOf(BYID[a]) - Q.indexOf(BYID[b]));
+      begin(ids);
+    };
+    open ? ask('عندك امتحان ما مكمّله. تبدأ امتحان جديد؟', go) : go();
+  });
+  on('#bank', () => { const go = () => begin(shuffle([...S.wrong])); open ? ask('عندك امتحان ما مكمّله. تبدأ امتحان جديد؟', go) : go(); });
+  on('#resume', quiz);
+  on('#last', result);
+  save();
+}
+function rerender() { const y = scrollY; home(); scrollTo(0, y); }
+
+/* ---------- exam ---------- */
+// ses.ids = the whole exam; ses.right = questions ever answered correctly; ses.cur = ids of this round
+function begin(ids) {
+  S.ses = {ids, right:[], cur:ids, ans:{}, i:0, round:1, mode:S.set.mode, done:false};
+  quiz();
+}
+function retry() {
+  const s = S.ses, rest = s.ids.filter(id => !s.right.includes(id));
+  Object.assign(s, {cur:shuffle(rest), ans:{}, i:0, round:s.round + 1, done:false});
+  quiz();
+}
+function card(q, picked, reveal, label) {
+  return `<article class="card"><div class="meta"><span>Lab ${q.lab} · ${LABS[q.lab]}</span><span>${q.topic}</span></div>
+  <div class="qh"><span class="badge">${label}</span><p>${q.q}</p></div>
+  ${q.images.map(src => `<figure><img src="${src}" alt="Question figure"></figure>`).join('')}
+  <div class="opts">${q.options.map((o, i) => {
+    const cls = reveal ? (i === q.answer ? 'good' : i === picked ? 'bad' : '') : '';
+    const tag = !reveal ? '' : i === picked ? '<em class="ar">إجابتك</em>' : i === q.answer ? '<em class="ar">الصحيحة</em>' : '';
+    return `<button type="button" class="o ${cls}" data-o="${i}" ${reveal ? 'disabled' : `aria-pressed="${i === picked}"`}><b>${L[i]}</b><span>${o}</span>${tag}</button>`;
+  }).join('')}</div>
+  ${reveal && q.why ? `<div class="why"><b>BIOS</b>${q.why}</div>` : ''}</article>`;
+}
+function quiz() {
+  view = 'quiz';
+  const s = S.ses, q = BYID[s.cur[s.i]], picked = s.ans[q.id], reveal = s.mode === 'practice' && picked !== undefined;
+  const n = Object.keys(s.ans).length, last = s.i === s.cur.length - 1;
+  document.getElementById('unit').textContent = `Lab ${q.lab} · MCQ`;
+  el(`<div class="meta" style="padding:0"><span>Question ${s.i + 1} of ${s.cur.length}${s.round > 1 ? ` · Retake ${s.round - 1}` : ''}</span><span class="ar">مجاوب ${n} من ${s.cur.length}</span></div>
+  <div class="bar"><i style="width:${n * 100 / s.cur.length}%"></i></div>
+  ${card(q, picked, reveal, 'Q' + (s.i + 1))}
+  <div class="actions"><button class="btn" id="prev" type="button" ${s.i ? '' : 'disabled'}>السابق</button>
+  <button class="btn ${last ? '' : 'primary'}" id="next" type="button" ${last ? 'disabled' : ''}>التالي</button>
+  <button class="btn ${last ? 'primary' : ''}" id="finish" type="button">إنهاء وإظهار النتيجة</button></div>
+  <div class="grid">${s.cur.map((id, i) => {
+    let c = s.ans[id] === undefined ? '' : s.mode === 'practice' ? (s.ans[id] === BYID[id].answer ? 'good' : 'bad') : 'done';
+    return `<button type="button" data-g="${i}" class="${c} ${i === s.i ? 'cur' : ''}">${i + 1}</button>`;
+  }).join('')}</div>
+  <div class="actions"><button class="btn" id="home" type="button">الرئيسية (الامتحان محفوظ)</button></div>`);
+  on('.o', b => { s.ans[q.id] = +b.dataset.o; quiz(); });
+  on('#prev', () => go(s.i - 1));
+  on('#next', () => go(s.i + 1));
+  on('[data-g]', b => go(+b.dataset.g));
+  on('#home', () => { home(); scrollTo(0, 0); });
+  on('#finish', () => {
+    const left = s.cur.length - Object.keys(s.ans).length;
+    left ? ask(`باقي ${left} سؤال بدون جواب وتنحسب خطأ. تنهي الامتحان؟`, finish) : finish();
+  });
+  const g = app.querySelector('.grid .cur'); g.parentElement.scrollTop = g.offsetTop - g.parentElement.offsetTop - 60;
+  save();
+}
+function go(i) { const s = S.ses; if (i >= 0 && i < s.cur.length) { s.i = i; quiz(); scrollTo(0, 0); } }
+function finish() {
+  const s = S.ses;
+  s.done = true;
+  for (const id of s.cur) {
+    const ok = s.ans[id] === BYID[id].answer;
+    if (ok) { s.right.push(id); S.wrong = S.wrong.filter(x => x !== id); }
+    else if (!S.wrong.includes(id)) S.wrong.push(id);
+  }
+  result();
+  scrollTo(0, 0);
+}
+
+/* ---------- result ---------- */
+function result(filter) {
+  view = 'result';
+  const s = S.ses, correct = s.cur.filter(id => s.ans[id] === BYID[id].answer).length, total = s.right.length, left = s.ids.length - total;
+  document.getElementById('unit').textContent = 'Result';
+  const round = out100(correct, s.cur.length), all = out100(total, s.ids.length);
+  const labs = [...new Set(s.ids.map(id => BYID[id].lab))].sort((a, b) => a - b);
+  const shown = filter === 'all' ? s.cur : s.cur.filter(id => s.ans[id] !== BYID[id].answer);
+  el(`<div class="score"><p class="ar">${s.round > 1 ? 'مجموعك الكلي بعد الإعادة' : 'درجتك'}</p><b>${all}<small> / 100</small></b>
+    <p class="ar">${left ? `صحيح ${total} من ${s.ids.length}` : 'ممتاز! جاوبت كل الأسئلة صح'}</p></div>
+  <div class="stats">
+    <div><b>${correct}</b><span class="ar">صحيح بهذي الجولة</span></div>
+    <div><b>${s.cur.length - correct}</b><span class="ar">خطأ بهذي الجولة</span></div>
+    <div><b>${round}</b><span class="ar">${s.round > 1 ? 'درجة الإعادة من 100' : 'درجة الجولة من 100'}</span></div></div>
+  <div class="actions">
+    ${left ? `<button class="btn primary" id="retry" type="button">أعد امتحان الأسئلة الخطأ فقط (${left})</button>` : ''}
+    <button class="btn" id="home" type="button">الرئيسية</button></div>
+  <h2><span>Score by Lab</span><span class="ar">النتيجة حسب العملي</span></h2>
+  <table><tr><th>Lab</th><th>Topic</th><th>Correct</th></tr>${labs.map(n => { const ids = s.ids.filter(id => BYID[id].lab === n); return `<tr><td>${n}</td><td>${LABS[n]}</td><td>${ids.filter(id => s.right.includes(id)).length} / ${ids.length}</td></tr>`; }).join('')}</table>
+  <h2><span>Answer Review</span><span class="ar">مراجعة الأجوبة</span></h2>
+  <div class="row"><button type="button" class="opt-btn" data-f="wrong" aria-pressed="${filter !== 'all'}">الخطأ فقط</button><button type="button" class="opt-btn" data-f="all" aria-pressed="${filter === 'all'}">كل الأسئلة</button></div>
+  ${shown.map(id => card(BYID[id], s.ans[id], true, 'Q' + (s.cur.indexOf(id) + 1))).join('') || '<p class="note ar">ماكو أي خطأ بهذي الجولة.</p>'}`);
+  on('#retry', () => { retry(); scrollTo(0, 0); });
+  on('#home', () => { home(); scrollTo(0, 0); });
+  on('[data-f]', b => { const y = scrollY; result(b.dataset.f); scrollTo(0, y); });
+  save();
+}
+
+let view = 'home';
+document.getElementById('unit').onclick = () => { home(); scrollTo(0, 0); };
+addEventListener('keydown', e => {
+  if (view !== 'quiz' || document.getElementById('dlg').open || e.ctrlKey || e.metaKey || e.altKey) return;
+  const i = 'abcd'.indexOf(e.key.toLowerCase());
+  if (i >= 0) app.querySelectorAll('.o')[i]?.click();
+  if (e.key === 'ArrowRight') go(S.ses.i + 1);
+  if (e.key === 'ArrowLeft') go(S.ses.i - 1);
+});
+if (S.ses && !S.ses.cur.every(id => BYID[id])) S.ses = null;
+home();
+</script>
+</body>
+</html>
