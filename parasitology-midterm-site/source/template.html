@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIOS · Parasitology Mid Exam</title>
+<meta name="claude:search" content="A practice version of the Diagnostic Parasitology first semester exam. Students answer English multiple-choice questions, read a short explanation in Arabic, move on automatically, get a score out of 100 and retake only the missed questions.">
+<style>
+/*FONTS*/
+/*BASECSS*/
+.why{direction:rtl;text-align:right;font-size:16px;line-height:1.9;background:var(--light);border-style:solid;cursor:pointer}
+.why b{margin:0 0 0 8px}
+.why p{margin:6px 0 0}
+.why .key{font-weight:800}
+bdi{unicode-bidi:isolate}
+#next{position:relative;overflow:hidden}
+#next i{position:absolute;inset:auto auto 0 0;height:5px;background:var(--mid);width:0}
+#next i.run{animation:fill linear forwards}
+@keyframes fill{to{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <button class="pill tab" id="unit" type="button">Mid Exam</button>
+  <div class="mid">Diagnostic Parasitology<small class="ar">الطفيليات التشخيصية</small></div>
+  <div class="pill brand">BIOS</div>
+</header>
+<div class="side">BIOS · TELEGRAM · BIOS0t</div>
+<main id="app"></main>
+<footer>Telegram @BIOS0t</footer>
+<dialog id="dlg"><p id="dlgText"></p><div class="actions"><button class="btn primary" id="dlgYes" type="button">نعم</button><button class="btn" id="dlgNo" type="button">رجوع</button></div></dialog>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const Q = JSON.parse(document.getElementById('data').textContent);
+const LOGO = '/*LOGO*/';
+const BYID = Object.fromEntries(Q.map(q => [q.id, q]));
+const KEY = 'bios-para-mid-v1';
+let S = {wrong:[], order:'file', auto:true, ses:null};
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const app = document.getElementById('app'), dlg = document.getElementById('dlg');
+const L = 'ABCDE';
+let view = 'home', timer = null;
+
+const stop = () => { clearTimeout(timer); timer = null; };
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const out100 = (n, d) => n === d ? 100 : Math.min(99, Math.round(n * 100 / d));
+// isolate Latin runs so Arabic sentences keep their order
+const bidi = s => s.replace(/[A-Za-z][A-Za-z0-9.\- ]*[A-Za-z0-9.]|[A-Za-z]/g, m => `<bdi dir="ltr">${m}</bdi>`);
+function ask(text, yes) {
+  stop();
+  document.getElementById('dlgText').textContent = text;
+  document.getElementById('dlgYes').onclick = () => { dlg.close(); yes(); };
+  document.getElementById('dlgNo').onclick = () => dlg.close();
+  dlg.showModal();
+}
+const on = (sel, fn) => app.querySelectorAll(sel).forEach(e => e.onclick = () => fn(e));
+const unit = t => document.getElementById('unit').textContent = t;
+
+function home() {
+  stop(); view = 'home'; unit('Mid Exam');
+  const s = S.ses, open = s && !s.done;
+  const chip = (k, v, label) => `<button type="button" class="opt-btn" data-k="${k}" data-v="${v}" aria-pressed="${String(S[k]) === String(v)}">${label}</button>`;
+  app.innerHTML = `<section class="cover"><img src="${LOGO}" alt="BIOS">
+    <h1>Diagnostic Parasitology</h1>
+    <div class="box">Mid Exam<span>First Semester · ${Q.length} Questions</span></div>
+    <div class="chips"><span>Fourth Stage</span><span>Theory</span><span>Instructor: Prof. Dr. Nizar Al-Khafaji</span></div></section>
+  <h2><span>Exam Settings</span><span class="ar">خيارات الامتحان</span></h2>
+  <div class="row"><label>ترتيب الأسئلة</label>${chip('order','file','حسب الورقة')}${chip('order','random','عشوائي')}</div>
+  <div class="row"><label>الانتقال</label>${chip('auto',true,'تلقائي')}${chip('auto',false,'يدوي')}</div>
+  <div class="actions">
+    ${s ? (open ? '<button class="btn primary" id="resume" type="button">أكمل الامتحان الحالي</button>' : '<button class="btn" id="last" type="button">نتيجة آخر امتحان</button>') : ''}
+    <button class="btn ${open ? '' : 'primary'}" id="start" type="button">ابدأ امتحان جديد</button>
+    ${S.wrong.length ? `<button class="btn" id="bank" type="button">امتحن بأسئلتي الخطأ فقط (${S.wrong.length})</button>` : ''}</div>`;
+  on('.opt-btn', b => { const v = b.dataset.v; S[b.dataset.k] = v === 'true' ? true : v === 'false' ? false : v; home(); });
+  const guard = fn => () => open ? ask('عندك امتحان ما مكمّله. تبدأ امتحان جديد؟', fn) : fn();
+  const sorted = ids => S.order === 'random' ? shuffle(ids) : ids.sort((a, b) => BYID[a].num - BYID[b].num);
+  on('#start', guard(() => begin(sorted(Q.map(q => q.id)))));
+  on('#bank', guard(() => begin(sorted([...S.wrong]))));
+  on('#resume', () => quiz());
+  on('#last', () => result());
+  save();
+}
+
+// ses.ids = the whole exam; ses.right = answered correctly in some round; ses.cur = ids of this round
+function begin(ids) { S.ses = {ids, right:[], cur:ids, ans:{}, i:0, round:1, done:false}; quiz(); scrollTo(0, 0); }
+function retry() {
+  const s = S.ses;
+  Object.assign(s, {cur:shuffle(s.ids.filter(id => !s.right.includes(id))), ans:{}, i:0, round:s.round + 1, done:false});
+  quiz(); scrollTo(0, 0);
+}
+function card(q, picked, reveal) {
+  return `<article class="card"><div class="qh"><span class="badge">Q${q.num}</span><p>${q.q}</p></div>
+  <div class="opts">${q.options.map((o, i) => {
+    const cls = reveal ? (i === q.answer ? 'good' : i === picked ? 'bad' : '') : '';
+    const tag = !reveal ? '' : i === picked ? '<em class="ar">إجابتك</em>' : i === q.answer ? '<em class="ar">الصحيحة</em>' : '';
+    return `<button type="button" class="o ${cls}" data-o="${i}" ${reveal ? 'disabled' : ''}><b>${L[i]}</b><span>${o}</span>${tag}</button>`;
+  }).join('')}</div>
+  ${reveal ? `<div class="why" lang="ar"><b>BIOS</b><span class="key">الجواب الصحيح: <bdi dir="ltr">${L[q.answer]}</bdi>${q.note ? '' : ' — ' + bidi(q.ar)}</span>${q.note ? `<p>${bidi(q.note)}</p>` : ''}</div>` : ''}</article>`;
+}
+// fresh = the student has just picked an option: only then does the page move on by itself
+function quiz(fresh) {
+  stop(); view = 'quiz';
+  const s = S.ses, q = BYID[s.cur[s.i]], picked = s.ans[q.id], reveal = picked !== undefined;
+  const n = Object.keys(s.ans).length, last = s.i === s.cur.length - 1;
+  unit('Mid Exam');
+  app.innerHTML = `<div class="meta" style="padding:0 0 4px"><span>Question ${s.i + 1} of ${s.cur.length}${s.round > 1 ? ` · Retake ${s.round - 1}` : ''}</span><span class="ar">مجاوب ${n} من ${s.cur.length}</span></div>
+  <div class="bar"><i style="width:${n * 100 / s.cur.length}%"></i></div>
+  ${card(q, picked, reveal)}
+  <div class="actions"><button class="btn" id="prev" type="button" ${s.i ? '' : 'disabled'}>السابق</button>
+  <button class="btn ${reveal ? 'primary' : ''}" id="next" type="button">${last ? 'النتيجة' : 'التالي'}<i></i></button>
+  <button class="btn" id="hold" type="button" hidden>إيقاف مؤقت</button></div>
+  <div class="grid">${s.cur.map((id, i) => {
+    const c = s.ans[id] === undefined ? '' : s.ans[id] === BYID[id].answer ? 'good' : 'bad';
+    return `<button type="button" data-g="${i}" class="${c} ${i === s.i ? 'cur' : ''}">${i + 1}</button>`;
+  }).join('')}</div>
+  <div class="actions"><button class="btn" id="finish" type="button">إنهاء الامتحان</button><button class="btn" id="home" type="button">الرئيسية (الامتحان محفوظ)</button></div>`;
+  const next = () => last ? tryFinish() : go(s.i + 1);
+  on('.o', b => { s.ans[q.id] = +b.dataset.o; quiz(true); });
+  on('#prev', () => go(s.i - 1));
+  on('#next', next);
+  on('[data-g]', b => go(+b.dataset.g));
+  on('#home', () => { home(); scrollTo(0, 0); });
+  on('#finish', tryFinish);
+  const g = app.querySelector('.grid .cur'); g.parentElement.scrollTop = g.offsetTop - g.parentElement.offsetTop - 60;
+  if (fresh) {
+    app.querySelector('.why').scrollIntoView({block:'nearest', behavior:'smooth'});
+    if (S.auto) {
+      // enough time to read: longer for a long explanation, short for a plain right answer
+      const ms = q.note ? Math.min(14000, 3000 + q.note.length * 55) : picked === q.answer ? 1500 : 3000;
+      const hold = app.querySelector('#hold'), fill = app.querySelector('#next i');
+      const pause = () => { stop(); fill.className = ''; hold.hidden = true; };
+      hold.hidden = false; fill.style.animationDuration = ms + 'ms'; fill.className = 'run';
+      timer = setTimeout(next, ms);
+      hold.onclick = pause; app.querySelector('.why').onclick = pause;
+    }
+  }
+  save();
+}
+function go(i) { const s = S.ses; if (i >= 0 && i < s.cur.length) { s.i = i; quiz(); scrollTo(0, 0); } }
+function tryFinish() {
+  const s = S.ses, left = s.cur.length - Object.keys(s.ans).length;
+  left ? ask(`باقي ${left} سؤال بدون جواب وتنحسب خطأ. تنهي الامتحان؟`, finish) : finish();
+}
+function finish() {
+  const s = S.ses; s.done = true;
+  for (const id of s.cur) {
+    if (s.ans[id] === BYID[id].answer) { s.right.push(id); S.wrong = S.wrong.filter(x => x !== id); }
+    else if (!S.wrong.includes(id)) S.wrong.push(id);
+  }
+  result(); scrollTo(0, 0);
+}
+function result(filter) {
+  stop(); view = 'result'; unit('Result');
+  const s = S.ses, correct = s.cur.filter(id => s.ans[id] === BYID[id].answer).length, total = s.right.length, left = s.ids.length - total;
+  const shown = filter === 'all' ? s.cur : s.cur.filter(id => s.ans[id] !== BYID[id].answer);
+  app.innerHTML = `<div class="score"><p class="ar">${s.round > 1 ? 'مجموعك الكلي بعد الإعادة' : 'درجتك'}</p><b>${out100(total, s.ids.length)}<small> / 100</small></b>
+    <p class="ar">${left ? `صحيح ${total} من ${s.ids.length}` : 'ممتاز! جاوبت كل الأسئلة صح'}</p></div>
+  <div class="stats">
+    <div><b>${correct}</b><span class="ar">صحيح بهذي الجولة</span></div>
+    <div><b>${s.cur.length - correct}</b><span class="ar">خطأ بهذي الجولة</span></div>
+    <div><b>${out100(correct, s.cur.length)}</b><span class="ar">${s.round > 1 ? 'درجة الإعادة من 100' : 'درجة الجولة من 100'}</span></div></div>
+  <div class="actions">${left ? `<button class="btn primary" id="retry" type="button">أعد امتحان الأسئلة الخطأ فقط (${left})</button>` : ''}<button class="btn" id="home" type="button">الرئيسية</button></div>
+  <h2><span>Answer Review</span><span class="ar">مراجعة الأجوبة</span></h2>
+  <div class="row"><button type="button" class="opt-btn" data-f="wrong" aria-pressed="${filter !== 'all'}">الخطأ فقط</button><button type="button" class="opt-btn" data-f="all" aria-pressed="${filter === 'all'}">كل الأسئلة</button></div>
+  ${shown.map(id => card(BYID[id], s.ans[id], true)).join('') || '<p class="note ar">ماكو أي خطأ بهذي الجولة.</p>'}`;
+  on('#retry', retry);
+  on('#home', () => { home(); scrollTo(0, 0); });
+  on('[data-f]', b => { const y = scrollY; result(b.dataset.f); scrollTo(0, y); });
+  save();
+}
+document.getElementById('unit').onclick = () => { home(); scrollTo(0, 0); };
+addEventListener('keydown', e => {
+  if (view !== 'quiz' || dlg.open || e.ctrlKey || e.metaKey || e.altKey) return;
+  const i = 'abcde'.indexOf(e.key.toLowerCase());
+  if (i >= 0 && e.key.length === 1) app.querySelectorAll('.o')[i]?.click();
+  if (e.key === 'ArrowRight') go(S.ses.i + 1);
+  if (e.key === 'ArrowLeft') go(S.ses.i - 1);
+});
+if (S.ses && !S.ses.ids.every(id => BYID[id])) S.ses = null;
+home();
+</script>
+</body>
+</html>
