@@ -1,0 +1,84 @@
+/* Reference look — measured from the approved file "صناعة الأسنان نظري المحاضرة الثانية" (loaded after the theme) */
+.en{font-size:10pt;line-height:1.45}
+.ar{font-size:12.5pt;line-height:1.85}
+.c-en{padding:2.4mm 5mm 2.2mm 12.2mm}
+.c-ar{padding:.8mm 3mm 1mm 14mm}
+.chip{left:3.4mm;top:3.1mm;font-size:5pt;padding:.8mm 1.5mm;background:#fff}
+.chip-ar{left:3.6mm;right:auto;top:3mm;background:#fff}
+.hp{height:13mm;border-radius:6.5mm}
+.hp.lab{padding:0 7mm 0 12mm;font-weight:700;left:0}
+.hp.lab::before,.hp.bios::after{width:100%;border-radius:6.5mm;z-index:-1}
+.hp.lab,.hp.bios{background:none;z-index:0}
+.hp.lab::after{content:"";position:absolute;z-index:-1;left:2mm;right:0;top:0;bottom:0;border-radius:6.5mm;background:var(--egret)}
+.hp.lab::before{right:0;background:var(--gold)}
+.hp.bios{padding:0 12mm 0 7.7mm}
+.hp.bios::after{background:var(--dark);left:0}
+.hp.bios::before{content:"";position:absolute;z-index:-1;left:0;right:2mm;top:0;bottom:0;border-radius:6.5mm;background:var(--egret)}
+.hp.bios::after{z-index:-2}
+.hc{top:2.6mm}.hc .a{font-size:7.5pt;font-weight:700;line-height:1.1}.hc .e{line-height:1.2}
+.hl{top:6.6mm;border-top-width:.3mm}.hl::before,.hl::after{border-left-width:.3mm;top:-.95mm;height:1.9mm}
+.mr::before,.mr::after{width:.25mm}.mr i{height:.25mm;left:-1mm;width:2mm}.mr span{font-size:5.6pt;letter-spacing:.28em}
+.ftr{border-top-width:.8mm}.ftr .fx{font-size:7.5pt}.ftr .fx b{color:var(--egret)}
+.tab{right:17mm;height:12.2mm;bottom:4.9mm;border:0;border-radius:1.6mm 1.6mm 0 0;font-size:11pt}
+.lt-band{min-height:16mm;margin-bottom:5mm;gap:6mm}
+.lt-box{width:20mm}.lt-box small{font-size:4.8pt;letter-spacing:.2em}
+.lt-en{font-size:14pt;line-height:1.3;max-width:72mm}.lt-ar{font-size:14pt;font-weight:900;line-height:1.3;max-width:72mm}
+.sec{gap:3.4mm;margin-bottom:3mm}
+.sn{width:9.8mm;height:9.8mm;border-width:.35mm}
+.sb{height:9.8mm;border-radius:4.9mm;font-size:10.5pt;font-weight:700;padding:0 6mm;box-shadow:0 .8mm 0 var(--gold)}
+.sb [dir=rtl]{font-size:10.5pt;font-weight:900}
+.h2{font-size:9.5pt;font-weight:700;border-bottom-width:.3mm;margin:.6mm 0 2.6mm}
+.h2 [dir=rtl]{font-weight:800}
+.nb{width:4.4mm;height:4.4mm;font-size:5.8pt}
+ol.pl li{border-bottom:0;padding:1mm 0;grid-template-columns:4.4mm 1fr;gap:2.2mm}
+ol.pl .nb{margin-top:.5mm}
+.pr .en{font-size:9.6pt;line-height:1.45}.pr .ar{font-size:12pt;line-height:1.75}
+.pr.inline .en,.pr.inline .ar{flex:0 1 auto}
+.c-list{padding:1.6mm 5mm 1.4mm;border-top:0}
+.lh{display:flex;justify-content:space-between;gap:6mm;font-size:9.5pt;font-weight:700;color:var(--dark);padding:2.4mm 5mm 0}
+.lh [dir=rtl]{font-weight:800;text-align:right}
+b.t{font-weight:700;text-decoration-thickness:.3mm;text-underline-offset:.8mm}
+/* one box cut into pieces, so a long list or paragraph can continue on the next page */
+.sg{border:0 solid var(--star);border-left-width:.3mm;border-right-width:.3mm;background:#fff;overflow:hidden}
+.sg.f{border-top-width:.3mm;border-radius:2.6mm 2.6mm 0 0}
+.sg.l{border-bottom-width:.3mm;border-radius:0 0 2.6mm 2.6mm;margin-bottom:3mm}
+.sg.f.l{border-radius:2.6mm}
+.sg .c-list{padding:.2mm 5mm}.sg.f>.c-list{padding-top:1.4mm}.sg.l>.c-list{padding-bottom:1.4mm}
+.content>.sg:first-child{border-top-width:.3mm}.content>.sg:last-child{border-bottom-width:.3mm}
+/* figures: small frame that hugs the picture, centred two-line caption */
+.fig{margin:0 0 3mm;text-align:center}
+.fig-c{display:inline-block;padding:1.9mm}
+.fig-c img{max-width:100%}
+figcaption{display:block;font-size:7pt;line-height:1.45;margin-top:1mm;opacity:1;color:#8d767b}
+figcaption span{display:block}figcaption b{font-weight:700}
+.figrow{display:flex;justify-content:space-around;align-items:flex-start;gap:4mm}
+.side{gap:3.6mm}.side .fig{margin-bottom:0}.side>div>.card:last-child{margin-bottom:0}
+.sidew{margin-bottom:3mm}
+table.tb th{font-size:8.6pt;padding:1.4mm 3mm}table.tb td{font-size:9pt}table.tb .tc-ar{font-family:AmiriQ,serif;font-size:11pt;line-height:1.7;margin-top:0;padding-top:0}
+table.tb th .tc-ar{font-family:Mada;font-size:9pt}
+/* questions */
+.qc .c-en .en{font-weight:700}.qc .c-ar .ar{line-height:1.7}
+.qc .c-ar{padding:.4mm 3mm .6mm 12.2mm}.qc .chip-ar{left:3.4mm;top:2.7mm}
+.qnum{font-size:5.5pt;top:3.4mm;right:3.6mm;padding:.8mm 1.5mm}
+.opts{display:block;border-top:0;padding:1.2mm 3.4mm 1.6mm}
+.op{border-radius:2mm;min-height:7.7mm;margin-top:1.4mm;padding:.2mm 3mm .2mm 1.6mm;border-width:.25mm;grid-template-columns:5mm 1fr}
+.op:first-child{margin-top:0}
+.op .l{width:4.8mm;height:4.8mm;font-size:5.8pt}
+.op .en{font-size:9.6pt}.op .ar{font-size:12pt;line-height:1.6}.op .pr{padding:0}
+.qans{margin:0;font-size:9pt;border-top-width:.3mm;padding:1.3mm 3.4mm;flex-wrap:nowrap}.qans span[dir=rtl]{font-weight:700}
+.qans span[dir=rtl] b{font-weight:800}
+/* cover */
+.cb-fr{inset:8.1mm;border-width:.3mm}.cb-fr2{inset:10.2mm;border-width:.3mm;opacity:1}
+.cb-subj{top:104mm}.cb-subj .e{font-size:24pt;font-weight:700}.cb-subj .a{font-size:22pt;line-height:1.25}
+.cb-low{left:19mm;right:19mm;top:150mm}
+.cb-title{border-radius:2.6mm;min-height:36.2mm;padding:7mm 8mm 6mm;display:flex;flex-direction:column;justify-content:center}
+.cb-title .a{font-size:17pt}.cb-title .e{font-size:10.5pt;margin-top:-1mm}
+.cb-badge{font-size:9pt;font-weight:800;padding:1.2mm 6.4mm;border-width:.35mm;top:-1.4mm}
+.cb-chips{margin-top:7.9mm;gap:6.3mm}.cb-chip{font-size:9.5pt;padding:1.9mm 8.6mm;border-width:.3mm}
+.cb-rule{width:110mm;margin-top:9.6mm;border-top-width:.3mm}
+.cb-ins{margin-top:4.6mm}.cb-ins small{font-size:6.5pt;font-weight:800;letter-spacing:.2em}
+.cb-ins b{margin-top:0;line-height:1.35}.cb-ins i{display:block;font-style:normal;font-weight:800;font-size:10pt;direction:rtl;margin-top:.6mm}
+.cb-foot{font-size:7.5pt;opacity:1;letter-spacing:0;bottom:16.5mm}
+ol.pl li:has(>.pr.inline){align-items:center}
+ol.pl li:has(>.pr.inline) .nb{margin-top:0}
+.pr.inline{align-items:center}
