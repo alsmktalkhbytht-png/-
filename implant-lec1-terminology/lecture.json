@@ -1,0 +1,2413 @@
+{
+ "meta": {
+  "subject_en": "Dental Implant",
+  "subject_ar": "زراعة الأسنان",
+  "short_ar": "زراعة الأسنان",
+  "unit_en": "Lecture 1",
+  "unit_ar": "المحاضرة 1",
+  "unit_label": "LEC",
+  "unit_no": "1",
+  "title_en": "Implant Terminology & Historical Background",
+  "title_ar": "مصطلحات الزرع والخلفية التاريخية",
+  "kind": "Theory — نظري",
+  "stage": "The fourth stage — الرابعة",
+  "instructor": "م.م. عمر إبراهيم",
+  "org_ar": "قسم تقنيات صناعة الأسنان · كلية بلاد الرافدين الجامعة",
+  "merge_questions": true
+ },
+ "blocks": [
+  {
+   "t": "title"
+  },
+  {
+   "t": "section",
+   "en": "Implant Terminology",
+   "ar": "مصطلحات الزرع"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Implant Dentistry:** It is the science concerned with the diagnosis, design, insertion, restoration and/or management of alloplastic or autogenous oral structures to restore the loss of contour, comfort, function, esthetics, speech and/ or health of the partially or completely edentulous patient",
+    "**Implant Prosthodontics:** It is the branch of implant dentistry concerning the restorative phase following implant placement and the over all treatment plan component before the placement of dental implant."
+   ],
+   "ar": [
+    "**طب الأسنان الزرعي** (`Implant Dentistry`): هو العلم المعني بتشخيص وتصميم وإدخال وترميم و/أو إدارة التراكيب الفموية الغريبة (`alloplastic`) أو الذاتية (`autogenous`) لاستعادة فقدان الشكل الخارجي والراحة والوظيفة والجمالية والكلام و/أو صحة المريض الذي فقد بعض أسنانه أو جميعها (`partially or completely edentulous`).",
+    "**التعويضات السنية الزرعية** (`Implant Prosthodontics`): هي فرع من طب الأسنان الزرعي يُعنى بالمرحلة الترميمية التي تلي وضع الزرعة وبمكوّن خطة العلاج الشاملة قبل وضع الزرعة السنية."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_implant.jpg",
+   "en": "Dental implant in the jaw",
+   "ar": "زرعة سنية في الفك",
+   "h": "44mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_cases.jpg",
+   "en": "Implant prosthodontics: clinical cases",
+   "ar": "التعويضات الزرعية: حالات سريرية",
+   "h": "50mm"
+  },
+  {
+   "t": "h2",
+   "en": "Implant Prosthesis",
+   "ar": "التعويض الزرعي"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_prosth.jpg",
+   "en": "Implant prosthesis",
+   "ar": "التعويض الزرعي",
+   "h": "42mm"
+  },
+  {
+   "t": "section",
+   "en": "Indications, Advantages and Disadvantages",
+   "ar": "الاستطبابات والمزايا والعيوب"
+  },
+  {
+   "t": "h2",
+   "en": "Indications for Implants",
+   "ar": "استطبابات الزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "For completely edentulous patients with advanced residual ridge resorption, where it is difficult to obtain adequate retention.",
+    "For partially edentulous arches where removable partial dentures may weaken the abutment teeth and also provide reduced masticatory efficiency.",
+    "For single tooth replacements where fixed partial dentures cannot be placed.",
+    "Patient's desire"
+   ],
+   "ar": [
+    "للمرضى فاقدي الأسنان كليًا المصابين بامتصاص متقدم للارتفاع السنخي المتبقي (`residual ridge resorption`)، حيث يصعب الحصول على تثبيت كافٍ.",
+    "للأقواس فاقدة الأسنان جزئيًا حيث قد تُضعف الأطقم الجزئية المتحركة (`removable partial dentures`) الأسنان الداعمة (`abutment teeth`) وتوفر كفاءة مضغ أقل.",
+    "لتعويض سن واحدة حيث لا يمكن وضع الأطقم الجزئية الثابتة (`fixed partial dentures`).",
+    "رغبة المريض."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Advantages of Using Implants",
+   "ar": "مزايا استخدام الزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "*Preservation of bone:* The implant stimulates the bone like a natural tooth thereby preventing the progress of residual ridge resorption.",
+    "*Improved function:* Implants can be designed such that the effect of harmful forces can be minimized. The chewing efficiency is greater than other prosthetic replacements.",
+    "*Aesthetics:* Implants provide a natural emergence profile (appearance of the tooth as if it emerges directly from the soft tissues).",
+    "*Stability and retention:* Implants are more stable and retentive due to osseo-integration.",
+    "*Comfort:* Implants are more comfortable as the extent of the flanges of the final prosthesis can be reduced."
+   ],
+   "ar": [
+    "**المحافظة على العظم** (`Preservation of bone`): تحفّز الزرعة العظم كالسن الطبيعية مما يمنع تقدّم امتصاص الارتفاع السنخي المتبقي.",
+    "**تحسين الوظيفة** (`Improved function`): يمكن تصميم الزرعات بحيث يمكن تقليل تأثير القوى الضارة إلى الحد الأدنى. وكفاءة المضغ أكبر من التعويضات الأخرى.",
+    "**الجمالية** (`Aesthetics`): توفر الزرعات مظهرًا بزوغيًا طبيعيًا (`natural emergence profile`) (مظهر السن كأنها تبزغ مباشرة من الأنسجة الرخوة).",
+    "**الثبات والاحتفاظ** (`Stability and retention`): الزرعات أكثر ثباتًا واحتفاظًا بسبب الاندماج العظمي (`osseo-integration`).",
+    "**الراحة** (`Comfort`): الزرعات أكثر راحة لأنه يمكن تقليل امتداد الأجنحة (`flanges`) في التعويض النهائي."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Disadvantages of Implants",
+   "ar": "عيوب الزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is very expensive. Patient affordability is the primary concern in the use of implants.",
+    "Cannot be used in medically compromised patients who cannot undergo surgery.",
+    "Many patients do not accept longer duration of treatment and tedious fabrication procedures.",
+    "It requires a lot of patient cooperation because repeated recall visits for after care is essential.",
+    "It cannot be universally placed due to the presence of anatomical limitations."
+   ],
+   "ar": [
+    "غالية جدًا. وقدرة المريض على تحمّل الكلفة هي الشاغل الأول عند استخدام الزرعات.",
+    "لا يمكن استخدامها في المرضى ذوي الحالات الطبية الحرجة الذين لا يستطيعون الخضوع للجراحة.",
+    "لا يقبل كثير من المرضى طول مدة العلاج وإجراءات التصنيع المملة.",
+    "تتطلب تعاونًا كبيرًا من المريض لأن زيارات المراجعة المتكررة للعناية اللاحقة ضرورية.",
+    "لا يمكن وضعها عالميًا بسبب وجود محددات تشريحية."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Classification of Implants",
+   "ar": "تصنيف الزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Implants can be classified under five categories namely:",
+    "Depending on the placement within the tissues",
+    "Depending on the materials used",
+    "Depending on their reaction with bone",
+    "Depending on the classification of edentulous spaces",
+    "Depending on the treatment options"
+   ],
+   "ar": [
+    "يمكن تصنيف الزرعات ضمن خمس فئات هي:",
+    "حسب موضع الزرعة ضمن الأنسجة.",
+    "حسب المواد المستخدمة.",
+    "حسب تفاعلها مع العظم.",
+    "حسب تصنيف الفراغات فاقدة الأسنان.",
+    "حسب الخيارات العلاجية."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Depending on the placement within the tissues",
+   "ar": "حسب الموضع ضمن الأنسجة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Epiosteal Implants:** It is a dental implant that receives its primary bone support by resting on it. E.g. Sub-periosteal implants (Fig. 39.1).",
+    "**Transosteal Implants:** It is a dental implant that penetrates both cortical plates and passes through the entire thickness of the alveolar bone (Fig. 39.2a).",
+    "**Endosteal Implants:** It is a dental implant that extends into the basal bone for support. It transects only one cortical plate. It can be further classified into root form and plate form implants (Fig. 39.2b)."
+   ],
+   "ar": [
+    "**الزرعات فوق العظمية** (`Epiosteal Implants`): هي زرعة سنية تحصل على دعمها العظمي الأولي بالاستناد على العظم. مثال: الزرعات تحت السمحاق (`Sub-periosteal implants`) (الشكل 39.1).",
+    "**الزرعات عبر العظمية** (`Transosteal Implants`): هي زرعة سنية تخترق كلتا الصفيحتين القشريتين (`cortical plates`) وتمر عبر كامل سمك العظم السنخي (الشكل 39.2a).",
+    "**الزرعات داخل العظمية** (`Endosteal Implants`): هي زرعة سنية تمتد إلى العظم القاعدي (`basal bone`) للدعم. وتخترق صفيحة قشرية واحدة فقط. ويمكن تصنيفها أيضًا إلى زرعات بشكل الجذر (`root form`) وزرعات بشكل الصفيحة (`plate form`) (الشكل 39.2b)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_epi.jpg",
+   "en": "Fig. 39.1: Subperiosteal dental implants",
+   "ar": "الشكل 39.1: الزرعات السنية تحت السمحاق",
+   "h": "40mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_trans.jpg",
+   "en": "Fig. 39.2a: Transosteal implants · Fig. 39.2b: Endosteal implants",
+   "ar": "الشكل 39.2a: الزرعات عبر العظمية · الشكل 39.2b: الزرعات داخل العظمية",
+   "h": "46mm"
+  },
+  {
+   "t": "h2",
+   "en": "Depending on the Materials Used",
+   "ar": "حسب المواد المستخدمة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Based on the materials used, the implants can be classified into Metallic implants (Titanium, Titanium alloy, Cobalt Chromium Molybdenum alloy) and Non-metallic implants (Ceramics, Carbon)."
+   ],
+   "ar": [
+    "بناءً على المواد المستخدمة يمكن تصنيف الزرعات إلى زرعات معدنية (`Metallic implants`) (التيتانيوم، وسبيكة التيتانيوم، وسبيكة الكوبالت-كروم-موليبدنوم) وزرعات غير معدنية (`Non-metallic implants`) (السيراميك، والكربون)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Depending on their Reaction with Bone",
+   "ar": "حسب تفاعلها مع العظم"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Based on the ability of the implant to stimulate bone formation, implants can be classified into Bioactive (Hydroxyapatite) and Bio-inert implants (metals)."
+   ],
+   "ar": [
+    "بناءً على قدرة الزرعة على تحفيز تكوّن العظم يمكن تصنيف الزرعات إلى زرعات فعّالة حيويًا (`Bioactive`) (الهيدروكسي أباتايت) وزرعات خاملة حيويًا (`Bio-inert`) (المعادن)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Depending on the Classification of Edentulous Spaces (Kennedy)",
+   "ar": "حسب تصنيف الفراغات فاقدة الأسنان"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_kenA.jpg",
+   "en": "Fig. 39.4a: Kennedy's class I division A bone · Fig. 39.4b: division B bone",
+   "ar": "الشكل 39.4a: عظم كينيدي الصنف الأول القسم A · الشكل 39.4b: القسم B",
+   "h": "62mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Fig. 39.4a: Kennedy's class I division A bone. > 10 mm bone height. 7 mm bone length. crown implant ratio <1",
+    "Fig. 39.4b: Kennedy's class I division B bone. Moderate bone width (2.5 to 5 mm). Adequate bone height (> 10 mm). Adequate bone length (> 15 mm). Crown implant ratio is < 1",
+    "Fig. 39.4c: Kennedy's class I division C bone. Inadequate bone width, height and thickness not sufficient for endosteal implant placement. Crown implant ratio is > 1",
+    "Fig. 39.4d: Kennedy's class I division D bone. Edentulous areas with severly resorbed ridges. Crown implant ratio is > 5"
+   ],
+   "ar": [
+    "الشكل 39.4a: عظم كينيدي الصنف الأول القسم A (`division A`). ارتفاع العظم أكبر من `10` ملم. طول العظم `7` ملم. نسبة التاج إلى الزرعة (`crown implant ratio`) أقل من `1`.",
+    "الشكل 39.4b: عظم كينيدي الصنف الأول القسم B (`division B`). عرض عظم متوسط (`2.5` إلى `5` ملم). ارتفاع عظم كافٍ (أكبر من `10` ملم). طول عظم كافٍ (أكبر من `15` ملم). نسبة التاج إلى الزرعة أقل من `1`.",
+    "الشكل 39.4c: عظم كينيدي الصنف الأول القسم C (`division C`). عرض العظم غير كافٍ، والارتفاع والسمك غير كافيين لوضع زرعة داخل عظمية. نسبة التاج إلى الزرعة أكبر من `1`.",
+    "الشكل 39.4d: عظم كينيدي الصنف الأول القسم D (`division D`). مناطق فاقدة الأسنان ذات حواف ممتصة بشدة. نسبة التاج إلى الزرعة أكبر من `5`."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_kenC.jpg",
+   "en": "Fig. 39.4c: division C bone · Fig. 39.4d: division D bone",
+   "ar": "الشكل 39.4c: عظم القسم C · الشكل 39.4d: عظم القسم D",
+   "h": "44mm"
+  },
+  {
+   "t": "section",
+   "en": "Osseointegration",
+   "ar": "الاندماج العظمي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Osseointegration is a clinically asymptomatic rigid fixation of the implant within bone, during functional loading. This means that there is stable anchorage of the implant with bone covering its entire surface **without** an intervening connective tissue. So, the interface between the tissue and the implant is a strong one, which can withstand",
+    "Bioactive retention can be achieved in cases where the implant is coated with bioactive materials like hydroxyapatite. These bioactive materials stimulate bone formation leading to a physico-chemical bond. The implant is ankylosed with the bone."
+   ],
+   "ar": [
+    "**الاندماج العظمي** (`Osseointegration`) هو تثبيت صلب غير عَرَضي سريريًا للزرعة ضمن العظم أثناء التحميل الوظيفي. وهذا يعني وجود ارتساء ثابت للزرعة مع العظم الذي يغطي كامل سطحها **من دون** نسيج ضام فاصل. لذلك فإن السطح البيني بين النسيج والزرعة قوي، ويمكنه أن يتحمّل",
+    "يمكن تحقيق الاحتفاظ الفعّال حيويًا (`Bioactive retention`) في الحالات التي تُغطّى فيها الزرعة بمواد فعّالة حيويًا مثل الهيدروكسي أباتايت (`hydroxyapatite`). وتحفّز هذه المواد الفعّالة حيويًا تكوّن العظم مما يؤدي إلى رابطة فيزيائية كيميائية (`physico-chemical bond`). وتلتحم الزرعة مع العظم التحامًا (`ankylosed`)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Factors Affecting Osseointegration",
+   "ar": "العوامل المؤثرة في الاندماج العظمي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Occlusal load",
+    "Biocompatibility of the material",
+    "Implant design",
+    "Implant surface",
+    "Implant bed (surgical site)",
+    "Surgical technique",
+    "Infection"
+   ],
+   "ar": [
+    "الحمل الإطباقي (`Occlusal load`).",
+    "التوافق الحيوي للمادة (`Biocompatibility`).",
+    "تصميم الزرعة (`Implant design`).",
+    "سطح الزرعة (`Implant surface`).",
+    "سرير الزرعة (الموضع الجراحي) (`Implant bed`).",
+    "التقنية الجراحية (`Surgical technique`).",
+    "العدوى (`Infection`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_components.jpg",
+   "en": "Fig. 39.7: Schematic representation of standard implant components",
+   "ar": "الشكل 39.7: تمثيل تخطيطي لمكوّنات الزرعة القياسية",
+   "h": "62mm"
+  },
+  {
+   "t": "h2",
+   "en": "Branemark's Theory of Osseointegration",
+   "ar": "نظرية برانمارك في الاندماج العظمي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "P.I. Branemark (1982) proposed that implants integrate with bone such that the bone is laid very close to the implant material without an intervening connective tissue (Fig. 39.5).",
+    "Branemark also stated that the implant should not be loaded and must be and left out of function during the healing period for osseous integration to occur."
+   ],
+   "ar": [
+    "اقترح برانمارك (`P.I. Branemark`) (1982) أن الزرعات تندمج مع العظم بحيث يترسّب العظم قريبًا جدًا من مادة الزرعة من دون نسيج ضام فاصل (الشكل 39.5).",
+    "وذكر برانمارك أيضًا أنه يجب ألا تُحمَّل الزرعة وأن تُترك خارج الوظيفة خلال فترة الالتئام حتى يحدث الاندماج العظمي (`osseous integration`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_brane.jpg",
+   "en": "Fig. 39.5: Bone laid close to the implant material",
+   "ar": "الشكل 39.5: العظم المترسب قريبًا من مادة الزرعة",
+   "h": "38mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_loadimg.jpg",
+   "en": "Implants (A, B) and radiographs (C, D)",
+   "ar": "الزرعات (A وB) وصور شعاعية (C وD)",
+   "h": "44mm"
+  },
+  {
+   "t": "h2",
+   "en": "Occlusal load",
+   "ar": "الحمل الإطباقي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Overloading the reorganizing bone tissue prematurely, will cause failure of osseo-integration. Wait for fabrication of prosthesis. A two-stage implant insertion is advised. Second surgery is carried out 3-6 months later when osseointegration is complete."
+   ],
+   "ar": [
+    "إن تحميل النسيج العظمي الذي يعيد تنظيم نفسه تحميلًا زائدًا قبل أوانه يسبب فشل الاندماج العظمي. ويُنتظر حتى تصنيع التعويض. ويُنصح بزرع الزرعة على مرحلتين (`two-stage`). وتُجرى الجراحة الثانية بعد `3-6` أشهر عندما يكتمل الاندماج العظمي."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Biocompatibility",
+   "ar": "التوافق الحيوي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Materials available at present are cp Ti (commercially pure Titanium), Ti-6Al-4V (Titanium—6 Aluminium—4 Vanadium), cp Niobium and Hydrooxyapatite (HA). cp Ti is the most biocompatible material."
+   ],
+   "ar": [
+    "المواد المتاحة حاليًا هي التيتانيوم النقي تجاريًا (`cp Ti`)، و`Ti-6Al-4V` (تيتانيوم-`6` ألمنيوم-`4` فاناديوم)، والنيوبيوم النقي تجاريًا (`cp Niobium`)، والهيدروكسي أباتايت (`HA`). ويُعدّ `cp Ti` المادة الأكثر توافقًا حيويًا."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Implant design and surface",
+   "ar": "تصميم الزرعة وسطحها"
+  },
+  {
+   "t": "card",
+   "en": [
+    "*Implant design:* Most conducive design for osseointegration is cylindrical. They can be either threaded, HA coated or not.",
+    "*Implant surface:* A smooth surfaced implant is less prone for osseointegration as compared to an implant with mild surface roughness."
+   ],
+   "ar": [
+    "**تصميم الزرعة** (`Implant design`): أكثر التصاميم ملاءمة للاندماج العظمي هو الأسطواني. ويمكن أن تكون مسننة (`threaded`) أو مغطاة بالهيدروكسي أباتايت أو غير ذلك.",
+    "**سطح الزرعة** (`Implant surface`): الزرعة ذات السطح الأملس أقل عرضة للاندماج العظمي مقارنةً بالزرعة ذات الخشونة السطحية الخفيفة."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_surface.jpg",
+   "en": "Smooth surface · Rough surface",
+   "ar": "سطح أملس · سطح خشن",
+   "h": "42mm"
+  },
+  {
+   "t": "h2",
+   "en": "Surgical site, technique and infection control",
+   "ar": "الموضع الجراحي والتقنية ومكافحة العدوى"
+  },
+  {
+   "t": "card",
+   "en": [
+    "*Surgical site:* A healthy site is required for good osseointegration. Previously irradiated area is contra indicated. Smoking is contra indicated for implant placement as it affects vascular supply to the surgical site.",
+    "*Surgical technique:* The surgical site should be subjected to the minimum possible trauma. Surgical drilling is performed intermittently at a low rotatory rate using sharp instruments.",
+    "*Infection control:* Infection especially from the periodontium should be avoided. All surgical protocols to avoid infection should be followed."
+   ],
+   "ar": [
+    "**الموضع الجراحي** (`Surgical site`): يلزم موضع سليم لاندماج عظمي جيد. والمنطقة التي سبق تعريضها للإشعاع مضاد استطباب. والتدخين مضاد استطباب لوضع الزرعة لأنه يؤثر في التروية الدموية للموضع الجراحي.",
+    "**التقنية الجراحية** (`Surgical technique`): يجب أن يتعرض الموضع الجراحي لأقل رضّ ممكن. ويُجرى الحفر الجراحي بصورة متقطعة وبسرعة دورانية منخفضة باستخدام أدوات حادة.",
+    "**مكافحة العدوى** (`Infection control`): يجب تجنب العدوى، خاصةً القادمة من النسج الداعمة للسن (`periodontium`). ويجب اتباع جميع البروتوكولات الجراحية لتجنب العدوى."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Implant Components",
+   "ar": "مكوّنات الزرعة"
+  },
+  {
+   "t": "h2",
+   "en": "Implant Body or Fixture",
+   "ar": "جسم الزرعة أو التثبيت"
+  },
+  {
+   "t": "card",
+   "en": [
+    "The implant body is the component that is placed within the bone during first stage of surgery. It could be threaded or non-threaded.",
+    "Threaded implant bodies are available in commercially pure (cp) Titanium or as Titanium alloys. The Ti or Ti alloys may be with or without a hydroxyapatite coating."
+   ],
+   "ar": [
+    "جسم الزرعة (`implant body`) هو المكوّن الذي يوضع ضمن العظم خلال المرحلة الجراحية الأولى. ويمكن أن يكون مسننًا أو غير مسنن.",
+    "تتوفر أجسام الزرعات المسننة من التيتانيوم النقي تجاريًا (`cp`) أو كسبائك التيتانيوم. ويمكن أن يكون التيتانيوم أو سبائكه مع طبقة هيدروكسي أباتايت أو من دونها."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_body.jpg",
+   "en": "Implant body (fixture)",
+   "ar": "جسم الزرعة (التثبيت)",
+   "h": "38mm"
+  },
+  {
+   "t": "h2",
+   "en": "Healing Screw",
+   "ar": "برغي الالتئام"
+  },
+  {
+   "t": "card",
+   "en": [
+    "During the healing phase, this screw is normally placed in the superior surface of the body. The functions of this component are:",
+    "Facilitates the suturing of soft tissue.",
+    "Prevents the growth of the tissue over the edge of the implant."
+   ],
+   "ar": [
+    "خلال طور الالتئام يوضع هذا البرغي عادةً في السطح العلوي للجسم. ووظائف هذا المكوّن هي:",
+    "تسهيل خياطة النسج الرخوة.",
+    "منع نمو النسيج فوق حافة الزرعة."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_heal.jpg",
+   "en": "Healing screw in place",
+   "ar": "برغي الالتئام في موضعه",
+   "h": "38mm"
+  },
+  {
+   "t": "h2",
+   "en": "Abutments",
+   "ar": "الدعامات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Abutment is the part of the implant, which resembles a prepared tooth, and is designed to be screwed into the implant body. It is the primary component, which provides retention to the prosthesis (fixed partial denture)."
+   ],
+   "ar": [
+    "**الدعامة** (`Abutment`) هي جزء من الزرعة يشبه السن المحضّرة، وهي مصممة لتُبرغى في جسم الزرعة. وهي المكوّن الأساسي الذي يوفر الاحتفاظ للتعويض (الطقم الجزئي الثابت)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_abut.jpg",
+   "en": "Abutment placed on the implant",
+   "ar": "الدعامة المثبّتة على الزرعة",
+   "h": "38mm"
+  },
+  {
+   "t": "h2",
+   "en": "Impression Posts",
+   "ar": "أعمدة الطبعة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is a small stem that facilitates the transfer of the intra oral location (of the implant or abutment) to a similar position on the cast. They are placed over the implant body during impression making."
+   ],
+   "ar": [
+    "**عمود الطبعة** (`Impression post`) ساق صغيرة تسهّل نقل الموضع داخل الفم (للزرعة أو الدعامة) إلى موضع مماثل على القالب. وتوضع فوق جسم الزرعة أثناء أخذ الطبعة."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_post.jpg",
+   "en": "Impression posts",
+   "ar": "أعمدة الطبعة",
+   "h": "38mm"
+  },
+  {
+   "t": "h2",
+   "en": "Laboratory Analogues",
+   "ar": "المماثلات المخبرية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "These are machined structures, which represent the body of the implant. They are placed on the laboratory cast in order to fabricate an implant-supported prosthesis.",
+    "During surgery, after the implant body is inserted into the prepared bone cavity, the impression post is placed over it. Consecutively, the analogue is fixed over the impression post.",
+    "An impression is made and the analogue-impression post complex gets attached to the impression and comes away with it. When the impression is poured, the impression post analogue complex will get embedded to the cast."
+   ],
+   "ar": [
+    "هي تراكيب مُشغَّلة آليًا (`machined`) تمثّل جسم الزرعة. وتوضع على القالب المخبري من أجل تصنيع تعويض مدعوم بالزرعات.",
+    "أثناء الجراحة، بعد إدخال جسم الزرعة في الجوف العظمي المحضّر، يوضع عمود الطبعة فوقه. وبعد ذلك يُثبَّت المماثل فوق عمود الطبعة.",
+    "تؤخذ طبعة ويلتصق معقّد المماثل وعمود الطبعة بالطبعة ويخرج معها. وعند صبّ الطبعة يتضمّن القالب معقّد المماثل وعمود الطبعة مغروسًا فيه."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_analog.jpg",
+   "en": "Lab analog (D = 4.5)",
+   "ar": "المماثل المخبري (القطر `4.5`)",
+   "h": "46mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_lab.jpg",
+   "en": "Analogues on the working cast",
+   "ar": "المماثلات على القالب العامل",
+   "h": "42mm"
+  },
+  {
+   "t": "h2",
+   "en": "Waxing Sleeves",
+   "ar": "أكمام التشميع"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Waxing sleeves are designed to be attached to the body of the implant. It is actually fixed to the laboratory analogue during the fabrication of the super structure. They will later form a part of the super structure of the implant (Fig. 39.8)."
+   ],
+   "ar": [
+    "**أكمام التشميع** (`Waxing sleeves`) مصممة لتُرفق بجسم الزرعة. وتُثبَّت فعليًا على المماثل المخبري أثناء تصنيع البنية العلوية (`super structure`). وستشكّل لاحقًا جزءًا من البنية العلوية للزرعة (الشكل 39.8)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_sleeve.jpg",
+   "en": "Waxing sleeves on the cast",
+   "ar": "أكمام التشميع على القالب",
+   "h": "40mm"
+  },
+  {
+   "t": "h2",
+   "en": "Prosthesis Retaining Screws",
+   "ar": "براغي تثبيت التعويض"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Prosthesis retaining screw penetrates the fixed restoration and secures it to the abutment."
+   ],
+   "ar": [
+    "**برغي تثبيت التعويض** (`Prosthesis retaining screw`) يخترق الترميم الثابت ويثبّته على الدعامة."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Types of Implant Super-structures",
+   "ar": "أنواع البنى العلوية للزرعة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "A super structure is the prosthetic component fabricated over the implant after it's placement. At this stage, the implant that supports the prosthesis is considered as an abutment. Commonly used super structures include overdentures, fixed"
+   ],
+   "ar": [
+    "**البنية العلوية** (`super structure`) هي المكوّن التعويضي الذي يُصنَّع فوق الزرعة بعد وضعها. وفي هذه المرحلة تُعدّ الزرعة التي تدعم التعويض دعامة. ومن البنى العلوية الشائعة الاستخدام الأطقم المغطّية (`overdentures`)، والثابتة"
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Materials Used in Dental Implants",
+   "ar": "المواد المستخدمة في الزرعات السنية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "**Metals:** Stainless steel; Cobalt-Chromium-Molybdenum alloys; Titanium and its alloys; Surface coated Titanium; Gold; Tantalum",
+    "**Ceramics:** Hydroxyapatite; Bio-glass; Aluminium oxide",
+    "**Polymers and Composites**",
+    "**Others:** Carbons"
+   ],
+   "ar": [
+    "**المعادن** (`Metals`): الفولاذ المقاوم للصدأ؛ سبائك الكوبالت-كروم-موليبدنوم؛ التيتانيوم وسبائكه؛ التيتانيوم المغطّى سطحيًا؛ الذهب؛ التنتالوم.",
+    "**السيراميك** (`Ceramics`): الهيدروكسي أباتايت؛ الزجاج الحيوي (`Bio-glass`)؛ أكسيد الألمنيوم.",
+    "**البوليمرات والمركّبات** (`Polymers and Composites`).",
+    "**أخرى** (`Others`): الكربونات (`Carbons`)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Metals",
+   "ar": "المعادن"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Platinum, silver, cobalt alloys, steel, lead and titanium are the most commonly used metals in dental implantology."
+   ],
+   "ar": [
+    "البلاتين والفضة وسبائك الكوبالت والفولاذ والرصاص والتيتانيوم هي أكثر المعادن استخدامًا في طب الأسنان الزرعي (`dental implantology`)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Stainless Steel",
+   "ar": "الفولاذ المقاوم للصدأ"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Steel is an iron-based alloy, which contains less than 1.2% of carbon. Stainless steel is a type of steel with 12 to 30% Chromium. Stainless steel can be classified into three types based on its composition. They include Ferritic, Martensitic and Austenitic steel.",
+    "*Disadvantages*",
+    "It cannot be used in nickel sensitive patients",
+    "It is susceptible to pit and crevice corrosions",
+    "Direct contact with a dissimilar metal crown should be avoided to prevent galvanism."
+   ],
+   "ar": [
+    "الفولاذ سبيكة أساسها الحديد وتحتوي على أقل من `1.2%` من الكربون. والفولاذ المقاوم للصدأ نوع من الفولاذ يحتوي على `12` إلى `30%` كروم. ويمكن تصنيفه إلى ثلاثة أنواع بحسب تركيبه، وهي الفولاذ الحديدي (`Ferritic`) والمارتنزيتي (`Martensitic`) والأوستنيتي (`Austenitic`).",
+    "**العيوب** (`Disadvantages`):",
+    "لا يمكن استخدامه في المرضى الحساسين للنيكل.",
+    "عرضة للتآكل الحفري والشقّي (`pit and crevice corrosions`).",
+    "يجب تجنب التماس المباشر مع تاج معدني مخالف لتجنب الغلفنة (`galvanism`)."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Cobalt-Chromium-Molybdenum Alloys",
+   "ar": "سبائك الكوبالت-كروم-موليبدنوم"
+  },
+  {
+   "t": "card",
+   "en": [
+    "They can be cast and annealed for custom-made implant designs.",
+    "*Advantages*",
+    "Economical",
+    "Long term clinical success",
+    "*Disadvantages*",
+    "Poor ductility"
+   ],
+   "ar": [
+    "يمكن سبكها وتلدينها (`annealed`) لتصاميم الزرعات المصنوعة خصيصًا.",
+    "**المزايا** (`Advantages`):",
+    "اقتصادية.",
+    "نجاح سريري طويل الأمد.",
+    "**العيوب** (`Disadvantages`):",
+    "ليونة (`ductility`) ضعيفة."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Titanium and its Alloys",
+   "ar": "التيتانيوم وسبائكه"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Titanium is a highly reactive metal. It is the material of choice because of its predictable interaction with the biological environment.",
+    "*Composition*",
+    "Commercially pure Titanium (99.999% Pure Titanium) is available for the use in dental implants",
+    "Commonly used Titanium alloys contain 90% by weight Titanium, 6% by weight of Aluminium and 4% by weight of Vanadium.",
+    "*Advantages*",
+    "Osseointegration",
+    "Bio-degradative products from aluminium and vanadium produce favourable tissue response",
+    "High corrosion resistance"
+   ],
+   "ar": [
+    "التيتانيوم معدن شديد التفاعل. وهو المادة المختارة بسبب تفاعله المتوقع مع البيئة الحيوية.",
+    "**التركيب** (`Composition`):",
+    "يتوفر التيتانيوم النقي تجاريًا (`99.999%` تيتانيوم نقي) للاستخدام في الزرعات السنية.",
+    "تحتوي سبائك التيتانيوم الشائعة الاستخدام على `90%` بالوزن تيتانيوم، و`6%` بالوزن ألمنيوم، و`4%` بالوزن فاناديوم.",
+    "**المزايا** (`Advantages`):",
+    "الاندماج العظمي.",
+    "نواتج التحلل الحيوي للألمنيوم والفاناديوم تعطي استجابة نسيجية مواتية.",
+    "مقاومة عالية للتآكل."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Surface Coated Titanium",
+   "ar": "التيتانيوم المغطّى سطحيًا"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is new implant design where the titanium implant is coated with a plasma spray of hydroxyapatite, which improves the rate and quality of osseointegration. Hann and Palich developed it.",
+    "*Procedure*",
+    "Molten droplets of Titanium in the plasma state are bombarded against the implant surface with high velocity at high temperatures (15000°C).",
+    "The plasma spray will form a layer of 0.04 to 0.05mm after solidification.",
+    "Under microscopic examination, small-inter-connected pores are found on the plasma spray.",
+    "*Advantages*",
+    "Promotes bone growth",
+    "Improves osseointegration",
+    "*Disadvantages*",
+    "May disrupt the inter-facial attachment"
+   ],
+   "ar": [
+    "هو تصميم زرعة جديد تُغطّى فيه زرعة التيتانيوم برذاذ بلازما من الهيدروكسي أباتايت مما يحسّن معدل الاندماج العظمي ونوعيته. وقد طوّره هان وباليتش (`Hann and Palich`).",
+    "**الإجراء** (`Procedure`):",
+    "تُقذف قطيرات منصهرة من التيتانيوم في حالة البلازما على سطح الزرعة بسرعة عالية وبدرجات حرارة عالية (`15000°C`).",
+    "يشكّل رذاذ البلازما طبقة سمكها `0.04` إلى `0.05` ملم بعد التصلب.",
+    "عند الفحص المجهري توجد مسامات صغيرة متصلة ببعضها على رذاذ البلازما.",
+    "**المزايا** (`Advantages`):",
+    "يعزّز نمو العظم.",
+    "يحسّن الاندماج العظمي.",
+    "**العيوب** (`Disadvantages`):",
+    "قد يخلّ بالارتباط السطحي البيني (`inter-facial attachment`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_plasma.jpg",
+   "en": "Atmospheric plasma spraying",
+   "ar": "الرش بالبلازما الجوية",
+   "h": "36mm"
+  },
+  {
+   "t": "h2",
+   "en": "Ceramics",
+   "ar": "السيراميك"
+  },
+  {
+   "t": "card",
+   "en": [
+    "They are inorganic, non-metallic and non-polymeric materials manufactured by compacting and sintering the different components at high temperatures.",
+    "Ceramic implants are of two types namely, Bio-active (hydroxyapatite, bio-glass) and Bio-inert (aluminium oxide).",
+    "*Advantages*",
+    "Excellent biocompatibility",
+    "Minimal thermal and electrical conductivity",
+    "Modulus of expansion is similar to bone. Hence it can be used for load bearing areas.",
+    "Colour is similar to bone, enamel and dentin.",
+    "Chemical composition is similar to constituents of normal biological tissues",
+    "*Disadvantages*",
+    "Low mechanical, tensile and shear strength under fatigue loading",
+    "Variations in chemical and structural characteristics",
+    "Low attachment strengths for some coatings with substrate interfaces."
+   ],
+   "ar": [
+    "هي مواد غير عضوية وغير معدنية وغير بوليميرية تُصنَّع بالكبس والتلبيد (`sintering`) لمكوّناتها المختلفة في درجات حرارة عالية.",
+    "الزرعات السيراميكية نوعان: فعّالة حيويًا (`Bio-active`) (الهيدروكسي أباتايت والزجاج الحيوي) وخاملة حيويًا (`Bio-inert`) (أكسيد الألمنيوم).",
+    "**المزايا** (`Advantages`):",
+    "توافق حيوي ممتاز.",
+    "توصيل حراري وكهربائي ضئيل.",
+    "معامل التمدد مشابه للعظم، ولذلك يمكن استخدامها في مناطق تحمّل الحمل.",
+    "اللون مشابه للعظم والمينا والعاج.",
+    "التركيب الكيميائي مشابه لمكوّنات الأنسجة الحيوية الطبيعية.",
+    "**العيوب** (`Disadvantages`):",
+    "ضعف المقاومة الميكانيكية ومقاومة الشد والقص تحت حمل الكلال (`fatigue loading`).",
+    "اختلافات في الخصائص الكيميائية والبنيوية.",
+    "قوى التصاق منخفضة لبعض الطلاءات مع الأسطح البينية للركيزة (`substrate`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_zirc.jpg",
+   "en": "Titanium dental implants · Zirconia dental implants",
+   "ar": "زرعات التيتانيوم السنية · زرعات الزركونيا السنية",
+   "h": "40mm"
+  },
+  {
+   "t": "h2",
+   "en": "Hydroxyapatite",
+   "ar": "الهيدروكسي أباتايت"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is hydrated calcium phosphate with a formula [Ca10(PO4)10(OH)2] similar to bone (bone apatite) and teeth. It is available in block form and granular form. The major problem with this material is that it tends to get dispersed within the tissues. Hence a collagen based parchment membrane should be placed to confine the material and provide a good environment."
+   ],
+   "ar": [
+    "هو فوسفات الكالسيوم المائي بالصيغة `[Ca10(PO4)10(OH)2]` المشابهة للعظم (أباتايت العظم) والأسنان. ويتوفر بشكل كتل (`block`) وبشكل حبيبي (`granular`). والمشكلة الرئيسة في هذه المادة أنها تميل إلى التشتت ضمن الأنسجة. ولذلك يجب وضع غشاء رقّي قائم على الكولاجين (`collagen based parchment membrane`) لحصر المادة وتوفير بيئة جيدة."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Aluminium Oxide",
+   "ar": "أكسيد الألمنيوم"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is found either in the poly-crystalline form or mono-crystalline form (sapphire). It is well tolerated by bone but it does not promote bone formation. Hence it is bio-inert.",
+    "*Properties*",
+    "High strength, stiffness and hardness",
+    "Available in blade or screw form",
+    "Bone and soft tissue integration has been demonstrated.",
+    "*Uses*",
+    "Used as abutments for partially edentulous arches",
+    "It is advantageous for tissue interface related investigations"
+   ],
+   "ar": [
+    "يوجد إما بالشكل متعدد البلورات (`poly-crystalline`) أو بالشكل أحادي البلورة (`mono-crystalline`) (الياقوت الأزرق `sapphire`). ويتحمله العظم جيدًا لكنه لا يعزّز تكوّن العظم. ولذلك فهو خامل حيويًا.",
+    "**الخصائص** (`Properties`):",
+    "قوة وصلابة وقساوة عالية.",
+    "يتوفر بشكل شفرة (`blade`) أو برغي.",
+    "تم إثبات الاندماج مع العظم والنسج الرخوة.",
+    "**الاستعمالات** (`Uses`):",
+    "يُستخدم كدعامات للأقواس فاقدة الأسنان جزئيًا.",
+    "مفيد في الأبحاث المتعلقة بالسطح البيني مع النسيج."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Polymers and Composites",
+   "ar": "البوليمرات والمركّبات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "They are used primarily as internal force distribution connectors for osseointegrated implants.",
+    "Polymers are fabricated in solid and porous forms. They are used for tissue attachments and replacement augmentations respectively.",
+    "They are used as coatings for force transfer from the implants to the tissues.",
+    "They are sensitive to sterilisation and handling techniques.",
+    "*Advantages*",
+    "Long term experience",
+    "Excellent biocompatibility",
+    "Ability to control properties through composite structures",
+    "*Disadvantages*",
+    "Porous polymers undergo elastic deformation and lead to closing or opening of regions intended for tissue ingrowth.",
+    "Difficult to clean the contaminated, porous particles",
+    "Composites have excellent biocompatibility and are in use for a very long time. They can be altered to suit the clinical situations. The primary disadvantage is that they are sensitive to handling and sterilisation and cannot be sterilised using steam or ethylene oxide."
+   ],
+   "ar": [
+    "تُستخدم أساسًا كموصّلات لتوزيع القوى الداخلية للزرعات المندمجة عظميًا.",
+    "تُصنَّع البوليمرات بشكل صلب ومسامي. وتُستخدم لتثبيت النسج وللتعويض الزيادي على التوالي.",
+    "تُستخدم كطلاءات لنقل القوى من الزرعات إلى الأنسجة.",
+    "وهي حساسة لتقنيات التعقيم والتعامل.",
+    "**المزايا** (`Advantages`):",
+    "خبرة طويلة الأمد.",
+    "توافق حيوي ممتاز.",
+    "القدرة على التحكم بالخصائص عبر البنى المركّبة (`composite structures`).",
+    "**العيوب** (`Disadvantages`):",
+    "تخضع البوليمرات المسامية لتشوّه مرن (`elastic deformation`) وتؤدي إلى انغلاق أو انفتاح مناطق مخصصة لنمو النسيج إلى الداخل.",
+    "يصعب تنظيف الجزيئات المسامية الملوّثة.",
+    "للمركّبات (`Composites`) توافق حيوي ممتاز وهي مستخدمة منذ زمن طويل جدًا. ويمكن تعديلها لتناسب الحالات السريرية. وعيبها الأساسي أنها حساسة للتعامل والتعقيم ولا يمكن تعقيمها بالبخار أو بأكسيد الإيثيلين."
+   ]
+  },
+  {
+   "t": "section",
+   "en": "Surgical Placement of Implants",
+   "ar": "الوضع الجراحي للزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Implant placement procedure includes three steps namely, preparation of study models, preparation of surgical stents and surgical placement of the implants."
+   ],
+   "ar": [
+    "تتضمن إجراءات وضع الزرعة ثلاث خطوات هي: تحضير نماذج الدراسة (`study models`)، وتحضير الدلائل الجراحية (`surgical stents`)، والوضع الجراحي للزرعات."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_stent1.jpg",
+   "en": "Surgical stent",
+   "ar": "الدليل الجراحي",
+   "h": "40mm"
+  },
+  {
+   "t": "h2",
+   "en": "Preparation of the Study Models",
+   "ar": "تحضير نماذج الدراسة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "It is the first step in implant placement wherein diagnostic casts prepared from diagnostic impressions are analysed. The diagnostic casts should be mounted on semi-adjustable articulators so that the condylar movements can be reproduced and other inter-arch factors can be analysed."
+   ],
+   "ar": [
+    "هي الخطوة الأولى في وضع الزرعة، وفيها تُحلَّل القوالب التشخيصية (`diagnostic casts`) المحضّرة من الطبعات التشخيصية. ويجب تركيب القوالب التشخيصية على مطابِق شبه قابل للضبط (`semi-adjustable articulators`) بحيث يمكن إعادة إنتاج حركات اللقمة (`condylar movements`) وتحليل العوامل الأخرى بين القوسين."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Preparation of the Surgical Stents",
+   "ar": "تحضير الدلائل الجراحية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "A surgical or a guiding stent is a prosthetic appliance, which helps to orient and position the implants. The term stent was coined after an English dentist Charles R. Stent.",
+    "**Ideal Requirements:** A surgical stent should fulfil the following requirements:",
+    "It should obtain sufficient stability and retention from the remaining teeth",
+    "It should provide an adequate overview of the surgical site",
+    "It should provide enough space for the reflected mucoperiosteal flap"
+   ],
+   "ar": [
+    "الدليل الجراحي أو التوجيهي (`surgical or guiding stent`) جهاز تعويضي يساعد على توجيه الزرعات وتحديد موضعها. وقد سُمّي المصطلح (`stent`) تيمّنًا بطبيب الأسنان الإنكليزي تشارلز ستنت (`Charles R. Stent`).",
+    "**المتطلبات المثالية** (`Ideal Requirements`): يجب أن يحقق الدليل الجراحي المتطلبات الآتية:",
+    "أن يحصل على ثبات واحتفاظ كافيين من الأسنان المتبقية.",
+    "أن يوفر رؤية كافية للموضع الجراحي.",
+    "أن يوفر مساحة كافية للشريحة المخاطية السمحاقية المنعكسة (`reflected mucoperiosteal flap`)."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_stent2.jpg",
+   "en": "Using a stent on the cast",
+   "ar": "استخدام الدليل الجراحي على القالب",
+   "h": "40mm"
+  },
+  {
+   "t": "h2",
+   "en": "Fabrication of the stent",
+   "ar": "تصنيع الدليل الجراحي"
+  },
+  {
+   "t": "card",
+   "en": [
+    "The stent is fabricated using the compression moulding technique. A pattern of the stent is prepared (it resembles a denture base). The stent should extend into the gingival embrasures like the collars of a denture base. Posteriorly, it is limited to the posterior palatal seal area (Fig. 39.11).",
+    "After acrylizing the stent, it should be checked on the master cast. The area where the placement of an implant is planned should be marked on the stent and drilled. Hence, the stent will contain holes at the sites where implants are to be placed (Figs 39.12 and 39.13).",
+    "In case of edentulous arches opposing dentulous ones, the stents are fabricated on the opposing arch and a small wire is incorporated onto the stent along the long axis of the existing teeth. When placed in the patient's mouth, the"
+   ],
+   "ar": [
+    "يُصنَّع الدليل بتقنية القولبة بالانضغاط (`compression moulding technique`). ويُحضَّر نموذج للدليل (يشبه قاعدة الطقم). ويجب أن يمتد الدليل إلى الفرجات اللثوية (`gingival embrasures`) كأطواق قاعدة الطقم. وفي الخلف يتحدد بمنطقة السدّ الحنكي الخلفي (`posterior palatal seal`) (الشكل 39.11).",
+    "بعد أكرلة الدليل يجب فحصه على القالب الرئيس (`master cast`). وتُعلَّم المنطقة المخطط لوضع الزرعة فيها على الدليل وتُحفر. ولذلك سيحتوي الدليل على ثقوب في المواضع التي ستوضع فيها الزرعات (الشكلان 39.12 و39.13).",
+    "في حالة الأقواس فاقدة الأسنان المقابلة لأقواس ذات أسنان، تُصنَّع الأدلة على القوس المقابل ويُدمج سلك صغير في الدليل على امتداد المحور الطويل للأسنان الموجودة. وعند وضعه في فم المريض،"
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_stent3.jpg",
+   "en": "Fig. 39.11: Surgical stent",
+   "ar": "الشكل 39.11: الدليل الجراحي",
+   "h": "40mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_stent4.jpg",
+   "en": "Fig. 39.12: Acrylized surgical stent",
+   "ar": "الشكل 39.12: الدليل الجراحي المؤكرل",
+   "h": "46mm"
+  },
+  {
+   "t": "section",
+   "en": "Failures in Implants",
+   "ar": "إخفاقات الزرعات"
+  },
+  {
+   "t": "card",
+   "en": [
+    "An implant can be a long-term prosthesis when placed in ideal situations, but the possibility of failure does exist. The causes can be classified as follows:",
+    "Failure due to systemic factors.",
+    "Failure due to surgical complications.",
+    "Failure in the implant-prosthetic component.",
+    "Failure due poor patient compliance.",
+    "Now we shall discuss about each of these failures in detail."
+   ],
+   "ar": [
+    "يمكن أن تكون الزرعة تعويضًا طويل الأمد عند وضعها في ظروف مثالية، لكن إمكانية الإخفاق موجودة. ويمكن تصنيف الأسباب كما يأتي:",
+    "إخفاق بسبب العوامل الجهازية (`systemic factors`).",
+    "إخفاق بسبب المضاعفات الجراحية (`surgical complications`).",
+    "إخفاق في المكوّن التعويضي للزرعة (`implant-prosthetic component`).",
+    "إخفاق بسبب ضعف تعاون المريض (`poor patient compliance`).",
+    "وسنناقش الآن كلًّا من هذه الإخفاقات بالتفصيل."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_fail1.jpg",
+   "en": "Implant failures: clinical and radiographic views",
+   "ar": "إخفاقات الزرعات: مناظر سريرية وشعاعية",
+   "h": "46mm"
+  },
+  {
+   "t": "h2",
+   "en": "Failure due to Systemic Factors",
+   "ar": "الإخفاق بسبب العوامل الجهازية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "The types of systemic factors that may affect the implant success include:",
+    "If the patient develops systemic diseases like diabetes mellitus after implant placement, which decreases the prognosis.",
+    "The existing systemic condition may worsen after implant therapy.",
+    "Loss of tissue support due to increased progressive alveolar bone loss could lead to failure.",
+    "**Management:** All systemic conditions should be controlled and treated.",
+    "Tissue support can be improved by choosing a specific implant system considered ideal for the tissue."
+   ],
+   "ar": [
+    "من أنواع العوامل الجهازية التي قد تؤثر في نجاح الزرعة:",
+    "إذا أصيب المريض بأمراض جهازية مثل السكري (`diabetes mellitus`) بعد وضع الزرعة، مما يقلل الإنذار (`prognosis`).",
+    "قد تسوء الحالة الجهازية الموجودة بعد المعالجة الزرعية.",
+    "قد يؤدي فقدان الدعم النسيجي بسبب زيادة فقدان العظم السنخي التدريجي إلى الإخفاق.",
+    "**التدبير** (`Management`): يجب ضبط جميع الحالات الجهازية ومعالجتها.",
+    "يمكن تحسين الدعم النسيجي باختيار نظام زرعات محدد يُعدّ مثاليًا للنسيج."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Failure due to Surgical Complications",
+   "ar": "الإخفاق بسبب المضاعفات الجراحية"
+  },
+  {
+   "t": "card",
+   "en": [
+    "Implant surgery is an invasive procedure and all precaution to maintain asepsis should be followed. Factors which affect normal wound healing can produce implant failure. Infection of the surgical site can lead to loss of osseo-integration.",
+    "**Management:** Every precaution should be taken until bone and wound healing is complete. Aseptic procedures, antibiotic cover and good post-operative care are essential to ensure proper healing."
+   ],
+   "ar": [
+    "الجراحة الزرعية إجراء باضع (`invasive`) ويجب اتباع كل الاحتياطات للحفاظ على التعقيم (`asepsis`). والعوامل التي تؤثر في التئام الجرح الطبيعي قد تسبب إخفاق الزرعة. وقد تؤدي عدوى الموضع الجراحي إلى فقدان الاندماج العظمي.",
+    "**التدبير** (`Management`): يجب اتخاذ كل الاحتياطات حتى يكتمل التئام العظم والجرح. والإجراءات المعقمة والتغطية بالمضادات الحيوية والعناية الجيدة بعد الجراحة ضرورية لضمان الالتئام السليم."
+   ]
+  },
+  {
+   "t": "h2",
+   "en": "Failure Due to Implant Prosthetic Component Failure",
+   "ar": "الإخفاق بسبب فشل المكوّن التعويضي للزرعة"
+  },
+  {
+   "t": "card",
+   "en": [
+    "The most common problem faced in this category includes screw loosening and framework failure.",
+    "**Causes:** The common causes for an implant prosthetic component failure are:",
+    "*Screw design:* Conical screws in the implant superstructure tend to loosen. This problem can be overcome by using implants wotj flat head screw design.",
+    "*Inadequate torque application:* Torque is the amount of force required to tighten the implant. Proper torque should be applied for all implant prosthesis. If inadequate torque is applied, the screw attachment may get loosened. The torque value for gold screws is about 10 to 20 Ncm. In such cases, the implant prosthesis should be removed and thoroughly examined. The loose gold screw should be removed and replaced.",
+    "*Arch form:* The arch form should be maintained because it provides cross-arch splinting and tripod effect, which balance the prosthesis against masticatory forces. Failure to maintain the arch form can lead to loosening of the screw attachment and fracture of the super-structure. In such cases, the loosened component of the implant screw attachment should be replaced. The prosthesis should be re-cemented."
+   ],
+   "ar": [
+    "أكثر المشكلات شيوعًا في هذه الفئة تشمل ارتخاء البرغي (`screw loosening`) وفشل الهيكل (`framework failure`).",
+    "**الأسباب** (`Causes`): الأسباب الشائعة لفشل المكوّن التعويضي للزرعة هي:",
+    "**تصميم البرغي** (`Screw design`): تميل البراغي المخروطية في البنية العلوية للزرعة إلى الارتخاء. ويمكن التغلب على هذه المشكلة باستخدام زرعات بتصميم برغي ذي رأس مسطح (`flat head`).",
+    "**التطبيق غير الكافي لعزم الربط** (`Inadequate torque application`): العزم (`Torque`) هو مقدار القوة اللازمة لشدّ الزرعة. ويجب تطبيق عزم مناسب لجميع التعويضات الزرعية. وإذا طُبّق عزم غير كافٍ فقد يرتخي ارتباط البرغي. وقيمة العزم للبراغي الذهبية نحو `10` إلى `20` نيوتن سم (`Ncm`). وفي هذه الحالات يجب إزالة التعويض الزرعي وفحصه بدقة. ويجب إزالة البرغي الذهبي المرتخي واستبداله.",
+    "**شكل القوس** (`Arch form`): يجب المحافظة على شكل القوس لأنه يوفر تجبيرًا عبر القوس (`cross-arch splinting`) وتأثير الحامل الثلاثي (`tripod effect`) اللذين يوازنان التعويض ضد قوى المضغ. وقد يؤدي عدم المحافظة على شكل القوس إلى ارتخاء ارتباط البرغي وكسر البنية العلوية. وفي هذه الحالات يجب استبدال المكوّن المرتخي من ارتباط برغي الزرعة. ويجب إعادة تثبيت التعويض بالإسمنت."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_prosfail.jpg",
+   "en": "Prosthetic component failure: screw and radiograph",
+   "ar": "فشل المكوّن التعويضي: البرغي وصورة شعاعية",
+   "h": "52mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_arch.jpg",
+   "en": "Arch form: framework and prosthesis views",
+   "ar": "شكل القوس: مناظر الهيكل والتعويض",
+   "h": "38mm"
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_loss.jpg",
+   "en": "Cases: loss of arch form and restoration",
+   "ar": "حالات: فقدان شكل القوس والترميم",
+   "h": "38mm"
+  },
+  {
+   "t": "card",
+   "en": [
+    "*Implant loss:* It is a rare complication, which occurs due to sudden loss of alveolar bone. If this occurs in edentulous patients, the fixed prosthesis should be converted into a removable implant supported overdenture. In all other cases, an additional implant should be placed.",
+    "*Implant fracture:* In an implant system, the abutment and prosthesis are connected to the implant with screws. The system is designed such that the screws act as stress breakers thereby protecting the implant. Causes for fracture include lack of inter-maxillary space and excessive implant loading (Fail and safe mechanism). Management includes the use of 2-screw systems. Larger diameter implants with large wide platforms and large screws are recommended.",
+    "*Cantilever extensions:* The greater the cantilever distance, the greater is the chance for implant fracture. The factors, which modify cantilever length, include implant length, arch form, spacing, bone quality, occlusal considerations and parafunctional habits. Failure in such cases can be prevented by the use of the recommended cantilever length (15 mm or less in mandible and 10 mm or less in the maxilla)",
+    "*Inaccurate framework-abutment interface:* The prosthetic components are usually designed such that there is a precise junction between the abutment surface and the prosthetic framework. Inaccurate fit can lead to constant tension in the components, which may lead to screw loosening or fracture. Management includes the removal, indexing and re-soldering the framework until a proper fit is obtained.",
+    "*Occlusal factors:* There should be an equal distribution of forces. Increased forces on one implant can lead to prosthetic component breakage. Management includes designing the prosthesis such that there is equal distribution of forces. Careful occlusal adjustment during laboratory remount is sufficient to obtain better load distribution.",
+    "*Framework fracture:* Common areas of fracture include the solder joint and the point just distal to the distal most implant (It acts like a cantilever where more forces tend to concentrate). *Management:* The cross-sectional dimension should be increased to resist fracture. Fractured solder joint should be re-indexed and soldered."
+   ],
+   "ar": [
+    "**فقدان الزرعة** (`Implant loss`): مضاعفة نادرة تحدث بسبب فقدان مفاجئ للعظم السنخي. وإذا حدث ذلك في مرضى فاقدي الأسنان فيجب تحويل التعويض الثابت إلى طقم مغطٍّ متحرك مدعوم بالزرعات (`removable implant supported overdenture`). وفي جميع الحالات الأخرى يجب وضع زرعة إضافية.",
+    "**كسر الزرعة** (`Implant fracture`): في نظام الزرعة تتصل الدعامة والتعويض بالزرعة بوساطة براغٍ. ويُصمَّم النظام بحيث تعمل البراغي كمُكسِّرات للإجهاد (`stress breakers`) فتحمي الزرعة. ومن أسباب الكسر قلة المسافة بين الفكين (`inter-maxillary space`) والتحميل الزائد للزرعة (آلية الفشل الآمن `Fail and safe mechanism`). ويشمل التدبير استخدام أنظمة ببرغيين. وتُوصى الزرعات ذات القطر الأكبر مع منصات عريضة كبيرة وبراغٍ كبيرة.",
+    "**الامتدادات الكابولية** (`Cantilever extensions`): كلما زادت المسافة الكابولية زادت فرصة كسر الزرعة. والعوامل التي تعدّل طول الكابول تشمل طول الزرعة وشكل القوس والتباعد ونوعية العظم والاعتبارات الإطباقية والعادات الوظيفية الشاذة (`parafunctional habits`). ويمكن منع الإخفاق في هذه الحالات باستخدام طول الكابول الموصى به (`15` ملم أو أقل في الفك السفلي و`10` ملم أو أقل في الفك العلوي).",
+    "**الواجهة غير الدقيقة بين الهيكل والدعامة** (`Inaccurate framework-abutment interface`): تُصمَّم المكوّنات التعويضية عادةً بحيث يوجد التقاء دقيق بين سطح الدعامة والهيكل التعويضي. وقد يؤدي عدم الدقة في الملاءمة إلى توتر مستمر في المكوّنات، وقد يسبب ارتخاء البرغي أو كسره. ويشمل التدبير الإزالة والفهرسة (`indexing`) وإعادة لحام الهيكل حتى تتحقق ملاءمة مناسبة.",
+    "**العوامل الإطباقية** (`Occlusal factors`): يجب أن يكون هناك توزيع متساوٍ للقوى. وقد تؤدي زيادة القوى على زرعة واحدة إلى كسر المكوّن التعويضي. ويشمل التدبير تصميم التعويض بحيث يكون هناك توزيع متساوٍ للقوى. والتعديل الإطباقي الدقيق أثناء إعادة التركيب المخبري (`laboratory remount`) كافٍ للحصول على توزيع أفضل للحمل.",
+    "**كسر الهيكل** (`Framework fracture`): تشمل مناطق الكسر الشائعة وصلة اللحام (`solder joint`) والنقطة القاصية مباشرةً بعد أبعد زرعة (تعمل مثل كابول تميل القوى فيه إلى التركّز). **التدبير:** يجب زيادة البعد المقطعي لمقاومة الكسر. ويجب إعادة فهرسة وصلة اللحام المكسورة ولحامها."
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "assets/f_frame.jpg",
+   "en": "Framework and prosthesis: clinical steps",
+   "ar": "الهيكل والتعويض: الخطوات السريرية",
+   "h": "44mm"
+  }
+ ],
+ "questions": {
+  "mcq": [
+   {
+    "topic_en": "Terminology, indications, advantages and disadvantages",
+    "topic_ar": "المصطلحات والاستطبابات والمزايا والعيوب"
+   },
+   {
+    "en": "Implant Dentistry is the science concerned with:",
+    "ar": "طب الأسنان الزرعي هو العلم المعني بـ:",
+    "options": [
+     [
+      "extraction only",
+      "القلع فقط"
+     ],
+     [
+      "cleaning teeth only",
+      "تنظيف الأسنان فقط"
+     ],
+     [
+      "the diagnosis, design, insertion, restoration and/or management of alloplastic or autogenous oral structures",
+      "تشخيص وتصميم وإدخال وترميم و/أو إدارة التراكيب الفموية الغريبة أو الذاتية"
+     ],
+     [
+      "orthodontic wires",
+      "أسلاك التقويم"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Implant Prosthodontics is the branch concerning:",
+    "ar": "التعويضات السنية الزرعية هي فرع يُعنى بـ:",
+    "options": [
+     [
+      "the restorative phase following implant placement",
+      "المرحلة الترميمية التي تلي وضع الزرعة"
+     ],
+     [
+      "the surgical phase only",
+      "المرحلة الجراحية فقط"
+     ],
+     [
+      "bone grafting only",
+      "ترقيع العظم فقط"
+     ],
+     [
+      "tooth whitening",
+      "تبييض الأسنان"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Which is an indication for implants?",
+    "ar": "أيّ مما يلي من استطبابات الزرعات؟",
+    "options": [
+     [
+      "Patients who cannot undergo surgery",
+      "المرضى الذين لا يستطيعون الخضوع للجراحة"
+     ],
+     [
+      "Smokers",
+      "المدخنون"
+     ],
+     [
+      "Previously irradiated area",
+      "منطقة سبق تعريضها للإشعاع"
+     ],
+     [
+      "Completely edentulous patients with advanced residual ridge resorption",
+      "فاقدو الأسنان كليًا مع امتصاص متقدم للارتفاع السنخي المتبقي"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Which is an advantage of using implants?",
+    "ar": "أيّ مما يلي من مزايا استخدام الزرعات؟",
+    "options": [
+     [
+      "Very low cost",
+      "كلفة منخفضة جدًا"
+     ],
+     [
+      "Preservation of bone by stimulating it like a natural tooth",
+      "المحافظة على العظم بتحفيزه كالسن الطبيعية"
+     ],
+     [
+      "Short treatment time",
+      "قصر مدة العلاج"
+     ],
+     [
+      "Can be placed universally",
+      "يمكن وضعها عالميًا"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Implants are more stable and retentive due to:",
+    "ar": "الزرعات أكثر ثباتًا واحتفاظًا بسبب:",
+    "options": [
+     [
+      "cementation",
+      "الإسمنت"
+     ],
+     [
+      "osseo-integration",
+      "الاندماج العظمي"
+     ],
+     [
+      "flanges",
+      "الأجنحة"
+     ],
+     [
+      "wires",
+      "الأسلاك"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Which is a disadvantage of implants?",
+    "ar": "أيّ مما يلي من عيوب الزرعات؟",
+    "options": [
+     [
+      "Natural emergence profile",
+      "المظهر البزوغي الطبيعي"
+     ],
+     [
+      "Comfort",
+      "الراحة"
+     ],
+     [
+      "Greater chewing efficiency",
+      "كفاءة مضغ أكبر"
+     ],
+     [
+      "It is very expensive",
+      "أنها غالية جدًا"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Classification of implants",
+    "topic_ar": "تصنيف الزرعات"
+   },
+   {
+    "en": "Implants can be classified under how many categories?",
+    "ar": "ضمن كم فئة يمكن تصنيف الزرعات؟",
+    "options": [
+     [
+      "Five",
+      "خمس"
+     ],
+     [
+      "Four",
+      "أربع"
+     ],
+     [
+      "Three",
+      "ثلاث"
+     ],
+     [
+      "Seven",
+      "سبع"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "A dental implant that receives its primary bone support by resting on the bone is:",
+    "ar": "الزرعة السنية التي تحصل على دعمها العظمي الأولي بالاستناد على العظم هي:",
+    "options": [
+     [
+      "Endosteal",
+      "داخل عظمية"
+     ],
+     [
+      "Transosteal",
+      "عبر عظمية"
+     ],
+     [
+      "Epiosteal",
+      "فوق عظمية"
+     ],
+     [
+      "Root form",
+      "بشكل الجذر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "An implant that penetrates both cortical plates and passes through the entire thickness of the alveolar bone is:",
+    "ar": "الزرعة التي تخترق كلتا الصفيحتين القشريتين وتمر عبر كامل سمك العظم السنخي هي:",
+    "options": [
+     [
+      "Epiosteal",
+      "فوق عظمية"
+     ],
+     [
+      "Endosteal",
+      "داخل عظمية"
+     ],
+     [
+      "Sub-periosteal",
+      "تحت السمحاق"
+     ],
+     [
+      "Transosteal",
+      "عبر عظمية"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The endosteal implant transects:",
+    "ar": "تخترق الزرعة داخل العظمية:",
+    "options": [
+     [
+      "both cortical plates",
+      "كلتا الصفيحتين القشريتين"
+     ],
+     [
+      "only one cortical plate",
+      "صفيحة قشرية واحدة فقط"
+     ],
+     [
+      "no cortical plate",
+      "لا صفيحة قشرية"
+     ],
+     [
+      "the mandibular canal",
+      "القناة السنية السفلية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Endosteal implants can be further classified into:",
+    "ar": "يمكن تصنيف الزرعات داخل العظمية أيضًا إلى:",
+    "options": [
+     [
+      "bioactive and bio-inert",
+      "فعّالة حيويًا وخاملة حيويًا"
+     ],
+     [
+      "metal and ceramic",
+      "معدنية وسيراميكية"
+     ],
+     [
+      "root form and plate form",
+      "بشكل الجذر وبشكل الصفيحة"
+     ],
+     [
+      "one-stage and two-stage",
+      "مرحلة واحدة ومرحلتين"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Based on the materials used, which is a non-metallic implant?",
+    "ar": "بناءً على المواد المستخدمة، أيّ مما يلي زرعة غير معدنية؟",
+    "options": [
+     [
+      "Ceramics",
+      "السيراميك"
+     ],
+     [
+      "Titanium alloy",
+      "سبيكة التيتانيوم"
+     ],
+     [
+      "Titanium",
+      "التيتانيوم"
+     ],
+     [
+      "Cobalt Chromium Molybdenum alloy",
+      "سبيكة الكوبالت كروم موليبدنوم"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Based on reaction with bone, the Bioactive implant is:",
+    "ar": "بناءً على التفاعل مع العظم، الزرعة الفعّالة حيويًا هي:",
+    "options": [
+     [
+      "Aluminium oxide",
+      "أكسيد الألمنيوم"
+     ],
+     [
+      "Metals",
+      "المعادن"
+     ],
+     [
+      "Hydroxyapatite",
+      "الهيدروكسي أباتايت"
+     ],
+     [
+      "Steel",
+      "الفولاذ"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In Kennedy's class I division B bone, the crown implant ratio is:",
+    "ar": "في عظم كينيدي الصنف الأول القسم B تكون نسبة التاج إلى الزرعة:",
+    "options": [
+     [
+      "less than 1",
+      "أقل من `1`"
+     ],
+     [
+      "greater than 1",
+      "أكبر من `1`"
+     ],
+     [
+      "greater than 5",
+      "أكبر من `5`"
+     ],
+     [
+      "equal to 10",
+      "تساوي `10`"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Kennedy's class I division D bone has a crown implant ratio of:",
+    "ar": "عظم كينيدي الصنف الأول القسم D نسبة التاج إلى الزرعة فيه:",
+    "options": [
+     [
+      "less than 1",
+      "أقل من `1`"
+     ],
+     [
+      "greater than 1",
+      "أكبر من `1`"
+     ],
+     [
+      "0",
+      "`0`"
+     ],
+     [
+      "greater than 5",
+      "أكبر من `5`"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "topic_en": "Osseointegration",
+    "topic_ar": "الاندماج العظمي"
+   },
+   {
+    "en": "Osseointegration means stable anchorage of the implant with bone covering its entire surface:",
+    "ar": "الاندماج العظمي يعني ارتساء ثابتًا للزرعة مع العظم الذي يغطي كامل سطحها:",
+    "options": [
+     [
+      "with an intervening connective tissue",
+      "مع نسيج ضام فاصل"
+     ],
+     [
+      "without an intervening connective tissue",
+      "من دون نسيج ضام فاصل"
+     ],
+     [
+      "with a cement layer",
+      "مع طبقة إسمنت"
+     ],
+     [
+      "with a soft tissue layer",
+      "مع طبقة نسيج رخو"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Which is NOT a factor affecting osseointegration?",
+    "ar": "أيّ مما يلي ليس من العوامل المؤثرة في الاندماج العظمي؟",
+    "options": [
+     [
+      "Occlusal load",
+      "الحمل الإطباقي"
+     ],
+     [
+      "Color of the crown",
+      "لون التاج"
+     ],
+     [
+      "Infection",
+      "العدوى"
+     ],
+     [
+      "Implant surface",
+      "سطح الزرعة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Who proposed in 1982 that implants integrate with bone without an intervening connective tissue?",
+    "ar": "من اقترح عام `1982` أن الزرعات تندمج مع العظم من دون نسيج ضام فاصل؟",
+    "options": [
+     [
+      "Hann",
+      "هان"
+     ],
+     [
+      "Palich",
+      "باليتش"
+     ],
+     [
+      "Stent",
+      "ستنت"
+     ],
+     [
+      "Branemark",
+      "برانمارك"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "According to Branemark, during the healing period the implant:",
+    "ar": "وفق برانمارك، خلال فترة الالتئام تكون الزرعة:",
+    "options": [
+     [
+      "should not be loaded and must be left out of function",
+      "غير محمّلة وتُترك خارج الوظيفة"
+     ],
+     [
+      "should be fully loaded",
+      "محمّلة بالكامل"
+     ],
+     [
+      "should be removed",
+      "تُزال"
+     ],
+     [
+      "should be cemented",
+      "تُسمنَّت"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Premature overloading of the reorganizing bone tissue will cause:",
+    "ar": "التحميل الزائد المبكر للنسيج العظمي الذي يعيد تنظيم نفسه يسبب:",
+    "options": [
+     [
+      "faster osseointegration",
+      "اندماجًا عظميًا أسرع"
+     ],
+     [
+      "better esthetics",
+      "جمالية أفضل"
+     ],
+     [
+      "failure of osseointegration",
+      "فشل الاندماج العظمي"
+     ],
+     [
+      "no effect",
+      "لا تأثير"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "In the two-stage implant insertion, the second surgery is carried out after:",
+    "ar": "في زرع الزرعة على مرحلتين تُجرى الجراحة الثانية بعد:",
+    "options": [
+     [
+      "1 week",
+      "أسبوع"
+     ],
+     [
+      "10 years",
+      "`10` سنوات"
+     ],
+     [
+      "2 years",
+      "سنتين"
+     ],
+     [
+      "3-6 months",
+      "`3-6` أشهر"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The most biocompatible material is:",
+    "ar": "المادة الأكثر توافقًا حيويًا هي:",
+    "options": [
+     [
+      "Stainless steel",
+      "الفولاذ المقاوم للصدأ"
+     ],
+     [
+      "cp Ti",
+      "`cp Ti`"
+     ],
+     [
+      "Gold",
+      "الذهب"
+     ],
+     [
+      "Carbon",
+      "الكربون"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The most conducive implant design for osseointegration is:",
+    "ar": "التصميم الأكثر ملاءمة للاندماج العظمي هو:",
+    "options": [
+     [
+      "Flat",
+      "المسطح"
+     ],
+     [
+      "Cubic",
+      "المكعب"
+     ],
+     [
+      "Cylindrical",
+      "الأسطواني"
+     ],
+     [
+      "Conical only",
+      "المخروطي فقط"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Compared with an implant with mild surface roughness, a smooth surfaced implant is:",
+    "ar": "مقارنةً بزرعة ذات خشونة سطحية خفيفة، الزرعة ذات السطح الأملس:",
+    "options": [
+     [
+      "less prone for osseointegration",
+      "أقل عرضة للاندماج العظمي"
+     ],
+     [
+      "more prone for osseointegration",
+      "أكثر عرضة للاندماج العظمي"
+     ],
+     [
+      "not affected",
+      "لا تتأثر"
+     ],
+     [
+      "always bioactive",
+      "فعّالة حيويًا دائمًا"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Which is contra indicated for implant placement because it affects vascular supply to the surgical site?",
+    "ar": "أيّ مما يلي مضاد استطباب لوضع الزرعة لأنه يؤثر في التروية الدموية للموضع الجراحي؟",
+    "options": [
+     [
+      "Mouthwash",
+      "غسول الفم"
+     ],
+     [
+      "Brushing",
+      "التفريش"
+     ],
+     [
+      "Smoking",
+      "التدخين"
+     ],
+     [
+      "Vitamin C",
+      "فيتامين `C`"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Surgical drilling is performed:",
+    "ar": "يُجرى الحفر الجراحي:",
+    "options": [
+     [
+      "intermittently at a low rotatory rate using sharp instruments",
+      "بصورة متقطعة وبسرعة دورانية منخفضة باستخدام أدوات حادة"
+     ],
+     [
+      "continuously at a high rotatory rate",
+      "بصورة مستمرة وبسرعة دورانية عالية"
+     ],
+     [
+      "with blunt instruments",
+      "بأدوات كليلة"
+     ],
+     [
+      "without irrigation only",
+      "من دون ري فقط"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "topic_en": "Implant components",
+    "topic_ar": "مكوّنات الزرعة"
+   },
+   {
+    "en": "The component placed within the bone during the first stage of surgery is the:",
+    "ar": "المكوّن الذي يوضع ضمن العظم خلال المرحلة الجراحية الأولى هو:",
+    "options": [
+     [
+      "abutment",
+      "الدعامة"
+     ],
+     [
+      "analogue",
+      "المماثل"
+     ],
+     [
+      "waxing sleeve",
+      "كم التشميع"
+     ],
+     [
+      "implant body (fixture)",
+      "جسم الزرعة (التثبيت)"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The functions of the healing screw include:",
+    "ar": "من وظائف برغي الالتئام:",
+    "options": [
+     [
+      "retaining the final crown",
+      "تثبيت التاج النهائي"
+     ],
+     [
+      "facilitating the suturing of soft tissue and preventing growth of tissue over the edge of the implant",
+      "تسهيل خياطة النسج الرخوة ومنع نمو النسيج فوق حافة الزرعة"
+     ],
+     [
+      "taking the impression",
+      "أخذ الطبعة"
+     ],
+     [
+      "making the stent",
+      "صنع الدليل الجراحي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The abutment resembles a:",
+    "ar": "تشبه الدعامة:",
+    "options": [
+     [
+      "denture base",
+      "قاعدة الطقم"
+     ],
+     [
+      "prepared tooth",
+      "السن المحضّرة"
+     ],
+     [
+      "stent",
+      "الدليل الجراحي"
+     ],
+     [
+      "wax rim",
+      "الحافة الشمعية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The small stem that facilitates the transfer of the intra oral location of the implant to the cast is the:",
+    "ar": "الساق الصغيرة التي تسهّل نقل موضع الزرعة داخل الفم إلى القالب هي:",
+    "options": [
+     [
+      "healing screw",
+      "برغي الالتئام"
+     ],
+     [
+      "flange",
+      "الجناح"
+     ],
+     [
+      "super structure",
+      "البنية العلوية"
+     ],
+     [
+      "impression post",
+      "عمود الطبعة"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Laboratory analogues represent:",
+    "ar": "المماثلات المخبرية تمثّل:",
+    "options": [
+     [
+      "the body of the implant",
+      "جسم الزرعة"
+     ],
+     [
+      "the crown",
+      "التاج"
+     ],
+     [
+      "the soft tissue",
+      "النسيج الرخو"
+     ],
+     [
+      "the stent",
+      "الدليل الجراحي"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The prosthesis retaining screw:",
+    "ar": "برغي تثبيت التعويض:",
+    "options": [
+     [
+      "takes the impression",
+      "يأخذ الطبعة"
+     ],
+     [
+      "is placed in the bone first",
+      "يوضع في العظم أولًا"
+     ],
+     [
+      "penetrates the fixed restoration and secures it to the abutment",
+      "يخترق الترميم الثابت ويثبّته على الدعامة"
+     ],
+     [
+      "is a type of cement",
+      "نوع من الإسمنت"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "topic_en": "Materials used in implants",
+    "topic_ar": "مواد الزرعات"
+   },
+   {
+    "en": "Stainless steel is a type of steel with:",
+    "ar": "الفولاذ المقاوم للصدأ نوع من الفولاذ يحتوي على:",
+    "options": [
+     [
+      "no Chromium",
+      "لا كروم"
+     ],
+     [
+      "99% Titanium",
+      "`99%` تيتانيوم"
+     ],
+     [
+      "50% Gold",
+      "`50%` ذهب"
+     ],
+     [
+      "12 to 30% Chromium",
+      "`12` إلى `30%` كروم"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Which is NOT a type of stainless steel according to its composition?",
+    "ar": "أيّ مما يلي ليس من أنواع الفولاذ المقاوم للصدأ حسب تركيبه؟",
+    "options": [
+     [
+      "Ferritic",
+      "الحديدي"
+     ],
+     [
+      "Ceramic",
+      "السيراميكي"
+     ],
+     [
+      "Austenitic",
+      "الأوستنيتي"
+     ],
+     [
+      "Martensitic",
+      "المارتنزيتي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "Commonly used Titanium alloys contain:",
+    "ar": "تحتوي سبائك التيتانيوم الشائعة على:",
+    "options": [
+     [
+      "99% Aluminium",
+      "`99%` ألمنيوم"
+     ],
+     [
+      "50% Titanium and 50% Gold",
+      "`50%` تيتانيوم و`50%` ذهب"
+     ],
+     [
+      "90% Titanium, 6% Aluminium and 4% Vanadium",
+      "`90%` تيتانيوم و`6%` ألمنيوم و`4%` فاناديوم"
+     ],
+     [
+      "100% Vanadium",
+      "`100%` فاناديوم"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The surface coated titanium implant is coated with a plasma spray of:",
+    "ar": "تُغطّى زرعة التيتانيوم سطحيًا برذاذ بلازما من:",
+    "options": [
+     [
+      "hydroxyapatite",
+      "الهيدروكسي أباتايت"
+     ],
+     [
+      "gold",
+      "الذهب"
+     ],
+     [
+      "steel",
+      "الفولاذ"
+     ],
+     [
+      "carbon",
+      "الكربون"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The plasma spray forms a layer of:",
+    "ar": "يشكّل رذاذ البلازما طبقة سمكها:",
+    "options": [
+     [
+      "40 to 50 mm",
+      "`40` إلى `50` ملم"
+     ],
+     [
+      "4 to 5 mm",
+      "`4` إلى `5` ملم"
+     ],
+     [
+      "0.04 to 0.05 mm",
+      "`0.04` إلى `0.05` ملم"
+     ],
+     [
+      "0.4 to 0.5 cm",
+      "`0.4` إلى `0.5` سم"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Ceramic implants are of two types:",
+    "ar": "الزرعات السيراميكية نوعان:",
+    "options": [
+     [
+      "Bio-active and Bio-inert",
+      "فعّالة حيويًا وخاملة حيويًا"
+     ],
+     [
+      "Hard and soft",
+      "صلبة ولينة"
+     ],
+     [
+      "Threaded and plain",
+      "مسننة وسادة"
+     ],
+     [
+      "Metal and polymer",
+      "معدنية وبوليميرية"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "Aluminium oxide is bio-inert because:",
+    "ar": "أكسيد الألمنيوم خامل حيويًا لأنه:",
+    "options": [
+     [
+      "it is a polymer",
+      "بوليمر"
+     ],
+     [
+      "it stimulates bone formation",
+      "يحفّز تكوّن العظم"
+     ],
+     [
+      "it dissolves in tissues",
+      "يذوب في الأنسجة"
+     ],
+     [
+      "it is well tolerated by bone but does not promote bone formation",
+      "يتحمله العظم جيدًا لكنه لا يعزّز تكوّن العظم"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "The major problem with hydroxyapatite is that it:",
+    "ar": "المشكلة الرئيسة في الهيدروكسي أباتايت أنه:",
+    "options": [
+     [
+      "is too hard",
+      "شديد الصلابة"
+     ],
+     [
+      "tends to get dispersed within the tissues",
+      "يميل إلى التشتت ضمن الأنسجة"
+     ],
+     [
+      "is toxic",
+      "سام"
+     ],
+     [
+      "is magnetic",
+      "مغناطيسي"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The primary disadvantage of composites is that they:",
+    "ar": "العيب الأساسي للمركّبات أنها:",
+    "options": [
+     [
+      "have poor biocompatibility",
+      "ذات توافق حيوي ضعيف"
+     ],
+     [
+      "are sensitive to handling and sterilisation and cannot be sterilised using steam or ethylene oxide",
+      "حساسة للتعامل والتعقيم ولا يمكن تعقيمها بالبخار أو بأكسيد الإيثيلين"
+     ],
+     [
+      "cannot be altered",
+      "لا يمكن تعديلها"
+     ],
+     [
+      "are new",
+      "جديدة"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "topic_en": "Surgical placement and failures",
+    "topic_ar": "الوضع الجراحي والإخفاقات"
+   },
+   {
+    "en": "The implant placement procedure includes how many steps?",
+    "ar": "تتضمن إجراءات وضع الزرعة كم خطوة؟",
+    "options": [
+     [
+      "Two",
+      "اثنتين"
+     ],
+     [
+      "Seven",
+      "سبع"
+     ],
+     [
+      "Five",
+      "خمس"
+     ],
+     [
+      "Three",
+      "ثلاث"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "A surgical stent is:",
+    "ar": "الدليل الجراحي هو:",
+    "options": [
+     [
+      "a prosthetic appliance that helps to orient and position the implants",
+      "جهاز تعويضي يساعد على توجيه الزرعات وتحديد موضعها"
+     ],
+     [
+      "a type of screw",
+      "نوع من البراغي"
+     ],
+     [
+      "a bone graft",
+      "طعم عظمي"
+     ],
+     [
+      "a cement",
+      "إسمنت"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The surgical stent is fabricated using:",
+    "ar": "يُصنَّع الدليل الجراحي باستخدام:",
+    "options": [
+     [
+      "sintering",
+      "التلبيد"
+     ],
+     [
+      "casting only",
+      "السبك فقط"
+     ],
+     [
+      "the compression moulding technique",
+      "تقنية القولبة بالانضغاط"
+     ],
+     [
+      "plasma spray",
+      "رذاذ البلازما"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Posteriorly the surgical stent is limited to the:",
+    "ar": "يتحدد الدليل الجراحي في الخلف بـ:",
+    "options": [
+     [
+      "lip",
+      "الشفة"
+     ],
+     [
+      "tongue",
+      "اللسان"
+     ],
+     [
+      "retromolar pad",
+      "الوسادة خلف الرحوية"
+     ],
+     [
+      "posterior palatal seal area",
+      "منطقة السدّ الحنكي الخلفي"
+     ]
+    ],
+    "answer": "d"
+   },
+   {
+    "en": "Which is NOT one of the four causes of implant failure listed?",
+    "ar": "أيّ مما يلي ليس من الأسباب الأربعة لإخفاق الزرعة المذكورة؟",
+    "options": [
+     [
+      "Systemic factors",
+      "العوامل الجهازية"
+     ],
+     [
+      "The color of the abutment",
+      "لون الدعامة"
+     ],
+     [
+      "Poor patient compliance",
+      "ضعف تعاون المريض"
+     ],
+     [
+      "Surgical complications",
+      "المضاعفات الجراحية"
+     ]
+    ],
+    "answer": "b"
+   },
+   {
+    "en": "The most common problem in implant-prosthetic component failure includes:",
+    "ar": "أكثر المشكلات شيوعًا في فشل المكوّن التعويضي للزرعة تشمل:",
+    "options": [
+     [
+      "discoloration",
+      "تغيّر اللون"
+     ],
+     [
+      "bleeding",
+      "النزف"
+     ],
+     [
+      "screw loosening and framework failure",
+      "ارتخاء البرغي وفشل الهيكل"
+     ],
+     [
+      "caries",
+      "النخر"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "The torque value for gold screws is about:",
+    "ar": "قيمة العزم للبراغي الذهبية نحو:",
+    "options": [
+     [
+      "10 to 20 Ncm",
+      "`10` إلى `20` نيوتن سم"
+     ],
+     [
+      "100 to 200 Ncm",
+      "`100` إلى `200` نيوتن سم"
+     ],
+     [
+      "1 to 2 Ncm",
+      "`1` إلى `2` نيوتن سم"
+     ],
+     [
+      "500 Ncm",
+      "`500` نيوتن سم"
+     ]
+    ],
+    "answer": "a"
+   },
+   {
+    "en": "The recommended cantilever length is:",
+    "ar": "طول الكابول الموصى به هو:",
+    "options": [
+     [
+      "10 mm in mandible and 15 mm in maxilla",
+      "`10` ملم في السفلي و`15` ملم في العلوي"
+     ],
+     [
+      "30 mm in both jaws",
+      "`30` ملم في الفكين"
+     ],
+     [
+      "15 mm or less in mandible and 10 mm or less in the maxilla",
+      "`15` ملم أو أقل في الفك السفلي و`10` ملم أو أقل في الفك العلوي"
+     ],
+     [
+      "no limit",
+      "لا حد"
+     ]
+    ],
+    "answer": "c"
+   },
+   {
+    "en": "Common areas of framework fracture include:",
+    "ar": "تشمل مناطق كسر الهيكل الشائعة:",
+    "options": [
+     [
+      "the solder joint and the point just distal to the distal most implant",
+      "وصلة اللحام والنقطة القاصية مباشرةً بعد أبعد زرعة"
+     ],
+     [
+      "the incisal edge",
+      "الحافة القاطعة"
+     ],
+     [
+      "the healing screw only",
+      "برغي الالتئام فقط"
+     ],
+     [
+      "the tongue",
+      "اللسان"
+     ]
+    ],
+    "answer": "a"
+   }
+  ],
+  "tf": [
+   {
+    "en": "Implant prosthodontics concerns the restorative phase following implant placement.",
+    "ar": "تُعنى التعويضات السنية الزرعية بالمرحلة الترميمية التي تلي وضع الزرعة.",
+    "answer": "T"
+   },
+   {
+    "en": "Implants can be used in medically compromised patients who cannot undergo surgery.",
+    "ar": "يمكن استخدام الزرعات في المرضى ذوي الحالات الطبية الحرجة الذين لا يستطيعون الخضوع للجراحة.",
+    "answer": "F"
+   },
+   {
+    "en": "Transosteal implants penetrate both cortical plates.",
+    "ar": "تخترق الزرعات عبر العظمية كلتا الصفيحتين القشريتين.",
+    "answer": "T"
+   },
+   {
+    "en": "Hydroxyapatite implants are bio-inert.",
+    "ar": "زرعات الهيدروكسي أباتايت خاملة حيويًا.",
+    "answer": "F"
+   },
+   {
+    "en": "Osseointegration occurs with an intervening connective tissue.",
+    "ar": "يحدث الاندماج العظمي مع وجود نسيج ضام فاصل.",
+    "answer": "F"
+   },
+   {
+    "en": "A smooth surfaced implant is less prone for osseointegration than one with mild surface roughness.",
+    "ar": "الزرعة ذات السطح الأملس أقل عرضة للاندماج العظمي من ذات الخشونة السطحية الخفيفة.",
+    "answer": "T"
+   },
+   {
+    "en": "Smoking is contra indicated for implant placement.",
+    "ar": "التدخين مضاد استطباب لوضع الزرعة.",
+    "answer": "T"
+   },
+   {
+    "en": "The abutment is the primary component that provides retention to the prosthesis.",
+    "ar": "الدعامة هي المكوّن الأساسي الذي يوفر الاحتفاظ للتعويض.",
+    "answer": "T"
+   },
+   {
+    "en": "Cp Ti is the most biocompatible material.",
+    "ar": "التيتانيوم النقي تجاريًا هو المادة الأكثر توافقًا حيويًا.",
+    "answer": "T"
+   },
+   {
+    "en": "Stainless steel can be used in nickel sensitive patients.",
+    "ar": "يمكن استخدام الفولاذ المقاوم للصدأ في المرضى الحساسين للنيكل.",
+    "answer": "F"
+   },
+   {
+    "en": "Aluminium oxide promotes bone formation.",
+    "ar": "أكسيد الألمنيوم يعزّز تكوّن العظم.",
+    "answer": "F"
+   },
+   {
+    "en": "A larger cantilever distance increases the chance of implant fracture.",
+    "ar": "كلما زادت المسافة الكابولية زادت فرصة كسر الزرعة.",
+    "answer": "T"
+   },
+   {
+    "en": "Implant loss is a very common complication.",
+    "ar": "فقدان الزرعة مضاعفة شائعة جدًا.",
+    "answer": "F"
+   }
+  ],
+  "traps": [
+   {
+    "en": "Epiosteal, transosteal or endosteal: which transects only one cortical plate?",
+    "ar": "فوق عظمية أم عبر عظمية أم داخل عظمية: أيّها تخترق صفيحة قشرية واحدة فقط؟",
+    "answer_en": "The endosteal implant transects only one cortical plate. The transosteal implant penetrates both cortical plates.",
+    "answer_ar": "الزرعة داخل العظمية تخترق صفيحة قشرية واحدة فقط. أما الزرعة عبر العظمية فتخترق كلتا الصفيحتين القشريتين."
+   },
+   {
+    "en": "Bioactive or bio-inert: which is hydroxyapatite and which is aluminium oxide?",
+    "ar": "فعّالة حيويًا أم خاملة حيويًا: أيّهما الهيدروكسي أباتايت وأيّهما أكسيد الألمنيوم؟",
+    "answer_en": "Hydroxyapatite and bio-glass are bio-active; aluminium oxide is bio-inert.",
+    "answer_ar": "الهيدروكسي أباتايت والزجاج الحيوي فعّالان حيويًا؛ وأكسيد الألمنيوم خامل حيويًا."
+   },
+   {
+    "en": "Implant body or abutment: which is placed in the bone during the first stage of surgery?",
+    "ar": "جسم الزرعة أم الدعامة: أيّهما يوضع في العظم في المرحلة الجراحية الأولى؟",
+    "answer_en": "The implant body (fixture). The abutment resembles a prepared tooth and is screwed into the implant body.",
+    "answer_ar": "جسم الزرعة (التثبيت). أما الدعامة فتشبه السن المحضّرة وتُبرغى في جسم الزرعة."
+   },
+   {
+    "en": "Does steel contain more or less than 1.2% carbon, and how much Chromium does stainless steel have?",
+    "ar": "هل يحتوي الفولاذ على أكثر أم أقل من `1.2%` كربون، وكم كروم في الفولاذ المقاوم للصدأ؟",
+    "answer_en": "Steel contains less than 1.2% of carbon; stainless steel has 12 to 30% Chromium.",
+    "answer_ar": "يحتوي الفولاذ على أقل من `1.2%` كربون؛ والفولاذ المقاوم للصدأ فيه `12` إلى `30%` كروم."
+   },
+   {
+    "en": "Cantilever in mandible or maxilla: which has the longer recommended maximum?",
+    "ar": "الكابول في الفك السفلي أم العلوي: أيّهما حدّه الأقصى الموصى به أطول؟",
+    "answer_en": "Mandible: 15 mm or less; maxilla: 10 mm or less.",
+    "answer_ar": "الفك السفلي: `15` ملم أو أقل؛ الفك العلوي: `10` ملم أو أقل."
+   },
+   {
+    "en": "What was the term stent named after?",
+    "ar": "بمن سُمّي مصطلح الدليل الجراحي (`stent`)؟",
+    "answer_en": "It was coined after an English dentist Charles R. Stent.",
+    "answer_ar": "سُمّي تيمّنًا بطبيب الأسنان الإنكليزي تشارلز ستنت."
+   }
+  ],
+  "important": [
+   {
+    "en": "Q1- Define implant dentistry and implant prosthodontics.",
+    "ar": "س1- عرّف طب الأسنان الزرعي والتعويضات السنية الزرعية.",
+    "answer_en": "Implant Dentistry: the science concerned with the diagnosis, design, insertion, restoration and/or management of alloplastic or autogenous oral structures to restore the loss of contour, comfort, function, esthetics, speech and/or health of the partially or completely edentulous patient. Implant Prosthodontics: the branch of implant dentistry concerning the restorative phase following implant placement and the overall treatment plan component before the placement of dental implant.",
+    "answer_ar": "طب الأسنان الزرعي: العلم المعني بتشخيص وتصميم وإدخال وترميم و/أو إدارة التراكيب الفموية الغريبة أو الذاتية لاستعادة فقدان الشكل الخارجي والراحة والوظيفة والجمالية والكلام و/أو صحة المريض فاقد الأسنان جزئيًا أو كليًا. التعويضات السنية الزرعية: فرع من طب الأسنان الزرعي يُعنى بالمرحلة الترميمية التي تلي وضع الزرعة وبمكوّن خطة العلاج الشاملة قبل وضع الزرعة السنية."
+   },
+   {
+    "en": "Q2- Write the indications, advantages and disadvantages of implants.",
+    "ar": "س2- اكتب استطبابات الزرعات ومزاياها وعيوبها.",
+    "answer_en": "Indications: completely edentulous patients with advanced residual ridge resorption; partially edentulous arches where RPDs may weaken abutment teeth; single tooth replacements where FPDs cannot be placed; patient's desire. Advantages: preservation of bone, improved function, aesthetics, stability and retention, comfort. Disadvantages: very expensive; cannot be used in medically compromised patients; longer duration of treatment; requires patient cooperation; anatomical limitations.",
+    "answer_ar": "الاستطبابات: فاقدو الأسنان كليًا مع امتصاص متقدم للارتفاع السنخي؛ الأقواس فاقدة الأسنان جزئيًا حيث قد تُضعف الأطقم المتحركة الأسنان الداعمة؛ تعويض سن واحدة حيث لا يمكن وضع طقم ثابت؛ رغبة المريض. المزايا: المحافظة على العظم، وتحسين الوظيفة، والجمالية، والثبات والاحتفاظ، والراحة. العيوب: غالية جدًا؛ لا تُستخدم في ذوي الحالات الطبية الحرجة؛ طول مدة العلاج؛ تتطلب تعاون المريض؛ محددات تشريحية."
+   },
+   {
+    "en": "Q3- Classify implants.",
+    "ar": "س3- صنّف الزرعات.",
+    "answer_en": "Five categories: depending on the placement within the tissues (epiosteal, transosteal, endosteal); on the materials used (metallic, non-metallic); on their reaction with bone (bioactive, bio-inert); on the classification of edentulous spaces; and on the treatment options.",
+    "answer_ar": "خمس فئات: حسب الموضع ضمن الأنسجة (فوق عظمية، عبر عظمية، داخل عظمية)؛ وحسب المواد المستخدمة (معدنية، غير معدنية)؛ وحسب تفاعلها مع العظم (فعّالة حيويًا، خاملة حيويًا)؛ وحسب تصنيف الفراغات فاقدة الأسنان؛ وحسب الخيارات العلاجية."
+   },
+   {
+    "en": "Q4- What is osseointegration, and what are the factors affecting it?",
+    "ar": "س4- ما الاندماج العظمي وما العوامل المؤثرة فيه؟",
+    "answer_en": "A clinically asymptomatic rigid fixation of the implant within bone, during functional loading, with bone covering its entire surface without an intervening connective tissue. Factors: occlusal load, biocompatibility of the material, implant design, implant surface, implant bed (surgical site), surgical technique, infection.",
+    "answer_ar": "تثبيت صلب غير عَرَضي سريريًا للزرعة ضمن العظم أثناء التحميل الوظيفي، مع عظم يغطي كامل سطحها من دون نسيج ضام فاصل. العوامل: الحمل الإطباقي، والتوافق الحيوي للمادة، وتصميم الزرعة، وسطح الزرعة، وسرير الزرعة (الموضع الجراحي)، والتقنية الجراحية، والعدوى."
+   },
+   {
+    "en": "Q5- List the components of an implant and their functions.",
+    "ar": "س5- اذكر مكوّنات الزرعة ووظائفها.",
+    "answer_en": "Implant body (fixture): placed within the bone in the first stage. Healing screw: facilitates suturing of soft tissue and prevents tissue growth over the implant edge. Abutment: resembles a prepared tooth, screwed into the implant body, provides retention to the prosthesis. Impression posts: transfer the intra oral location to the cast. Laboratory analogues: represent the implant body on the cast. Waxing sleeves: fixed to the analogue during fabrication of the super structure. Prosthesis retaining screw: secures the fixed restoration to the abutment.",
+    "answer_ar": "جسم الزرعة (التثبيت): يوضع ضمن العظم في المرحلة الأولى. برغي الالتئام: يسهّل خياطة النسج الرخوة ويمنع نمو النسيج فوق حافة الزرعة. الدعامة: تشبه السن المحضّرة وتُبرغى في جسم الزرعة وتوفر الاحتفاظ للتعويض. أعمدة الطبعة: تنقل الموضع داخل الفم إلى القالب. المماثلات المخبرية: تمثّل جسم الزرعة على القالب. أكمام التشميع: تُثبَّت على المماثل أثناء تصنيع البنية العلوية. برغي تثبيت التعويض: يثبّت الترميم الثابت على الدعامة."
+   },
+   {
+    "en": "Q6- Write the materials used in dental implants with their advantages and disadvantages.",
+    "ar": "س6- اكتب المواد المستخدمة في الزرعات السنية مع مزاياها وعيوبها.",
+    "answer_en": "Metals (stainless steel, Co-Cr-Mo alloys, titanium and its alloys, surface coated titanium, gold, tantalum); Ceramics (hydroxyapatite, bio-glass, aluminium oxide); Polymers and composites; Others (carbons). E.g. titanium: osseointegration, high corrosion resistance; Co-Cr-Mo: economical, long term success but poor ductility; ceramics: excellent biocompatibility but low mechanical, tensile and shear strength.",
+    "answer_ar": "المعادن (الفولاذ المقاوم للصدأ، سبائك كوبالت-كروم-موليبدنوم، التيتانيوم وسبائكه، التيتانيوم المغطّى سطحيًا، الذهب، التنتالوم)؛ السيراميك (الهيدروكسي أباتايت، الزجاج الحيوي، أكسيد الألمنيوم)؛ البوليمرات والمركّبات؛ أخرى (الكربونات). مثلًا التيتانيوم: اندماج عظمي ومقاومة تآكل عالية؛ كوبالت-كروم-موليبدنوم: اقتصادية ونجاح طويل الأمد لكن ليونة ضعيفة؛ السيراميك: توافق حيوي ممتاز لكن مقاومة ميكانيكية وشد وقص منخفضة."
+   },
+   {
+    "en": "Q7- Describe the surgical stent: requirements and fabrication.",
+    "ar": "س7- صِف الدليل الجراحي: المتطلبات والتصنيع.",
+    "answer_en": "A surgical or guiding stent is a prosthetic appliance which helps to orient and position the implants. Requirements: sufficient stability and retention from the remaining teeth; adequate overview of the surgical site; enough space for the reflected mucoperiosteal flap. Fabrication: compression moulding technique; the pattern resembles a denture base, extends into the gingival embrasures, posteriorly limited to the posterior palatal seal area; after acrylizing it is checked on the master cast and drilled at the planned implant sites.",
+    "answer_ar": "الدليل الجراحي أو التوجيهي جهاز تعويضي يساعد على توجيه الزرعات وتحديد موضعها. المتطلبات: ثبات واحتفاظ كافيان من الأسنان المتبقية؛ رؤية كافية للموضع الجراحي؛ مساحة كافية للشريحة المخاطية السمحاقية المنعكسة. التصنيع: تقنية القولبة بالانضغاط؛ نموذجه يشبه قاعدة الطقم ويمتد إلى الفرجات اللثوية ويتحدد في الخلف بمنطقة السدّ الحنكي الخلفي؛ وبعد الأكرلة يُفحص على القالب الرئيس ويُحفر في مواضع الزرعات المخطط لها."
+   },
+   {
+    "en": "Q8- Discuss the failures in implants and their management.",
+    "ar": "س8- ناقش إخفاقات الزرعات وتدبيرها.",
+    "answer_en": "Causes: systemic factors (control and treat all systemic conditions); surgical complications (asepsis, antibiotic cover, good post-operative care); implant-prosthetic component failure (screw loosening, inadequate torque, arch form, implant loss, implant fracture, cantilever extensions, inaccurate framework-abutment interface, occlusal factors, framework fracture); poor patient compliance.",
+    "answer_ar": "الأسباب: العوامل الجهازية (ضبط ومعالجة جميع الحالات الجهازية)؛ المضاعفات الجراحية (التعقيم والتغطية بالمضادات الحيوية والعناية الجيدة بعد الجراحة)؛ فشل المكوّن التعويضي للزرعة (ارتخاء البرغي، عزم غير كافٍ، شكل القوس، فقدان الزرعة، كسر الزرعة، الامتدادات الكابولية، واجهة غير دقيقة بين الهيكل والدعامة، العوامل الإطباقية، كسر الهيكل)؛ ضعف تعاون المريض."
+   }
+  ]
+ }
+}
