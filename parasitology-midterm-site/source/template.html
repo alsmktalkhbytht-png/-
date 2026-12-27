@@ -34,7 +34,7 @@ bdi{unicode-bidi:isolate}
 const Q = JSON.parse(document.getElementById('data').textContent);
 const LOGO = '/*LOGO*/';
 const BYID = Object.fromEntries(Q.map(q => [q.id, q]));
-const KEY = 'bios-para-mid-v1';
+const KEY = 'bios-para-mid-v2';
 let S = {wrong:[], order:'file', auto:true, ses:null};
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
