@@ -1,4 +1,4 @@
-"""Dental Implant, lecture 3: fixed prostheses classification (text kept verbatim from the slides)."""
+"""Dental Implant, lecture 3: fixed prostheses classification (slide text; listed spelling errors corrected at the user's request)."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bios-engine"))
 from lecture import *
@@ -58,7 +58,7 @@ blocks = [
     "ولكن بخلاف التعويض `FP-2`، قد يكون لدى المريض خط شفة علوي طبيعي إلى عالٍ أثناء الابتسام أو خط شفة سفلي منخفض أثناء الكلام.")),
  C(("The ideal high smile line displays the interdental papilla of the maxillary anterior teeth but not the soft tissue above the midcervical regions.",
     "يُظهر خط الابتسامة العالي المثالي الحليمة بين السنية (`interdental papilla`) للأسنان الأمامية العلوية، ولا يُظهر النسيج الرخو فوق المناطق العنقية الوسطى (`midcervical regions`)."),
-   ("Approximately 7% of males and 14% of females have a high smile, or “gummy” smile, and display more than 2 mm of gingival above the free gingival margin of the teeth (Fig. 17.9).",
+   ("Approximately 7% of males and 14% of females have a high smile, or “gummy” smile, and display more than 2 mm of gingiva above the free gingival margin of the teeth (Fig. 17.9).",
     "نحو `7%` من الذكور و`14%` من الإناث لديهم ابتسامة عالية أو ابتسامة لثوية (`gummy smile`)، ويظهر لديهم أكثر من 2 ملم من اللثة فوق الحافة اللثوية الحرة للأسنان (الشكل `17.9`).")),
  F("fp3", "Fig. 17.9 (A, B): FP-3 prosthesis", "الشكل `17.9 (A, B)`: تعويض `FP-3`", "38mm"),
  C(("**Fig. 17.9** (A) A full-arch FP-3 maxillary implant prosthesis. Note the maxillary placement of implants in embrasure areas and irregular tissue level.",
@@ -147,7 +147,7 @@ blocks = [
 
  SEC("Completely Edentulous Jaws", "الفكّان فاقدا الأسنان كليًا"),
  C(("**Treatment options for completely edentulous jaws are:**", "**الخيارات العلاجية للفكين فاقدي الأسنان كليًا هي:**")),
- H2("A. Implant -Supported Fixed Prothesis", "أ. التعويض الثابت المسنود بالزرعات"),
+ H2("A. Implant -Supported Fixed Prosthesis", "أ. التعويض الثابت المسنود بالزرعات"),
  L(("Fixed prosthesis with 4-6 implants can generate occlusal forces approximately that of natural teeth while conventional dentures generate 1/4 the force of natural dentition.",
     "يمكن للتعويض الثابت مع 4 إلى 6 زرعات أن يولّد قوى إطباقية تقارب قوى الأسنان الطبيعية، في حين تولّد الأطقم التقليدية (`conventional dentures`) ربع قوة الأسنان الطبيعية."),
    ("Clinical successes suggested about 5 implants placed to support a 10 to 12-unit fixed mandibular prosthesis and 8 to 10-unit maxillary prosthesis (Fig 5).",
@@ -158,7 +158,7 @@ blocks = [
  SEC("Bone Density", "كثافة العظم"),
  L(("Directly related to implant successes", "ترتبط مباشرةً بنجاح الزرعات."),
    ("Four types of bone were identified", "حُدِّدت أربعة أنواع من العظم."),
-   ("Progressive loading change the amount of bone density around the dental implants",
+   ("Progressive loading changes the amount of bone density around the dental implants",
     "يغيّر التحميل التدريجي (`progressive loading`) مقدار كثافة العظم حول الزرعات السنية.")),
  F("dens", "Bone density types: OS D1, OS D2, OS D3, OS D4", "أنواع كثافة العظم: `OS D1` و`OS D2` و`OS D3` و`OS D4`", "56mm"),
  H2("Misch bone density classification", "تصنيف ميش لكثافة العظم"),

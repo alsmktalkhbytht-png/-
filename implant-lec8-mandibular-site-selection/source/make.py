@@ -1,4 +1,4 @@
-"""Dental Implant, lecture 8: mandibular implants site selection (text kept verbatim from the slides)."""
+"""Dental Implant, lecture 8: mandibular implants site selection (slide text; listed spelling errors corrected at the user's request)."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bios-engine"))
 from lecture import *
@@ -8,8 +8,8 @@ def od_table(name, a, b): return T(OD, [[name, a, b]], ["30mm", "", ""])
 
 blocks = [
  SEC("Implants Site Selection", "اختيار موضع الزرعات"),
- C(("The greatest available height of bone is located in the anterior mandible, between the mental foraminae.",
-    "يقع أكبر ارتفاع متوفر للعظم في الفك السفلي الأمامي، بين الثقبتين الذقنيتين (`mental foraminae`)."),
+ C(("The greatest available height of bone is located in the anterior mandible, between the mental foramina.",
+    "يقع أكبر ارتفاع متوفر للعظم في الفك السفلي الأمامي، بين الثقبتين الذقنيتين (`mental foramina`)."),
    ("This region also usually presents optimal density of bone for implant support.",
     "وعادةً ما تُظهر هذه المنطقة أيضًا الكثافة العظمية المثلى لإسناد الزرعة."),
    ("The available bone in the anterior mandible is divided into five equal columns of bone serving as potential implants site, labeled A, B, C, D, and E starting from the patient’s right side.",
@@ -91,9 +91,9 @@ blocks = [
     "**الشكل** `29-42`: يجب أن يدور تعويض `RP-5` أثناء الوظيفة على الزرعات الأمامية، حتى يحمّل التعويض الأنسجة الرخوة للفك السفلي الخلفي.")),
  F("bd2", "Two implants in the B and D positions", "زرعتان في الموضعين `B` و`D`", "44mm"),
  H2("Implant positions in OD-2", "مواضع الزرعات في الخيار OD-2"),
- C(("The two splinted implants should not be in the A and E positions, because these implants are placed just anterior to the mental foraminae.",
+ C(("The two splinted implants should not be in the A and E positions, because these implants are placed just anterior to the mental foramina.",
     "يجب ألّا تكون الزرعتان المجبَّرتان في الموضعين `A` و`E`، لأن هاتين الزرعتين توضعان أمام الثقبتين الذقنيتين مباشرةً."),
-   ("This result in a curved arch form anterior to the implant sites and is too long span with a greater flexibility of the superstructure.",
+   ("This results in a curved arch form anterior to the implant sites and is too long span with a greater flexibility of the superstructure.",
     "وينتج عن ذلك شكل قوس منحنٍ أمام مواضع الزرعات، وامتداد طويل جدًا مع مرونة أكبر للبنية العلوية."),
    ("As a result, five times more flexure is observed than if the implants were in the B and D locations.",
     "ونتيجةً لذلك يُلاحظ انثناء (`flexure`) أكثر بخمس مرات مما لو كانت الزرعتان في الموضعين `B` و`D`."),
@@ -261,7 +261,7 @@ traps = [
 ]
 important = [
  TR("Q1- Describe the implant sites in the anterior mandible.", "س1- صف مواضع الزرعات في الفك السفلي الأمامي.",
-    "The greatest available height of bone is in the anterior mandible, between the mental foraminae, with optimal density. It is divided into five equal columns labeled A, B, C, D, and E starting from the patient’s right side.",
+    "The greatest available height of bone is in the anterior mandible, between the mental foramina, with optimal density. It is divided into five equal columns labeled A, B, C, D, and E starting from the patient’s right side.",
     "أكبر ارتفاع متوفر للعظم في الفك السفلي الأمامي بين الثقبتين الذقنيتين، مع كثافة مثلى. ويُقسَّم إلى خمسة أعمدة متساوية تُسمّى `A` و`B` و`C` و`D` و`E` ابتداءً من الجهة اليمنى للمريض."),
  TR("Q2- What are the patient selection criteria for OD-1?", "س2- ما معايير اختيار المريض للخيار `OD-1`؟",
     "Cost is the most significant patient factor; the posterior ridge form is an inverted U shape with high parallel walls; the problem with the existing denture relates primarily to the amount of retention.",
@@ -273,7 +273,7 @@ important = [
     "Anatomical conditions good to excellent; posterior ridge form an inverted U shape with good to excellent support and lateral stability; minimal complaints related primarily to retention; requires a new prosthesis and is willing to invest slightly more time and expense; unable to insert additional implants within 3 years.",
     "الحالة التشريحية جيدة إلى ممتازة؛ شكل الارتفاع السنخي الخلفي على شكل حرف `U` مقلوب مع إسناد وثبات جانبي جيدين إلى ممتازين؛ شكاوى قليلة تتعلق أساسًا بالتثبيت؛ يحتاج إلى تعويض جديد ومستعد لوقت وكلفة أكثر قليلًا؛ ولا يستطيع إضافة زرعات خلال 3 سنوات."),
  TR("Q5- Why should the two splinted implants not be in the A and E positions?", "س5- لماذا يجب ألّا تكون الزرعتان المجبَّرتان في الموضعين `A` و`E`؟",
-    "They are just anterior to the mental foraminae, resulting in a curved arch form and too long span with greater flexibility; five times more flexure than B and D; this may result in bone loss, mobility of the implant, and possible fracture of an implant component.",
+    "They are just anterior to the mental foramina, resulting in a curved arch form and too long span with greater flexibility; five times more flexure than B and D; this may result in bone loss, mobility of the implant, and possible fracture of an implant component.",
     "لأنهما أمام الثقبتين الذقنيتين مباشرةً، فينتج شكل قوس منحنٍ وامتداد طويل جدًا مع مرونة أكبر؛ وانثناء أكثر بخمس مرات من `B` و`D`؛ وقد يؤدي ذلك إلى فقدان العظم وحركة الزرعة واحتمال كسر أحد مكوّناتها."),
  TR("Q6- What are the advantages of splinting A, C, and E implants compared with B and D?", "س6- ما مزايا تجبير زرعات `A` و`C` و`E` مقارنةً بـ`B` و`D`؟",
     "Six times reduction in superstructure flexure; less screw loosening; reduced implant reaction forces; better distribution of forces because of greater surface area; more limited rotation of the prosthesis.",

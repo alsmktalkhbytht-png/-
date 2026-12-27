@@ -1,4 +1,4 @@
-"""Dental Implant, lecture 6: surgical procedures (text kept verbatim from the slides)."""
+"""Dental Implant, lecture 6: surgical procedures (slide text; listed spelling errors corrected at the user's request)."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bios-engine"))
 from lecture import *
@@ -15,7 +15,7 @@ blocks = [
  L(("Direct observation of crestal bone volume before osteotomy. An **osteotomy** is any surgery that cuts and reshapes your bones.",
     "المشاهدة المباشرة لحجم العظم القمّي (`crestal bone`) قبل ثقب العظم. و**قطع العظم** (`osteotomy`) هو أي جراحة تقطع العظام وتعيد تشكيلها."),
    ("Direct observation during osteotomy preparation.", "المشاهدة المباشرة أثناء تحضير ثقب العظم."),
-   ("Ability to bone grafts the site at the time of implant placement.", "إمكانية الترقيع العظمي (`bone grafts`) للموضع وقت وضع الزرعة."),
+   ("Ability to bone graft the site at the time of implant placement.", "إمكانية الترقيع العظمي (`bone grafts`) للموضع وقت وضع الزرعة."),
    ("Implant body healing at or below the crest of bone which reduced risk of early loading during initial bone healing.",
     "التئام جسم الزرعة عند قمة العظم أو تحتها، مما يقلل خطر التحميل المبكر (`early loading`) أثناء الالتئام العظمي الأولي."),
    ("Local hygiene issues or anaerobic bacterial infiltration are not critical factor during initial healing.",
@@ -39,7 +39,7 @@ blocks = [
     "البروز الأعلى **للامتداد عبر المخاطي** (`permucosal extension`) **أكثر عرضةً لخطر التحميل** أثناء الالتئام، خصوصًا عند ارتداء ترميم انتقالي محمول على النسيج الرخو، مما يسبب معدل فشل التئام أعلى."),
    ("When a **bone graft** is considered at the time of implant restoration, one – stage approach is less indicated.",
     "عندما يُؤخذ **الترقيع العظمي** (`bone graft`) بالاعتبار وقت ترميم الزرعة، تكون طريقة المرحلة الواحدة أقل استطبابًا."),
-   ("The implant permucosal extension may be **unaesthetic** when it located in the esthetic zone of the mouth",
+   ("The implant permucosal extension may be **unaesthetic** when it is located in the esthetic zone of the mouth",
     "قد يكون الامتداد عبر المخاطي للزرعة **غير جمالي** (`unaesthetic`) عندما يقع في المنطقة الجمالية من الفم.")),
 
  SEC("3. Direct (Flapless) one – stage surgery", "3. الجراحة المباشرة (بلا شريحة)"),
@@ -75,7 +75,7 @@ blocks = [
  C(("Then a 2.5 mm diameter, end cutting twist drill is then used in the initial osteotomy to the depth established.",
     "ثم تُستخدم مثقبة حلزونية (`twist drill`) قاطعة عند النهاية بقطر `2.5` ملم في ثقب العظم الأولي إلى العمق المحدد."),
    ("The osteotomy location and angulation are assessed at this point.", "ويُقيَّم موقع ثقب العظم وميله عند هذه النقطة."),
-   ("Then a 3 mm diameter twists drill is then used to the desired length followed by a 3.4 mm **twist drill.**",
+   ("Then a 3 mm diameter twist drill is then used to the desired length followed by a 3.4 mm **twist drill.**",
     "ثم تُستخدم مثقبة حلزونية بقطر 3 ملم إلى الطول المطلوب، تليها **مثقبة حلزونية** بقطر `3.4` ملم.")),
  F("twist", "Twist drills in sequence", "المثاقب الحلزونية بالتسلسل", "42mm"),
  C(("Once again, the proper location and angulation of the osteotomy is verified, this is the final diameter for a 4 mm diameter implant.",
@@ -85,8 +85,8 @@ blocks = [
    ("This is not used when the bone density is **poor (D3 and D4).**", "ولا تُستخدم هذه عندما تكون كثافة العظم **ضعيفة** (`D3` و`D4`).")),
  F("crest", "Side-cutting crest drill", "المثقبة القمّية جانبية القطع", "50mm"),
  H2("Implant insertion", "إدخال الزرعة"),
- C(("The implant is rotated less than 30 revolutions per minute (rpm) into position by a low – speed, **high torque hand piece** or **a hand rachet.**",
-    "تُدوَّر الزرعة بأقل من 30 دورة في الدقيقة (`rpm`) إلى موضعها بواسطة **قبضة منخفضة السرعة عالية العزم** (`high torque hand piece`) أو **مفتاح يدوي** (`hand rachet`)."),
+ C(("The implant is rotated less than 30 revolutions per minute (rpm) into position by a low – speed, **high torque hand piece** or **a hand ratchet.**",
+    "تُدوَّر الزرعة بأقل من 30 دورة في الدقيقة (`rpm`) إلى موضعها بواسطة **قبضة منخفضة السرعة عالية العزم** (`high torque hand piece`) أو **مفتاح يدوي** (`hand ratchet`)."),
    ("The implant should not require a torque greater than **35 N-cm** while threading into position.",
     "ويجب ألّا تتطلب الزرعة عزمًا (`torque`) أكبر من `35 N-cm` أثناء لولبتها إلى موضعها.")),
  F("insert", "Threading the implant into position", "لولبة الزرعة إلى موضعها", "46mm"),

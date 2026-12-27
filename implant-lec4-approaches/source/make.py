@@ -1,4 +1,4 @@
-"""Dental Implant, lecture 4: dental implant approaches (text kept verbatim from the slides)."""
+"""Dental Implant, lecture 4: dental implant approaches (slide text; listed spelling errors corrected at the user's request)."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bios-engine"))
 from lecture import *
@@ -36,10 +36,10 @@ blocks = [
     "ثم يُربط ترميم مؤقت (`temporary restoration`) بالدعامة خارج التماس الإطباقي في الموعد نفسه.")),
 
  SEC("Prosthetic Components", "المكوّنات التعويضية"),
- C(("**Abutment:** is that portion of the implant that support or retains a prosthesis or implant superstructure.",
+ C(("**Abutment:** is that portion of the implant that supports or retains a prosthesis or implant superstructure.",
     "**الدعامة** (`Abutment`): هي ذلك الجزء من الزرعة الذي يسند أو يثبّت التعويض أو البنية العلوية للزرعة (`implant superstructure`).")),
  F("screwab", "Implant abutments", "دعامات الزرعة", "46mm"),
- C(("**Superstructure:** A metal framework that attached to the implant abutment and provides either retention for a removable prosthesis or a framework for a fixed prosthesis.",
+ C(("**Superstructure:** A metal framework that is attached to the implant abutment and provides either retention for a removable prosthesis or a framework for a fixed prosthesis.",
     "**البنية العلوية** (`Superstructure`): هيكل معدني يُربط بدعامة الزرعة ويوفّر إما التثبيت لتعويض متحرك أو هيكلًا لتعويض ثابت."),
    ("**Hygiene cover screw:** It is a screw placed over the abutment for screw retention to prevent debris and calculus from invading the internally threaded portion of the abutment retention during prosthesis fabrication between prosthetic appointments.",
     "**برغي الغطاء الصحي** (`Hygiene cover screw`): هو برغي يوضع فوق دعامة التثبيت بالبرغي لمنع الفضلات والقلح (`calculus`) من غزو الجزء المسنَّن داخليًا من الدعامة أثناء صنع التعويض بين المواعيد التعويضية.")),
@@ -59,7 +59,7 @@ blocks = [
    ("Manipulation in posterior region is easier compared with abutment for screw retention.", "العمل بها في المنطقة الخلفية أسهل مقارنةً بدعامة التثبيت بالبرغي.")),
  F("cement", "Abutments for cement retention", "دعامات التثبيت بالإسمنت", "42mm"),
  H2("Disadvantages of abutment for cement retention", "عيوب دعامة التثبيت بالإسمنت"),
- L(("Difficult to remove unless soft cement are used.", "صعبة الإزالة ما لم يُستخدم إسمنت ليّن (`soft cement`)."),
+ L(("Difficult to remove unless soft cement is used.", "صعبة الإزالة ما لم يُستخدم إسمنت ليّن (`soft cement`)."),
    ("Evaluation and maintenance of implant is difficult.", "تقييم الزرعة وصيانتها صعبان.")),
  H2("Types of abutment for cement retention", "أنواع دعامة التثبيت بالإسمنت"),
  L(("Single unit or one piece abutment.", "دعامة ذات وحدة مفردة أو قطعة واحدة."), ("Two piece abutment", "دعامة ذات قطعتين.")),
@@ -68,14 +68,14 @@ blocks = [
  H2("Disadvantages of abutment for screw retention", "عيوب دعامة التثبيت بالبرغي"),
  L(("Loosening of the screws.", "ارتخاء البراغي."), ("Difficult to obtain esthetics.", "صعوبة الحصول على الجمالية."),
    ("Greater chances of porcelain fracture.", "احتمال أكبر لكسر الخزف."), ("Access in the posterior regions difficult.", "الوصول إلى المناطق الخلفية صعب.")),
- H2("Factors that affecting screw connection", "العوامل المؤثرة في اتصال البرغي"),
+ H2("Factors affecting screw connection", "العوامل المؤثرة في اتصال البرغي"),
  L(("Poor abutment screw tightening.", "ضعف شدّ برغي الدعامة."), ("Excessive occlusal loading.", "التحميل الإطباقي الزائد."),
    ("Inadequate screw design.", "عدم كفاية تصميم البرغي.")),
 
  SEC("Clinical and Laboratory Pictures", "صور سريرية ومختبرية"),
  F("parts", "Implant components and crowns", "مكوّنات الزرعة والتيجان", "52mm"),
  F("megagen", "Use the MegaGen AnyRidge Socket Driver Hex=2.0mm", "استخدم مفك المقبس `MegaGen AnyRidge` بسداسي `Hex=2.0mm`", "60mm"),
- F("imp4", "Placement of Impression Coping · Unscrewing the Impression copings · Placement of Implant Analogs · Final cast with implant analouges in place",
+ F("imp4", "Placement of Impression Coping · Unscrewing the Impression copings · Placement of Implant Analogs · Final cast with implant analogues in place",
    "وضع غطاء الطبعة (`Impression Coping`) · فك أغطية الطبعة · وضع مماثلات الزرعة (`Implant Analogs`) · القالب النهائي مع مماثلات الزرعة في مواضعها", "74mm"),
  F("coping", "Coping on the implant in the mouth", "غطاء على الزرعة داخل الفم", "50mm"),
  F("red", "Coping in the mouth and in the impression", "الغطاء داخل الفم وداخل الطبعة", "44mm"),

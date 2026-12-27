@@ -1,4 +1,4 @@
-"""Dental Implant, lecture 5: biomaterials (text kept verbatim from the slides)."""
+"""Dental Implant, lecture 5: biomaterials (slide text; listed spelling errors corrected at the user's request)."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "bios-engine"))
 from lecture import *
@@ -36,7 +36,7 @@ blocks = [
     "وقيم المتانة أكبر من متانة العظم الكثيف (`compact bone`) بنحو `1.5` مرة."),
    ("The Titanium alloy (Ti6Al4V) is approximately six times stronger than compact bone, and in this manner affords more opportunities for designing it with thinner sections, such as plate form.",
     "سبيكة التيتانيوم `(Ti6Al4V)` أقوى من العظم الكثيف بنحو ست مرات، وبذلك تتيح فرصًا أكثر لتصميمها بمقاطع أرق مثل شكل الصفيحة (`plate form`).")),
- F("ti", "A-Porous Titanium alloy · B-Sold Titanium alloy", "`A` سبيكة تيتانيوم مسامية · `B` سبيكة تيتانيوم صلبة", "62mm"),
+ F("ti", "A-Porous Titanium alloy · B-Solid Titanium alloy", "`A` سبيكة تيتانيوم مسامية · `B` سبيكة تيتانيوم صلبة", "62mm"),
  H2("Disadvantages of Titanium", "عيوب التيتانيوم"),
  L(("Titanium might slowly degrade and increase the concentration of the metal in the bloodstream. Concerns exist regarding possible long term effects of titanium in the blood.",
     "قد يتحلل التيتانيوم ببطء ويزيد تركيز المعدن في مجرى الدم. وتوجد مخاوف بشأن التأثيرات المحتملة طويلة الأمد للتيتانيوم في الدم."),
@@ -55,9 +55,9 @@ blocks = [
     "ويوفّر الكروم (`Cr`) مقاومة التآكل من خلال السطح المؤكسد."),
    ("The Molybdenum (Mo) provides strength and corrosion resistance.",
     "ويوفّر الموليبدينوم (`Mo`) المتانة ومقاومة التآكل."),
-   ("This alloy included minor concentration of Nickle, Manganese, and Carbon.",
+   ("This alloy included minor concentration of Nickel, Manganese, and Carbon.",
     "وتضمّنت هذه السبيكة تركيزًا قليلًا من النيكل والمنغنيز والكربون."),
-   ("Nickle has a biocorrosion products and Carbon maintain the mechanical properties.",
+   ("Nickel has a biocorrosion products and Carbon maintain the mechanical properties.",
     "للنيكل نواتج تآكل حيوي (`biocorrosion products`)، ويحافظ الكربون على الخواص الميكانيكية.")),
  H2("Iron –Chromium – Nickel – based alloys", "السبائك المعتمدة على الحديد والكروم والنيكل"),
  C(("The stainless-steel alloys is used most often in ramus blade, ramus frame and stabilizer pins.",
@@ -138,7 +138,7 @@ blocks = [
     "تمتاز البوليمرات المقوّاة بالألياف (`Fiber-reinforced polymers`) بأنه يمكن تصميمها لتطابق خواص النسيج، ويمكن طلاؤها للارتباط بالأنسجة، ويمكن صنعها بكلفة منخفضة نسبيًا.")),
  H2("Biomedical Polymers", "البوليمرات الطبية الحيوية"),
  C(("The more inert biomedical polymeric biomaterials include:", "تشمل المواد الحيوية البوليمرية الطبية الأكثر خمولًا:")),
- L(("Polyether ether ketone (PEEK),", "بولي إيثر إيثر كيتون (`PEEK`)"), ("Polytetrafluroethylene (PTFE),", "بولي تترافلوروإيثيلين (`PTFE`)"),
+ L(("Polyether ether ketone (PEEK),", "بولي إيثر إيثر كيتون (`PEEK`)"), ("Polytetrafluoroethylene (PTFE),", "بولي تترافلوروإيثيلين (`PTFE`)"),
    ("Polyethyleneterephthalate (PET),", "بولي إيثيلين تيرفثالات (`PET`)"), ("Polymethylmethacrylate (PMMA),", "بولي مثيل ميثاكريلات (`PMMA`)"),
    ("Ultra high Molecular weight polyethylene (UHMW-PE),", "بولي إيثيلين فائق الوزن الجزيئي (`UHMW-PE`)"), ("polypropylene (PP),", "بولي بروبيلين (`PP`)"),
    ("Polysulfone (PSF),", "بولي سلفون (`PSF`)"), ("and Polydimethyl siloxane (PDS) or Silicone rubber (SR).", "وبولي ثنائي مثيل سيلوكسان (`PDS`) أو مطاط السيليكون (`SR`).")),
@@ -213,7 +213,7 @@ mcq = [
  Q("PMMA stands for:", "الاختصار `PMMA` يعني:",
    ("Polymethylmethacrylate", "بولي مثيل ميثاكريلات"), ("Polyether ether ketone", "بولي إيثر إيثر كيتون"), ("Polysulfone", "بولي سلفون"), ("Polypropylene", "بولي بروبيلين")),
  Q("PEEK stands for:", "الاختصار `PEEK` يعني:",
-   ("Polyether ether ketone", "بولي إيثر إيثر كيتون"), ("Polyethyleneterephthalate", "بولي إيثيلين تيرفثالات"), ("Polytetrafluroethylene", "بولي تترافلوروإيثيلين"), ("Polydimethyl siloxane", "بولي ثنائي مثيل سيلوكسان")),
+   ("Polyether ether ketone", "بولي إيثر إيثر كيتون"), ("Polyethyleneterephthalate", "بولي إيثيلين تيرفثالات"), ("Polytetrafluoroethylene", "بولي تترافلوروإيثيلين"), ("Polydimethyl siloxane", "بولي ثنائي مثيل سيلوكسان")),
  Q("Compared with other classes of biomaterials, polymers have:", "مقارنةً بالأصناف الأخرى من المواد الحيوية، للبوليمرات:",
    ("higher elongation to fracture", "استطالة أعلى حتى الكسر"), ("higher strength", "متانة أعلى"), ("higher elastic moduli", "معاملات مرونة أعلى"), ("higher electrical conductivity", "توصيل كهربائي أعلى")),
  Q("The elastic moduli of most polymers are closer to:", "معاملات المرونة لمعظم البوليمرات أقرب إلى:",
