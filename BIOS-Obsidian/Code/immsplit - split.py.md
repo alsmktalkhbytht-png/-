@@ -9,7 +9,10 @@ tags: [bios, code]
 يعيد ترتيب بنك المناعة السريرية محاضرةً محاضرة على نظام ملزمة الأنسجة 5-10:
 يقسّم `lecture.json` نفسه إلى تسعة أجزاء، يبني كلّ جزء بالمحرّك بغلافه وترقيمه
 و`plain_cards` و`hide_notes`، ثم يدمجها بـ`pypdf` مع علامة مرجعية لكل محاضرة
-وترقيم صفحات متصل. لا يُعاد كتابة أي سؤال ولا تُحذف ملاحظة من الـ`json`.
+وترقيم صفحات متصل.
+
+`DROP_ESSAYS` يُخرج الأسئلة المقالية من البناء (طلب المستخدم). لا يُعاد كتابة أي
+سؤال ولا تُحذف ملاحظة ولا مقالية من الـ`json`: البناء وحده يتخطّاها.
 
 Handouts: [[06 فهرس الملازم#clinimm-lec6-16-highlighted-mcq|clinimm-lec6-16-highlighted-mcq]]
 
@@ -66,6 +69,10 @@ GROUPS = [
 # page: lecture 12-13 has 8 questions and splits 4/3/1, so it is capped at 3 (3/3/2).
 CAP = {}   # without the BIOS notes the cards are short enough for a plain 4 a page everywhere
 
+# The user asked for the essay questions to be left out (2026-12-28). They stay in
+# lecture.json: only the build skips them, so clearing this brings them back.
+DROP_ESSAYS = True
+
 # essay question (1-based index in questions.important) -> lecture number
 ESSAY = {1: "6", 2: "6", 3: "6", 4: "6", 5: "7", 6: "7", 7: "7",
          8: "8", 9: "8", 10: "9", 11: "10-11", 12: "15", 13: "16"}
@@ -114,7 +121,7 @@ for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
     part = {"meta": meta, "blocks": [], "questions": {
         "title_en": t_en, "title_ar": t_ar, "sub": "MCQ",
         "answers_inline": True, "compact": True, "plain_cards": True, "hide_notes": True, "mcq_per_page": CAP.get(no, 4),
-        "mcq": buckets[no], "important": essays[no]}}
+        "mcq": buckets[no], "important": [] if DROP_ESSAYS else essays[no]}}
     d = os.path.join(PARTS, no.replace("-", "_"))
     os.makedirs(d)
     json.dump(part, open(os.path.join(d, "lecture.json"), "w", encoding="utf8"),
@@ -129,8 +136,9 @@ for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
         if "overflow" in line and "no overflow" not in line:
             print("  ⚠", no, line.strip())
     page_at += len(PdfReader(out).pages) - 1          # the cover carries no number
-    built.append((out, unit_ar, t_ar, nq, len(essays[no])))
-    print("%-16s %3d MCQ + %2d SA" % (unit_en, nq, len(essays[no])))
+    ne = 0 if DROP_ESSAYS else len(essays[no])
+    built.append((out, unit_ar, t_ar, nq, ne))
+    print("%-16s %3d MCQ + %2d SA" % (unit_en, nq, ne))
 
 w = PdfWriter(); at = 0; tq = ts = 0
 for pdf, unit_ar, t_ar, nq, ns in built:
