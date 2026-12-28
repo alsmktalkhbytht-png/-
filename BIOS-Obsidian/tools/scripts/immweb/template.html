@@ -404,8 +404,8 @@ main{padding-block:24px 60px}
   <div class="inner gut">
     <div class="brand">
       <span class="bios">BIOS</span>
-      <span class="nm">المناعة السريرية</span>
-      <span class="sub">المؤشَّر فقط · المحاضرات 6–16</span>
+      <span class="nm" id="s-nm">المناعة السريرية</span>
+      <span class="sub" id="s-sub">المؤشَّر فقط · المحاضرات 6–16</span>
     </div>
     <nav class="tabs" id="tabs" aria-label="الأقسام">
       <button data-view="home" aria-current="true">الرئيسية</button>
@@ -428,14 +428,13 @@ main{padding-block:24px 60px}
       <div class="col">
         <div class="hero">
           <div class="pad">
-            <div class="eyebrow">المرحلة الرابعة · د. عبير</div>
-            <h1>165 سؤال على المادة المؤشَّرة، ومعاه شرح ليش هذا هو الجواب</h1>
-            <p class="lede">المؤشَّر فقط من محاضرات 6 إلى 16، كل سؤال بأربعة خيارات وجواب واحد
+            <div class="eyebrow" id="s-eyebrow">المرحلة الرابعة · د. عبير</div>
+            <h1 id="s-h1">165 سؤال على المادة المؤشَّرة، ومعاه شرح ليش هذا هو الجواب</h1>
+            <p class="lede" id="s-lede">المؤشَّر فقط من محاضرات 6 إلى 16، كل سؤال بأربعة خيارات وجواب واحد
               صحيح. أول ما تختار خيار يطلع لك سطرين يشرحون ليش الجواب صحيح وليش الباقي غلط.</p>
-            <div class="meta"><span>الأسئلة بالإنكليزي</span><span>الشرح بالعربي</span>
-              <span>تقدّمك ينحفظ تلقائيًا</span></div>
+            <div class="meta" id="s-meta"><span>الأسئلة بالإنكليزي</span><span>الشرح بالعربي</span><span>تقدّمك ينحفظ تلقائيًا</span></div>
           </div>
-          <div class="tiles">
+          <div class="tiles" id="s-tiles">
             <div class="tile"><div class="v tnum">165</div><div class="k">سؤال</div></div>
             <div class="tile"><div class="v tnum">11</div><div class="k">محاضرة</div></div>
             <div class="tile"><div class="v tnum">165</div><div class="k">شرح</div></div>
@@ -503,8 +502,8 @@ main{padding-block:24px 60px}
     <section id="v-quiz" hidden><div class="quiz" id="quiz"></div></section>
 
     <footer class="foot">
-      <b>BIOS</b><span>Telegram @BIOS0t</span><span>المناعة السريرية · المرحلة الرابعة</span>
-      <span>المؤشَّر فقط · المحاضرات 6–16</span>
+      <b>BIOS</b><span>Telegram @BIOS0t</span><span id="s-f1">المناعة السريرية · المرحلة الرابعة</span>
+      <span id="s-f2">المؤشَّر فقط · المحاضرات 6–16</span>
     </footer>
   </div>
 </main>
@@ -534,7 +533,22 @@ var QBY = {}; QS.forEach(function(q){ QBY[q.id] = q; });
 var AR_L = {}; LECS.forEach(function(l){ AR_L[l.id] = l.short; });
 
 /* ── الحفظ ────────────────────────────────────────────── */
-var KEY = "bios.clinimm616.v1";
+var SITE = DATA.site || {};
+function applySite(){
+  var set = function(id, v){ var n = document.getElementById(id); if (n && v) n.textContent = v; };
+  if (SITE.title) document.title = SITE.title;
+  set("s-nm", SITE.nm); set("s-sub", SITE.sub); set("s-eyebrow", SITE.eyebrow);
+  set("s-h1", SITE.h1); set("s-lede", SITE.lede);
+  set("s-f1", SITE.foot && SITE.foot[0]); set("s-f2", SITE.foot && SITE.foot[1]);
+  if (SITE.meta) { var m = document.getElementById("s-meta"); m.innerHTML = "";
+    SITE.meta.forEach(function(t){ m.appendChild(el("span", null, t)); }); }
+  if (SITE.tiles) { var b = document.getElementById("s-tiles"); b.innerHTML = "";
+    SITE.tiles.forEach(function(t, i){ var d = el("div", "tile");
+      var v = el("div", "v tnum", t[0] == null ? "0" : t[0]);
+      if (t[0] == null) v.id = "t-done";
+      d.appendChild(v); d.appendChild(el("div", "k", t[1])); b.appendChild(d); }); }
+}
+var KEY = SITE.key || "bios.clinimm616.v1";
 var S = {answers:{}, starred:{}, theme:null, size:"m", showAll:false, cfg:null};
 try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw);
   S.answers = p.answers || {}; S.starred = p.starred || {}; S.theme = p.theme || null;
@@ -553,6 +567,7 @@ document.getElementById("theme").addEventListener("click", function(){
 /* ── أدوات ────────────────────────────────────────────── */
 function el(t, c, x){ var n = document.createElement(t); if (c) n.className = c;
   if (x != null) n.textContent = x; return n; }
+applySite();
 function esc(s){ return String(s).replace(/[&<>]/g, function(c){
   return c === "&" ? "&amp;" : c === "<" ? "&lt;" : "&gt;"; }); }
 function fmt(s){ return esc(s).replace(/`([^`]+)`/g, '<bdi dir="ltr">$1</bdi>'); }
@@ -642,7 +657,7 @@ function railHTML(host){
     function(){ startQuiz(s2, "المنجّمة"); }, !s2.length));
   list.appendChild(railBtn("اللي ما جاوبتها", un.length,
     function(){ startQuiz(un, "ما جاوبتها"); }, !un.length));
-  list.appendChild(railBtn("خلط الـ165 كلها", null,
+  list.appendChild(railBtn("خلط الـ" + QS.length + " كلها", null,
     function(){ startQuiz(shuffled(QS.map(function(q){ return q.id; })), "خلط الكل"); }, false));
   list.appendChild(railBtn("امتحان بإعدادات", null, function(){ openSetup(null); }, false));
   c2.appendChild(list); host.appendChild(c2);
@@ -832,7 +847,7 @@ function card(q, opts){
       rv.appendChild(ag);
     }
     n.appendChild(rv);
-    if (q.why) n.appendChild(why(q));
+    if (q.why || q.why_en) n.appendChild(why(q));
   }
   return n;
 }
@@ -840,6 +855,12 @@ function card(q, opts){
 function why(q){
   var w = el("div", "why");
   w.appendChild(el("div", "wl", "ليش هذا هو الجواب"));
+  if (!q.why) {                      // the note was written in English only
+    var only = arNode("we", q.why_en);
+    only.style.borderTop = "none"; only.style.paddingTop = "0";
+    w.appendChild(only);
+    return w;
+  }
   w.appendChild(arNode("wa", q.why));
   if (q.why_en) {
     var en = arNode("we", q.why_en); en.hidden = true;
