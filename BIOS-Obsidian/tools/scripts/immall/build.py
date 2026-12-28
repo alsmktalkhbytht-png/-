@@ -24,6 +24,7 @@ OUT   = os.path.join(REPO, "clinimm-all-merged")
 FRONT = os.path.join(OUT, "front.pdf")
 PART2 = os.path.join(REPO, "clinimm-lec6-16-highlighted-mcq",
                      "BIOS - مناعة سريرية - المؤشَّر فقط - بنك أسئلة شامل (محاضرات 6-16).pdf")
+BACK  = os.path.join(OUT, "back.pdf")          # the closing verse pages, built by back.py
 FINAL = os.path.join(OUT, "BIOS - مناعة سريرية - كل الأسئلة في ملف واحد.pdf")
 FONT  = os.path.join(REPO, "bios-engine/fonts/Mada-ExtraBold.ttf")
 
@@ -77,6 +78,10 @@ def main(golden):
             no = next(lec)
             toc.append([2, "%s %s — lecture %s" % (dual(no), no, no), doc.page_count + 1])
         doc.insert_pdf(s, from_page=i, to_page=i)
+
+    b = fitz.open(BACK)                           # the six closing poems, cover dropped
+    toc.append([1, "أشعار الختام — closing verses", doc.page_count + 1])
+    doc.insert_pdf(b, from_page=1, to_page=b.page_count - 1)
 
     n = 0
     for page in doc:

@@ -6,13 +6,11 @@ tags: [bios, code]
 ---
 # immsplit/split.py
 
-يعيد ترتيب بنك المناعة السريرية محاضرةً محاضرة على نظام ملزمة الأنسجة 5-10:
-يقسّم `lecture.json` نفسه إلى تسعة أجزاء، يبني كلّ جزء بالمحرّك بغلافه وترقيمه
-و`plain_cards` و`hide_notes`، ثم يدمجها بـ`pypdf` مع علامة مرجعية لكل محاضرة
-وترقيم صفحات متصل.
+يعيد ترتيب بنك المناعة السريرية محاضرةً محاضرة على نظام ملزمة الأنسجة 5-10، ويختم
+كل محاضرة بشعر من أشعار المستخدم في الفراغ الباقي من آخر صفحاتها.
 
-`DROP_ESSAYS` يُخرج الأسئلة المقالية من البناء (طلب المستخدم). لا يُعاد كتابة أي
-سؤال ولا تُحذف ملاحظة ولا مقالية من الـ`json`: البناء وحده يتخطّاها.
+> لا تُضف صنف `.poem` إلى `style.css`: الصنف موجود أصلًا وتستعمله ثمانية بنوك طفيليات.
+> و`PyMuPDF` يحسب المحور الرأسي من أعلى الصفحة، خلافًا للـ`PDF` نفسه.
 
 Handouts: [[06 فهرس الملازم#clinimm-lec6-16-highlighted-mcq|clinimm-lec6-16-highlighted-mcq]]
 
@@ -111,6 +109,25 @@ for i, t in enumerate(Q["important"], 1):
 
 shutil.rmtree(PARTS, ignore_errors=True)
 os.makedirs(PARTS)
+# A poem closes each lecture, in the order the user sent them (2026-12-28): the first
+# nine of the fifteen. They are set verbatim — nothing corrected, nothing re-spelled —
+# and they drop into the leftover space of the lecture's last page (bios.attach_ending).
+# The other six close the merged file; see immall/back.py.
+POEMS = {
+ "6":     ["شكد أنت عني بعيد", "بس روحي تهواك", "أدفنها حية الروح", "لو مرة تنساك!"],
+ "7":     ["اجلب بيك مرة.. يجوز مرتين", "بس الثالثة تكلفك وجودي",
+           "وثلاجة الموتى تحسها تموز", "اني ما أنصحك تجرب برودي"],
+ "8":     ["بيني وبينك فرق كلش جبير", "أنت عمرك ما صرت مرة حريص",
+           "اني كلش مو حلو بس غالي حيل", "وانت كلش حلو بس طبعك رخيص"],
+ "9":     ["بعدين أفتهمت السكتة موضوع", "وسكوتك ع الرسائل هم رسالة.."],
+ "10-11": ["أنتَ بروحي موجود", "شلون تريد أعوفك ؟", "ما أشوفك بالعيون", "أني بكلبي أشوفك"],
+ "12-13": ["أضمهن بالگلب", "بس عيني تحجيهن.."],
+ "14":    ["يلوموني و احسك تكبر", "بروحي و يلوموني", "و انا بلا شوفتك", "شينفعن عيوني .."],
+ "15":    ["البارحه بس ردت اشوفك", "والبرد وازاني كلش",
+           "ولا دفو اليلزم ضلوعي", "ولا چفوفك .."],
+ "16":    ["ما متعود اكضي", "ايامي من دونج", "خل يطفالي كلشي", "ولا ضوه عيونج .."],
+}
+
 built = []
 page_at = 1          # page numbers run on through the whole merged file, covers excepted
 for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
@@ -121,7 +138,8 @@ for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
     part = {"meta": meta, "blocks": [], "questions": {
         "title_en": t_en, "title_ar": t_ar, "sub": "MCQ",
         "answers_inline": True, "compact": True, "plain_cards": True, "hide_notes": True, "mcq_per_page": CAP.get(no, 4),
-        "mcq": buckets[no], "important": [] if DROP_ESSAYS else essays[no]}}
+        "mcq": buckets[no], "important": [] if DROP_ESSAYS else essays[no],
+        "ending": {"label_ar": "أشعار", "poem": POEMS[no]}}}
     d = os.path.join(PARTS, no.replace("-", "_"))
     os.makedirs(d)
     json.dump(part, open(os.path.join(d, "lecture.json"), "w", encoding="utf8"),
