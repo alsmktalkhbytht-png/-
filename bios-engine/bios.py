@@ -660,7 +660,10 @@ def build(path, html_only=False):
             attach_ending(Q["ending"], qpages, qsub, tmpq)
         hp = [cover(html.escape(Q.get("title_en", M["title_en"] + " — Exam & Questions")),
                     Q.get("title_ar", M["title_ar"] + " — بنك الأسئلة"), M["kind"])]
-        hp += [page("".join(p), n, qsub, "qj" if (CMP["on"] and n < len(qpages)) else "") for n, p in enumerate(qpages, 1)]
+        # meta.page_start: when this bank is one part of a merged file, its pages carry on
+        # from the part before it instead of starting again at 1
+        hp += [page("".join(p), n, qsub, "qj" if (CMP["on"] and n < len(qpages)) else "")
+               for n, p in enumerate(qpages, M.get("page_start", 1))]
         open(tmpq, "w").write(doc(name + " - Questions", hp))
         qname = name + " - الأسئلة" if data["blocks"] else name
         outputs.append((tmpq, os.path.join(base_dir, qname + ".pdf"), len(qpages)))
