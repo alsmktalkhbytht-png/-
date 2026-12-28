@@ -349,21 +349,29 @@ def key_letter(a):
     return letters()["abcdef".index(a.lower())] if a.lower() in "abcdef" else a.upper()
 
 
+PLAIN = {"on": False}    # questions.plain_cards: one option a row, a round number badge, no EN/AR chips
+
+
 def mcq(i, q):
-    """Options sit two to a row; an option too long for half the width takes a full row."""
+    """Options sit two to a row; an option too long for half the width takes a full row.
+    In plain_cards every option takes a full row, English left and Arabic right."""
     o = ""
     for l, (e, a) in zip(letters(), q["options"]):
-        wide = not is_short(e, a, 22)
+        wide = PLAIN["on"] or not is_short(e, a, 22)
         o += (f'<div class="op{" wide" if wide else ""}"><span class="l">{l}</span>'
               f'{pair(e, a, 44 if wide else 22)}</div>')
     img = ""
     if q.get("img"):                          # picture question: the figure sits between question and options
         img = (f'<div class="qimg"><img src="{os.path.join(M["_assets"], q["img"])}" '
                f'style="height:{q.get("img_h", "42mm")}"></div>')
-    top = (f'<div class="c-en q"><span class="chip">EN</span><span class="qnum">Q{i}</span>{en(q["en"])}</div>'
-           f'<div class="c-ar"><span class="chip chip-ar">AR</span>{ar(f"س{i}. " + q["ar"])}</div>') if q["en"] else \
-          f'<div class="c-ar q" style="border-top:0"><span class="qnum">س{i}</span>{ar(q["ar"])}</div>'
-    return f'<div class="card qc{" cmp" if CMP["on"] else ""}">{top}{img}<div class="opts">{o}</div>{inline_answer(q) if INLINE["on"] else ""}</div>'
+    if PLAIN["on"] and q["en"]:           # the number rides a round badge at the head of the stem
+        top = (f'<div class="c-en q"><span class="qbadge">{i}</span>{en(q["en"])}</div>'
+               f'<div class="c-ar">{ar(q["ar"])}</div>')
+    else:
+        top = (f'<div class="c-en q"><span class="chip">EN</span><span class="qnum">Q{i}</span>{en(q["en"])}</div>'
+               f'<div class="c-ar"><span class="chip chip-ar">AR</span>{ar(f"س{i}. " + q["ar"])}</div>') if q["en"] else \
+              f'<div class="c-ar q" style="border-top:0"><span class="qnum">س{i}</span>{ar(q["ar"])}</div>'
+    return f'<div class="card qc{" cmp" if CMP["on"] else ""}{" plain" if PLAIN["on"] else ""}">{top}{img}<div class="opts">{o}</div>{inline_answer(q) if INLINE["on"] else ""}</div>'
 
 
 INLINE = {"on": False}   # questions.answers_inline: the answer sits under each MCQ instead of in the key
@@ -385,7 +393,8 @@ def inline_answer(q):
     if ans:
         opts = dict(zip(letters(), q["options"]))
         ks = [k for k in str(ans).upper().replace(" ", "").split(",") if k]
-        body = " · ".join(f'<b>{key_letter(k)}</b> {md(opts[key_letter(k)][0]) if key_letter(k) in opts else ""}' for k in ks)
+        dash = " — " if PLAIN["on"] else " "
+        body = " · ".join(f'<b>{key_letter(k)}</b>{dash}{md(opts[key_letter(k)][0]) if key_letter(k) in opts else ""}' for k in ks)
         body_ar = " · ".join(f'<bdi dir="rtl"><b><bdi dir="ltr">{key_letter(k)}</bdi></b> — {opt_bdi(opts, key_letter(k))}</bdi>' for k in ks)
         line = (f'<div class="qans">' + ('' if M.get("arabic_only") else f'<span dir="ltr">Answer: {body}</span>') +
                 f'<span dir="rtl">الحل: {body_ar}</span></div>')
@@ -480,6 +489,7 @@ def attach_ending(e, qpages, sub, tmp):
 def question_items(Q):
     INLINE["on"] = bool(Q.get("answers_inline"))
     CMP["on"] = bool(Q.get("compact"))   # questions.compact: denser MCQ cards
+    PLAIN["on"] = bool(Q.get("plain_cards"))
     # compact banks drop the big unit-title box (the cover/running header already name the lecture),
     # so the first question page fills like the rest instead of leaving a header-sized gap.
     out = [] if CMP["on"] else [(unit_title(Q.get("title_en", "Exam & Questions"), Q.get("title_ar", "بنك الأسئلة")), True)]

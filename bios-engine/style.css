@@ -287,3 +287,17 @@ i.sp{font-weight:700;font-style:italic}
 .poem .pl{margin:.5mm 0}
 .poem .psp{height:3mm}
 .poem .pby{font-family:Mada;font-weight:700;font-size:8pt;color:var(--muted);opacity:.8;margin-top:3mm;direction:rtl}
+
+/* questions.plain_cards — the layout of the Histopathology 5-10 bank (user, 2026-12-28):
+   a round number badge at the head of the stem instead of the EN / AR chips and the Q tag,
+   and every option on a row of its own, English on the left and Arabic on the right. */
+.qc.plain .c-en{padding-left:13.4mm;padding-right:5mm;background:var(--egret)}
+.qc.plain .c-ar{padding-right:5mm;padding-left:5mm}
+.qc.plain .qbadge{position:absolute;left:4mm;top:2.2mm;width:6.4mm;height:6.4mm;border-radius:50%;
+  background:var(--dark);color:var(--egret);font-weight:800;font-size:8.4pt;
+  display:flex;align-items:center;justify-content:center;line-height:1}
+.qc.plain .op{grid-column:1/-1}
+.qc.plain .op .pr.inline{display:flex;justify-content:space-between;align-items:center;gap:4mm;width:100%}
+.qc.plain .op .pr.inline .ar{text-align:right;white-space:nowrap}
+.qc.plain.cmp .c-en{padding-left:11.6mm}
+.qc.plain.cmp .qbadge{width:5.4mm;height:5.4mm;font-size:7.2pt;top:1.6mm}

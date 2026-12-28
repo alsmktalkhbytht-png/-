@@ -6,9 +6,10 @@ tags: [bios, code]
 ---
 # immsplit/split.py
 
-يعيد ترتيب بنك المناعة السريرية محاضرةً محاضرة: يقسّم `lecture.json` نفسه
-إلى تسعة أجزاء، يبني كلّ جزء بالمحرّك بغلافه وترقيمه، ثم يدمجها بـ`pypdf` مع علامة
-مرجعية لكل محاضرة. لا يُعاد كتابة أي سؤال — المحتوى المدقَّق يُنقل كما هو.
+يعيد ترتيب بنك المناعة السريرية محاضرةً محاضرة على نظام ملزمة الأنسجة 5-10:
+يقسّم `lecture.json` نفسه إلى تسعة أجزاء، يبني كلّ جزء بالمحرّك بغلافه وترقيمه
+و`plain_cards`، ثم يدمجها بـ`pypdf` مع علامة مرجعية لكل محاضرة وترقيم صفحات متصل.
+لا يُعاد كتابة أي سؤال — المحتوى المدقَّق يُنقل كما هو.
 
 Handouts: [[06 فهرس الملازم#clinimm-lec6-16-highlighted-mcq|clinimm-lec6-16-highlighted-mcq]]
 
@@ -112,7 +113,7 @@ for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
                 file_name="part-" + no.replace("-", "_"))
     part = {"meta": meta, "blocks": [], "questions": {
         "title_en": t_en, "title_ar": t_ar, "sub": "MCQ",
-        "answers_inline": True, "compact": True, "mcq_per_page": CAP.get(no, 4),
+        "answers_inline": True, "compact": True, "plain_cards": True, "mcq_per_page": CAP.get(no, 4),
         "mcq": buckets[no], "important": essays[no]}}
     d = os.path.join(PARTS, no.replace("-", "_"))
     os.makedirs(d)
