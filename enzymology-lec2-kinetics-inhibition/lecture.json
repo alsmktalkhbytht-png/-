@@ -696,7 +696,7 @@
    },
    {
     "en": "When Km << [S] (100 Km ≤ [S]), V0 equals:",
-    "ar": "عندما Km << [S] (100 Km ≤ [S]) تساوي V0:",
+    "ar": "عندما Km << [S] (`100 Km` ≤ [S]) تساوي V0:",
     "options": [
      [
       "Vmax",
@@ -1076,11 +1076,11 @@
     "options": [
      [
       "1/Vmax on the y-axis",
-      "1/Vmax على المحور الصادي"
+      "`1/Vmax` على المحور الصادي"
      ],
      [
       "−1/Km on the x-axis",
-      "−1/Km على المحور السيني"
+      "−`1/Km` على المحور السيني"
      ],
      [
       "The origin",
@@ -1312,13 +1312,13 @@
     "en": "Lineweaver-Burke intercepts",
     "ar": "مقاطع مخطط لاينويفر–بيرك",
     "answer_en": "y-intercept = 1/Vmax; x-intercept = −1/Km; slope = Km/Vmax.",
-    "answer_ar": "المقطع الصادي = 1/Vmax؛ المقطع السيني = −1/Km؛ الميل = Km/Vmax."
+    "answer_ar": "المقطع الصادي = `1/Vmax`؛ المقطع السيني = −`1/Km`؛ الميل = Km/Vmax."
    },
    {
     "en": "Competitive inhibition: what changes?",
     "ar": "التثبيط التنافسي: ما الذي يتغيّر؟",
     "answer_en": "Vmax is unchanged; apparent Km increases (Km < Km app). On the double-reciprocal plot the lines meet at 1/Vmax and the slope increases.",
-    "answer_ar": "Vmax ثابتة؛ Km الظاهري يزداد (Km < Km app). وفي مخطط المقلوب المزدوج تلتقي الخطوط عند 1/Vmax ويزداد الميل."
+    "answer_ar": "Vmax ثابتة؛ Km الظاهري يزداد (Km < Km app). وفي مخطط المقلوب المزدوج تلتقي الخطوط عند `1/Vmax` ويزداد الميل."
    },
    {
     "en": "Uncompetitive inhibition: what changes?",
@@ -1362,7 +1362,7 @@
     "en": "Why is the Lineweaver-Burke plot used? Give its equation.",
     "ar": "لماذا يُستخدم مخطط لاينويفر–بيرك؟ اكتب معادلته.",
     "answer_en": "The hyperbolic curve does not always allow precise Km determination; taking the reciprocal gives a straight line: 1/V0 = (Km/Vmax)(1/[S]) + 1/Vmax (double-reciprocal plot).",
-    "answer_ar": "لأن المنحني الزائدي لا يسمح دائمًا بتحديد Km بدقة؛ وأخذ المقلوب يعطي خطًا مستقيمًا: 1/V0 = (Km/Vmax)(1/[S]) + 1/Vmax (مخطط المقلوب المزدوج)."
+    "answer_ar": "لأن المنحني الزائدي لا يسمح دائمًا بتحديد Km بدقة؛ وأخذ المقلوب يعطي خطًا مستقيمًا: `1/V0` = (Km/Vmax)(1/[S]) + `1/Vmax` (مخطط المقلوب المزدوج)."
    },
    {
     "en": "Define enzyme inhibitors and give the advantages of studying them.",
@@ -1374,7 +1374,7 @@
     "en": "Compare competitive and uncompetitive inhibition.",
     "ar": "قارن بين التثبيط التنافسي واللاتنافسي.",
     "answer_en": "Competitive: I competes with S for the active site of free E; Vmax unchanged; Km app increased; LB lines meet at 1/Vmax. Uncompetitive: I binds ES only; Vmax and Km both decrease (divided by 1 + [I]/KI).",
-    "answer_ar": "التنافسي: يتنافس I مع S على الموقع الفعّال للإنزيم الحر؛ Vmax ثابتة؛ Km الظاهري يزداد؛ وتلتقي خطوط LB عند 1/Vmax. اللاتنافسي: يرتبط I بـ ES فقط؛ وتنخفض Vmax وKm كلاهما (يُقسَمان على 1 + [I]/KI)."
+    "answer_ar": "التنافسي: يتنافس I مع S على الموقع الفعّال للإنزيم الحر؛ Vmax ثابتة؛ Km الظاهري يزداد؛ وتلتقي خطوط LB عند `1/Vmax`. اللاتنافسي: يرتبط I بـ ES فقط؛ وتنخفض Vmax وKm كلاهما (يُقسَمان على 1 + [I]/KI)."
    },
    {
     "en": "Give a classic example of competitive inhibition.",

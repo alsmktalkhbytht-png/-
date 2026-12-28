@@ -1213,7 +1213,7 @@
    "t": "figure",
    "src": "assets/atp-structure.png",
    "en": "ATP as the Mg²⁺ complex — MgATP²⁻ (Rib = ribose)",
-   "ar": "ATP على شكل معقّد مع Mg²⁺ — MgATP²⁻ (Rib = الرايبوز)",
+   "ar": "ATP على شكل معقّد مع Mg²`⁺ — MgATP`²⁻ (Rib = الرايبوز)",
    "h": "26mm",
    "fit": "contain"
   },
@@ -1358,7 +1358,7 @@
    ],
    "ar": [
     "**ذاتية التغذية** تستعمل عمليات طاردة بسيطة (الشمس، `Fe²⁺ → Fe³⁺`)؛ و**غيرية التغذية** تكسّر الجزيئات العضوية المعقّدة.",
-    "تحلّل ATP **−30.5 kJ/mol (−7.3 kcal)** — **موقع وسطي**: يمنح الفوسفات لما تحته ويستقبل ممّا فوقه (مثل PEP −61.9 وكرياتين فوسفات −43.1)."
+    "تحلّل ATP **−`30.5 kJ/mol` (−`7.3 kcal`)** — **موقع وسطي**: يمنح الفوسفات لما تحته ويستقبل ممّا فوقه (مثل PEP −61.9 وكرياتين فوسفات −43.1)."
    ],
    "label": [
     "In short",
@@ -2130,7 +2130,7 @@
    },
    {
     "en": "Glucose + Pi → Glucose 6-phosphate has ∆G0′ of:",
-    "ar": "التفاعل ``Glucose + Pi → Glucose 6`-phosphate` له ∆G0′:",
+    "ar": "التفاعل `Glucose + Pi → Glucose 6-phosphate` له ∆G0′:",
     "options": [
      [
       "−30.5 kJ/mol",
@@ -2550,13 +2550,13 @@
     "en": "How does the sign of ΔG predict the direction of a reaction?",
     "ar": "كيف تتنبّأ إشارة ΔG باتجاه التفاعل؟",
     "answer_en": "Negative ΔG: net loss of energy, spontaneous A → B, exergonic; if large, goes to completion and irreversible. Positive ΔG: net gain, not spontaneous, endergonic, energy must be added; if large, the system is stable. ΔG = 0: equilibrium, no net change. An enzyme only speeds reaching equilibrium.",
-    "answer_ar": "ΔG سالبة: فقدان صافٍ للطاقة، تفاعل تلقائي ``A → B`` طارد للطاقة؛ وإذا كانت كبيرة يكتمل ويكون غير عكوس. ΔG موجبة: اكتساب صافٍ، غير تلقائي، ماصّ للطاقة، يلزم إضافة طاقة؛ وإذا كانت كبيرة يكون النظام مستقرًا. `ΔG = 0`: توازن بلا تغيّر صافٍ. والإنزيم يسرّع الوصول للتوازن فقط."
+    "answer_ar": "ΔG سالبة: فقدان صافٍ للطاقة، تفاعل تلقائي `A → B` طارد للطاقة؛ وإذا كانت كبيرة يكتمل ويكون غير عكوس. ΔG موجبة: اكتساب صافٍ، غير تلقائي، ماصّ للطاقة، يلزم إضافة طاقة؛ وإذا كانت كبيرة يكون النظام مستقرًا. `ΔG = 0`: توازن بلا تغيّر صافٍ. والإنزيم يسرّع الوصول للتوازن فقط."
    },
    {
     "en": "Explain the two mechanisms of energy coupling with examples.",
     "ar": "اشرح آليتي اقتران الطاقة مع الأمثلة.",
     "answer_en": "1. Common obligatory intermediate (I): A + C → I → B + D; controls the rate of oxidation (respiratory control); e.g. dehydrogenation coupled to hydrogenation by a carrier. 2. A high-energy compound (∼E = ATP) made in the exergonic reaction and used in the endergonic one; not structurally related to the reactants, so it links many reactions (biosynthesis, muscle contraction, nerve excitation, active transport). Example: glucose + Pi → G6P (+13.8 kJ/mol) coupled with ATP → ADP + Pi (−30.5) by hexokinase → irreversible.",
-    "answer_ar": "1. المركّب الوسطي الإلزامي المشترك (I): `A + C → I → B + D`؛ يتحكّم بسرعة الأكسدة (التحكّم التنفّسي)؛ مثل نزع الهيدروجين المقترن بالهدرجة عبر ناقل. 2. مركّب عالي الطاقة `(∼E = ATP)` يُصنع في التفاعل الطارد ويُستعمل في الماصّ؛ لا يرتبط تركيبيًا بالمتفاعلات فيربط تفاعلات كثيرة (البناء الحيوي، تقلّص العضلات، التهيّج العصبي، النقل الفعّال). مثال: ``Glucose + Pi → G6P (+13.8)`` مقترنًا بتحلّل ``ATP → ADP + Pi (−30.5)`` بواسطة الهكسوكاينيز ← غير عكوس."
+    "answer_ar": "1. المركّب الوسطي الإلزامي المشترك (I): `A + C → I → B + D`؛ يتحكّم بسرعة الأكسدة (التحكّم التنفّسي)؛ مثل نزع الهيدروجين المقترن بالهدرجة عبر ناقل. 2. مركّب عالي الطاقة `(∼E = ATP)` يُصنع في التفاعل الطارد ويُستعمل في الماصّ؛ لا يرتبط تركيبيًا بالمتفاعلات فيربط تفاعلات كثيرة (البناء الحيوي، تقلّص العضلات، التهيّج العصبي، النقل الفعّال). مثال: `Glucose + Pi → G6P (+13.8)` مقترنًا بتحلّل `ATP → ADP + Pi (−30.5)` بواسطة الهكسوكاينيز ← غير عكوس."
    },
    {
     "en": "Write about ATP: its role, composition and high free energy.",

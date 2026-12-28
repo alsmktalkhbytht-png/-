@@ -370,6 +370,15 @@ INLINE = {"on": False}   # questions.answers_inline: the answer sits under each 
 CMP = {"on": False}      # questions.compact: denser MCQ cards (used with mcq_per_page to pack 4 per page)
 
 
+def opt_bdi(opts, k):
+    """The chosen option, for the Arabic half of an answer line. An option with no Arabic
+    letters (a pure number, a range, a reagent volume) goes in an LTR isolate: inside an
+    RTL one its tokens would swap, printing 5-10% as %10-5."""
+    t = opts[k][1] if k in opts else ""
+    d = "rtl" if re.search(r"[\u0600-\u06FF]", t) else "ltr"
+    return f'<bdi dir="{d}">{md(t)}</bdi>'
+
+
 def inline_answer(q):
     """Answer line under the options; unsolved and doubtful answers carry a BIOS flag."""
     ans = q.get("answer")
@@ -377,7 +386,7 @@ def inline_answer(q):
         opts = dict(zip(letters(), q["options"]))
         ks = [k for k in str(ans).upper().replace(" ", "").split(",") if k]
         body = " · ".join(f'<b>{key_letter(k)}</b> {md(opts[key_letter(k)][0]) if key_letter(k) in opts else ""}' for k in ks)
-        body_ar = " · ".join(f'<bdi dir="rtl"><b><bdi dir="ltr">{key_letter(k)}</bdi></b> — <bdi dir="rtl">{md(opts[key_letter(k)][1]) if key_letter(k) in opts else ""}</bdi></bdi>' for k in ks)
+        body_ar = " · ".join(f'<bdi dir="rtl"><b><bdi dir="ltr">{key_letter(k)}</bdi></b> — {opt_bdi(opts, key_letter(k))}</bdi>' for k in ks)
         line = (f'<div class="qans">' + ('' if M.get("arabic_only") else f'<span dir="ltr">Answer: {body}</span>') +
                 f'<span dir="rtl">الحل: {body_ar}</span></div>')
     else:

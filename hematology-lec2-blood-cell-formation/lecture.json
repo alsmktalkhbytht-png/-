@@ -82,7 +82,7 @@
     "and consist of haemopoeitic cells, fat, osteoblast, osteoclast and stroma."
    ],
    "ar": [
-    "يمثّل **نخاع العظم** نحو **3.5–6%** من وزن الجسم الكلي، بمعدل **1500 غم** تقريبًا عند البالغين،",
+    "يمثّل **نخاع العظم** نحو **`3.5–6%`** من وزن الجسم الكلي، بمعدل **1500 غم** تقريبًا عند البالغين،",
     "ويتكوّن من الخلايا المكوّنة للدم، والدهن، والخلايا البانية للعظم، والخلايا الكاسرة للعظم، والسدى (النسيج الداعم)."
    ]
   },
@@ -317,7 +317,7 @@
    ],
    "list_ar": [
     "يخضع إنتاج الصفيحات لسيطرة عوامل خِلطية تُعرف بـ**الثرومبوبويتين**، الذي يُصنع غالبًا في **الكبد**.",
-    "العمر الطبيعي للصفيحات **7–10 أيام**."
+    "العمر الطبيعي للصفيحات **`7–10` أيام**."
    ]
   }
  ],
@@ -352,7 +352,7 @@
    },
    {
     "en": "In the fetus 0–2 months, haemopoiesis occurs in the:",
-    "ar": "في الجنين 0–2 شهر يحدث تكوين الدم في:",
+    "ar": "في الجنين `0–2` شهر يحدث تكوين الدم في:",
     "options": [
      [
       "Yolk sac",
@@ -375,7 +375,7 @@
    },
    {
     "en": "In the fetus 2–7 months, the main sites are:",
-    "ar": "في الجنين 2–7 أشهر تكون المواقع الرئيسة:",
+    "ar": "في الجنين `2–7` أشهر تكون المواقع الرئيسة:",
     "options": [
      [
       "Yolk sac",
@@ -402,19 +402,19 @@
     "options": [
      [
       "0–2 months",
-      "0–2 شهر"
+      "`0–2` شهر"
      ],
      [
       "1–3 months",
-      "1–3 أشهر"
+      "`1–3` أشهر"
      ],
      [
       "2–4 months",
-      "2–4 أشهر"
+      "`2–4` أشهر"
      ],
      [
       "5–9 months",
-      "5–9 أشهر"
+      "`5–9` أشهر"
      ]
     ],
     "answer": "d"
@@ -682,11 +682,11 @@
     "options": [
      [
       "1–2 days",
-      "1–2 يوم"
+      "`1–2` يوم"
      ],
      [
       "7–10 days",
-      "7–10 أيام"
+      "`7–10` أيام"
      ],
      [
       "30 days",
@@ -795,7 +795,7 @@
   "tf": [
    {
     "en": "The spleen is a site of haemopoiesis in the fetus 2–7 months.",
-    "ar": "الطحال موقع لتكوين الدم في الجنين 2–7 أشهر.",
+    "ar": "الطحال موقع لتكوين الدم في الجنين `2–7` أشهر.",
     "answer": "T"
    },
    {
@@ -854,7 +854,7 @@
     "en": "Fetal sites — order and months",
     "ar": "مواقع الجنين — الترتيب والأشهر",
     "answer_en": "Yolk sac 0–2 m → liver and spleen 2–7 m → bone marrow 5–9 m (overlapping).",
-    "answer_ar": "كيس المح 0–2 شهر ← الكبد والطحال 2–7 ← نخاع العظم 5–9 (مع تداخل)."
+    "answer_ar": "كيس المح `0–2` شهر ← الكبد والطحال `2–7` ← نخاع العظم `5–9` (مع تداخل)."
    },
    {
     "en": "Yellow vs red marrow",
@@ -886,7 +886,7 @@
     "en": "Define haemopoiesis and list its sites by age.",
     "ar": "عرّف تكوين الدم وعدّد مواقعه بحسب العمر.",
     "answer_en": "Production and maintenance of red cells, white cells and platelets at the normal level. Fetus: yolk sac 0–2 m, liver and spleen 2–7 m, bone marrow 5–9 m; infants: marrow of practically all bones; adults: vertebrae, ribs, sternum, skull, sacrum, pelvis, proximal femur.",
-    "answer_ar": "إنتاج الكريات الحمر والبيض والصفيحات والمحافظة عليها بالمستوى الطبيعي. الجنين: كيس المح 0–2، الكبد والطحال 2–7، النخاع 5–9؛ الرضّع: نخاع جميع العظام تقريبًا؛ البالغون: الفقرات، الأضلاع، القص، الجمجمة، العجز، الحوض، نهاية الفخذ القريبة."
+    "answer_ar": "إنتاج الكريات الحمر والبيض والصفيحات والمحافظة عليها بالمستوى الطبيعي. الجنين: كيس المح `0–2`، الكبد والطحال `2–7`، النخاع `5–9`؛ الرضّع: نخاع جميع العظام تقريبًا؛ البالغون: الفقرات، الأضلاع، القص، الجمجمة، العجز، الحوض، نهاية الفخذ القريبة."
    },
    {
     "en": "What is extramedullary haemopoiesis and when does it occur?",
@@ -910,7 +910,7 @@
     "en": "Write the stages of granulopoiesis and megakaryopoiesis.",
     "ar": "اكتب مراحل تكوين المحبّبات والصفيحات.",
     "answer_en": "Myeloblast → promyelocyte → myelocyte → metamyelocyte → band → neutrophil/eosinophil/basophil (IL1, IL3, IL5, IL6, TNF, SCF, G-CSF). Megakaryoblast → megakaryocyte → platelets (thrombopoietin, liver; lifespan 7–10 days).",
-    "answer_ar": "أرومة نقوية ← نقوية أولية ← نقوية ← نقوية بعدية ← شريطية ← عدلة/حمضة/قعدة (IL1، IL3، IL5، IL6، TNF، SCF، G-CSF). أرومة نوّائية ← خلية نوّائية ← صفيحات (الثرومبوبويتين، الكبد؛ عمرها 7–10 أيام)."
+    "answer_ar": "أرومة نقوية ← نقوية أولية ← نقوية ← نقوية بعدية ← شريطية ← عدلة/حمضة/قعدة (IL1، IL3، IL5، IL6، TNF، SCF، G-CSF). أرومة نوّائية ← خلية نوّائية ← صفيحات (الثرومبوبويتين، الكبد؛ عمرها `7–10` أيام)."
    }
   ]
  }

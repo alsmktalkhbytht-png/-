@@ -4,6 +4,12 @@
 
 - [[Code/bac - bal.py|bac/bal.py]] — balance(mcq, seed): spreads MCQ answer letters evenly.
 - [[Code/bidi.py|bidi.py]] — ltr_all(obj): wraps Latin runs and formulas (TT × tt, 3 : 1) inside Arabic strings in backticks so they are not reversed.
+- [[Code/bidi - bidiseg.py|bidi/bidiseg.py]] — seg(t): cuts a harvested Latin run where `. ` / `, ` really separates two items, keeping species names whole.
+- [[Code/bidi - harvest2.py|bidi/harvest2.py]] — Collects the Latin runs from exactly the places the fixer would touch, split into Arabic-sentence context and bare RTL cell.
+- [[Code/bidi - prove.js|bidi/prove.js]] — Renders each run in Chromium and compares **token** order logically vs left-to-right visually. A trailing `%` moving left is correct Arabic, not a defect.
+- [[Code/bidi - bidifix2.py|bidi/bidifix2.py]] — Wraps the proven-reversing runs: backticks for md() fields, U+2066…U+2069 isolates for raw ones. Never touches English.
+- [[Code/bidi - verify_pages.js|bidi/verify_pages.js]] — Final check: opens every built page and reports any run still reversed.
+- [[Code/bidi - remerge.py|bidi/remerge.py]] — Rebuilds a folder's «دمج» PDF when its lecture.json names the split files instead.
 - [[Code/flowfit.py|flowfit.py]] — Page filler: cuts tall cards/notes/tables at the best piece boundary (measured by the engine) so no page keeps a big gap. fit(folder) after save().
 - [[Code/gapdbg.py|gapdbg.py]] — Debug: for each booklet page under 80% shows the block that jumped to the next page and its height.
 - [[Code/hem3 - common.py|hem3/common.py]] — Base helpers used by c.py.

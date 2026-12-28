@@ -646,7 +646,7 @@
   {
    "t": "rule",
    "en": "**2- Lymphocyte Recirculation:** T and B cells continuously recirculate between the bloodstream and peripheral lymphoid organs via **High Endothelial Venules (HEVs)**, completing a patrol circuit roughly every **12–24 hours**.",
-   "ar": "**2- إعادة دوران اللمفاويات:** تعيد الخلايا التائية والبائية دورانها باستمرار بين مجرى الدم والأعضاء اللمفاوية المحيطية عبر **الوريدات ذات البطانة العالية (HEVs)**، مكملةً دورة مراقبة كل **12–24 ساعة** تقريبًا."
+   "ar": "**2- إعادة دوران اللمفاويات:** تعيد الخلايا التائية والبائية دورانها باستمرار بين مجرى الدم والأعضاء اللمفاوية المحيطية عبر **الوريدات ذات البطانة العالية (HEVs)**، مكملةً دورة مراقبة كل **`12–24` ساعة** تقريبًا."
   },
   {
    "t": "rule",
@@ -1558,7 +1558,7 @@
     "options": [
      [
       "1–2 hours",
-      "1–2 ساعة"
+      "`1–2` ساعة"
      ],
      [
       "7 days",
@@ -1566,7 +1566,7 @@
      ],
      [
       "12–24 hours",
-      "12–24 ساعة"
+      "`12–24` ساعة"
      ],
      [
       "1 month",
@@ -1793,7 +1793,7 @@
     "en": "Explain lymphocyte homing and recirculation.",
     "ar": "اشرح توجّه اللمفاويات وإعادة دورانها.",
     "answer_en": "Homing: subsets migrate to specific tissues via addressins and integrins (gut-tropic → MALT, skin-tropic → peripheral nodes). Recirculation: via HEVs every ~12–24 h, maximizing the chance of meeting cognate antigen.",
-    "answer_ar": "التوجّه: تهاجر المجموعات إلى أنسجة محدّدة عبر الأدريسينات والإنتغرينات (الميّالة للأمعاء ← MALT، والميّالة للجلد ← العقد المحيطية). إعادة الدوران: عبر HEVs كل نحو 12–24 ساعة، فيزداد احتمال مواجهة المستضد المطابق."
+    "answer_ar": "التوجّه: تهاجر المجموعات إلى أنسجة محدّدة عبر الأدريسينات والإنتغرينات (الميّالة للأمعاء ← MALT، والميّالة للجلد ← العقد المحيطية). إعادة الدوران: عبر HEVs كل نحو `12–24` ساعة، فيزداد احتمال مواجهة المستضد المطابق."
    }
   ]
  }
