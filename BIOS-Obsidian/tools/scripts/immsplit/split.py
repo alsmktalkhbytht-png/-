@@ -48,7 +48,7 @@ GROUPS = [
 
 # 4 cards a page everywhere, except where that leaves a single card alone on the last
 # page: lecture 12-13 has 8 questions and splits 4/3/1, so it is capped at 3 (3/3/2).
-CAP = {"12-13": 3}
+CAP = {}   # without the BIOS notes the cards are short enough for a plain 4 a page everywhere
 
 # essay question (1-based index in questions.important) -> lecture number
 ESSAY = {1: "6", 2: "6", 3: "6", 4: "6", 5: "7", 6: "7", 7: "7",
@@ -97,7 +97,7 @@ for no, unit_en, unit_ar, t_en, t_ar, _ in GROUPS:
                 file_name="part-" + no.replace("-", "_"))
     part = {"meta": meta, "blocks": [], "questions": {
         "title_en": t_en, "title_ar": t_ar, "sub": "MCQ",
-        "answers_inline": True, "compact": True, "plain_cards": True, "mcq_per_page": CAP.get(no, 4),
+        "answers_inline": True, "compact": True, "plain_cards": True, "hide_notes": True, "mcq_per_page": CAP.get(no, 4),
         "mcq": buckets[no], "important": essays[no]}}
     d = os.path.join(PARTS, no.replace("-", "_"))
     os.makedirs(d)

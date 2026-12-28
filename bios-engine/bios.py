@@ -350,6 +350,7 @@ def key_letter(a):
 
 
 PLAIN = {"on": False}    # questions.plain_cards: one option a row, a round number badge, no EN/AR chips
+HIDEN = {"on": False}    # questions.hide_notes: leave the BIOS note out of the page (it stays in the json)
 
 
 def mcq(i, q):
@@ -401,7 +402,7 @@ def inline_answer(q):
     else:
         line = ('<div class="qans none"><span dir="ltr">⚠ Not solved in the source file</span>'
                 '<span dir="rtl">⚠ غير محلول في الملف الأصلي</span></div>')
-    if q.get("note_en") or q.get("note_ar"):   # arabic-only banks carry note_ar alone
+    if (q.get("note_en") or q.get("note_ar")) and not HIDEN["on"]:   # arabic-only banks carry note_ar alone
         line += (f'<div class="qflag"><span class="pill">BIOS</span>{en(q["note_en"]) if q.get("note_en") else ""}{ar(q["note_ar"])}</div>')
     return line
 
@@ -490,6 +491,7 @@ def question_items(Q):
     INLINE["on"] = bool(Q.get("answers_inline"))
     CMP["on"] = bool(Q.get("compact"))   # questions.compact: denser MCQ cards
     PLAIN["on"] = bool(Q.get("plain_cards"))
+    HIDEN["on"] = bool(Q.get("hide_notes"))
     # compact banks drop the big unit-title box (the cover/running header already name the lecture),
     # so the first question page fills like the rest instead of leaving a header-sized gap.
     out = [] if CMP["on"] else [(unit_title(Q.get("title_en", "Exam & Questions"), Q.get("title_ar", "بنك الأسئلة")), True)]
@@ -651,7 +653,7 @@ def build(path, html_only=False):
             qpages = paginate(qitems, os.path.join(out_dir, "questions.html"), qsub, qforced, cap=Q.get("mcq_per_page"))
             if Q.get("ending"):
                 attach_ending(Q["ending"], qpages, qsub, os.path.join(out_dir, "questions.html"))
-            html_pages += [page("".join(p), n_pages + n, qsub, "qj" if (CMP["on"] and n < len(qpages)) else "") for n, p in enumerate(qpages, 1)]
+            html_pages += [page("".join(p), n_pages + n, qsub, "qj" if (CMP["on"] and not PLAIN["on"] and n < len(qpages)) else "") for n, p in enumerate(qpages, 1)]
             n_pages += len(qpages)
             stale = os.path.join(base_dir, name + " - الأسئلة.pdf")
             if os.path.exists(stale):
@@ -672,7 +674,7 @@ def build(path, html_only=False):
                     Q.get("title_ar", M["title_ar"] + " — بنك الأسئلة"), M["kind"])]
         # meta.page_start: when this bank is one part of a merged file, its pages carry on
         # from the part before it instead of starting again at 1
-        hp += [page("".join(p), n, qsub, "qj" if (CMP["on"] and n < len(qpages)) else "")
+        hp += [page("".join(p), n, qsub, "qj" if (CMP["on"] and not PLAIN["on"] and n < len(qpages)) else "")
                for n, p in enumerate(qpages, M.get("page_start", 1))]
         open(tmpq, "w").write(doc(name + " - Questions", hp))
         qname = name + " - الأسئلة" if data["blocks"] else name
